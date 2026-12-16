@@ -11,7 +11,7 @@ export default [
   },
   {
     name: 'with_intermediate/output.css',
-    data: 'a {\n  b: 1/2/foo/bar;\n}\n',
+    data: 'a {\n  b: 1 / 2 / foo / bar;\n}\n',
   },
   {
     name: 'without_intermediate/whitespace/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'without_intermediate/whitespace/output.css',
-    data: 'a {\n  b: 1///bar;\n}\n',
+    data: 'a {\n  b: 1 / / / bar;\n}\n',
   },
   {
     name: 'without_intermediate/no_whitespace/input.scss',
@@ -35,6 +35,6 @@ export default [
   },
   {
     name: 'without_intermediate/no_whitespace/output.css',
-    data: 'a {\n  b: 1///bar;\n}\n',
+    data: 'a {\n  b: 1 / / / bar;\n}\n',
   },
 ]

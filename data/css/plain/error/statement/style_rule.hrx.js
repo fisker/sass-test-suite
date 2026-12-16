@@ -83,7 +83,7 @@ export default [
   },
   {
     name: 'leading_combinator/through_load_css/error',
-    data: "Error: Top-level leading combinators aren't allowed in plain CSS.\n  ,\n1 | > b {c: d}\n  | ^\n  '\n  plain.css 1:1   load-css()\n  input.scss 3:4  root stylesheet\n",
+    data: "Error: Top-level leading combinators aren't allowed in plain CSS.\n  ,--> plain.css\n1 | > b {c: d}\n  | ^ \n  '\n  ,--> input.scss\n3 | a {@include meta.load-css(\"plain\")}\n  |    =============================== invocation\n  '\n  plain.css 1:1   load-css()\n  input.scss 3:4  root stylesheet\n",
   },
   {
     name: 'leading_combinator/through_import/input.scss',

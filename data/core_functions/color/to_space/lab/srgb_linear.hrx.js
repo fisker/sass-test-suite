@@ -89,4 +89,20 @@ export default [
     name: 'missing/b/output.css',
     data: 'a {\n  b: color(srgb-linear 0.0329247775 0.004494318 0.0117575878);\n}\n',
   },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(10% none none), srgb-linear)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: color(srgb-linear 0.0112601993 0.0112601993 0.0112601993);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(none none none), srgb-linear)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: color(srgb-linear none none none);\n}\n',
+  },
 ]

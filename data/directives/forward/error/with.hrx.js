@@ -143,7 +143,7 @@ export default [
   },
   {
     name: 'invalid_expression/module_loaded_later/error',
-    data: 'Error: There is no module with the namespace "upstream".\n  ,\n1 | @forward "configured" with ($a: upstream.$b);\n  |                                 ^^^^^^^^^^^\n  \'\n  _midstream.scss 1:33  @use\n  input.scss 1:1        root stylesheet\n',
+    data: 'Error: There is no module with namespace "upstream".\n  ,\n1 | @forward "configured" with ($a: upstream.$b);\n  |                                 ^^^^^^^^^^^\n  \'\n  _midstream.scss 1:33  @use\n  input.scss 1:1        root stylesheet\n',
   },
   {
     name: 'repeated_variable/input.scss',
@@ -182,12 +182,8 @@ export default [
     data: '$-a: c !default;\nd {e: $-a}\n',
   },
   {
-    name: 'private/matching/dash/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'private/matching/dash/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @forward "other" with ($-a: b);\n  |                        ^^^\n  \'\n    input.scss 1:24  root stylesheet\n',
+    name: 'private/matching/dash/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @forward "other" with ($-a: b);\n  |                        ^^^\n  \'\n  input.scss 1:24  root stylesheet\n',
   },
   {
     name: 'private/matching/underscore/input.scss',
@@ -198,12 +194,8 @@ export default [
     data: '$_a: c !default;\nd {e: $_a}\n',
   },
   {
-    name: 'private/matching/underscore/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'private/matching/underscore/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @forward "other" with ($_a: b);\n  |                        ^^^\n  \'\n    input.scss 1:24  root stylesheet\n',
+    name: 'private/matching/underscore/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @forward "other" with ($_a: b);\n  |                        ^^^\n  \'\n  input.scss 1:24  root stylesheet\n',
   },
   {
     name: 'private/different/input.scss',
@@ -214,12 +206,8 @@ export default [
     data: '$_a: c !default;\nd {e: $_a}\n',
   },
   {
-    name: 'private/different/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'private/different/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @forward "other" with ($-a: b);\n  |                        ^^^\n  \'\n    input.scss 1:24  root stylesheet\n',
+    name: 'private/different/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @forward "other" with ($-a: b);\n  |                        ^^^\n  \'\n  input.scss 1:24  root stylesheet\n',
   },
   {
     name: 'multi_configuration/README.md',

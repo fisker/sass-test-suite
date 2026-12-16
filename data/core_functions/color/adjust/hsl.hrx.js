@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'hue/max/output.css',
-    data: 'a {\n  b: rgb(255, 0, 4.25);\n}\n',
+    data: 'a {\n  b: rgb(100%, 0%, 1.6666666667%);\n}\n',
   },
   {
     name: 'hue/arg_above_max/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'hue/middle/output.css',
-    data: 'a {\n  b: rgb(0, 255, 12.75);\n}\n',
+    data: 'a {\n  b: rgb(0%, 100%, 5%);\n}\n',
   },
   {
     name: 'hue/fraction/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'hue/fraction/output.css',
-    data: 'a {\n  b: rgb(255, 2.125, 0);\n}\n',
+    data: 'a {\n  b: rgb(100%, 0.8333333333%, 0%);\n}\n',
   },
   {
     name: 'saturation/max_remaining/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'saturation/min/output.css',
-    data: 'a {\n  b: rgb(190.5, 190.5, 190.5);\n}\n',
+    data: 'a {\n  b: rgb(74.7058823529%, 74.7058823529%, 74.7058823529%);\n}\n',
   },
   {
     name: 'saturation/min_remaining/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'saturation/min_remaining/output.css',
-    data: 'a {\n  b: rgb(190.5, 190.5, 190.5);\n}\n',
+    data: 'a {\n  b: rgb(74.7058823529%, 74.7058823529%, 74.7058823529%);\n}\n',
   },
   {
     name: 'saturation/high/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'saturation/high/output.css',
-    data: 'a {\n  b: rgb(230.03, 150.97, 230.03);\n}\n',
+    data: 'a {\n  b: rgb(90.2078431373%, 59.2039215686%, 90.2078431373%);\n}\n',
   },
   {
     name: 'saturation/low/input.scss',
@@ -95,7 +95,7 @@ export default [
   },
   {
     name: 'saturation/low/output.css',
-    data: 'a {\n  b: rgb(211.97, 169.03, 211.97);\n}\n',
+    data: 'a {\n  b: rgb(83.1254901961%, 66.2862745098%, 83.1254901961%);\n}\n',
   },
   {
     name: 'saturation/above_max/input.scss',
@@ -111,7 +111,7 @@ export default [
   },
   {
     name: 'saturation/below_min/output.css',
-    data: 'a {\n  b: rgb(190.5, 190.5, 190.5);\n}\n',
+    data: 'a {\n  b: rgb(74.7058823529%, 74.7058823529%, 74.7058823529%);\n}\n',
   },
   {
     name: 'saturation/arg_above_max/input.scss',
@@ -127,7 +127,7 @@ export default [
   },
   {
     name: 'saturation/arg_below_min/output.css',
-    data: 'a {\n  b: rgb(190.5, 190.5, 190.5);\n}\n',
+    data: 'a {\n  b: rgb(74.7058823529%, 74.7058823529%, 74.7058823529%);\n}\n',
   },
   {
     name: 'lightness/max_remaining/input.scss',
@@ -151,7 +151,7 @@ export default [
   },
   {
     name: 'lightness/fraction/output.css',
-    data: 'a {\n  b: rgb(255, 2.55, 2.55);\n}\n',
+    data: 'a {\n  b: rgb(100%, 1%, 1%);\n}\n',
   },
   {
     name: 'lightness/min/input.scss',
@@ -175,7 +175,7 @@ export default [
   },
   {
     name: 'lightness/high/output.css',
-    data: 'a {\n  b: rgb(255, 71.4, 71.4);\n}\n',
+    data: 'a {\n  b: rgb(100%, 28%, 28%);\n}\n',
   },
   {
     name: 'lightness/low/input.scss',
@@ -183,7 +183,7 @@ export default [
   },
   {
     name: 'lightness/low/output.css',
-    data: 'a {\n  b: rgb(183.6, 0, 0);\n}\n',
+    data: 'a {\n  b: rgb(72%, 0%, 0%);\n}\n',
   },
   {
     name: 'lightness/above_max/input.scss',
@@ -223,7 +223,7 @@ export default [
   },
   {
     name: 'all/output.css',
-    data: 'a {\n  b: rgb(151.776, 104.7744, 93.024);\n}\n',
+    data: 'a {\n  b: rgb(59.52%, 41.088%, 36.48%);\n}\n',
   },
   {
     name: 'alpha_input/input.scss',
@@ -231,7 +231,7 @@ export default [
   },
   {
     name: 'alpha_input/output.css',
-    data: 'a {\n  b: rgba(151.776, 104.7744, 93.024, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(59.52%, 41.088%, 36.48%, 0.7);\n}\n',
   },
   {
     name: 'alpha_arg/input.scss',
@@ -239,7 +239,7 @@ export default [
   },
   {
     name: 'alpha_arg/output.css',
-    data: 'a {\n  b: rgba(151.776, 104.7744, 93.024, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(59.52%, 41.088%, 36.48%, 0.3);\n}\n',
   },
   {
     name: 'alpha_arg_above_max/input.scss',
@@ -247,7 +247,7 @@ export default [
   },
   {
     name: 'alpha_arg_above_max/output.css',
-    data: 'a {\n  b: rgb(151.776, 104.7744, 93.024);\n}\n',
+    data: 'a {\n  b: rgb(59.52%, 41.088%, 36.48%);\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -255,6 +255,6 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: rgb(151.776, 104.7744, 93.024);\n}\n',
+    data: 'a {\n  b: rgb(59.52%, 41.088%, 36.48%);\n}\n',
   },
 ]

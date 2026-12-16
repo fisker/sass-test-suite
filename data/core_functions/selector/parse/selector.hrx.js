@@ -178,22 +178,6 @@ export default [
     data: 'a {\n  result: b +;\n  structure: true;\n}\n',
   },
   {
-    name: 'complex/bogus/multiple/middle/input.scss',
-    data: '@use "sass:selector";\n$result: selector.parse("b + ~ c");\na {\n  result: $result;\n  structure: $result == (b "+" "~" c,);\n}\n',
-  },
-  {
-    name: 'complex/bogus/multiple/middle/output.css',
-    data: 'a {\n  result: b + ~ c;\n  structure: true;\n}\n',
-  },
-  {
-    name: 'complex/bogus/multiple/trailing/input.scss',
-    data: '@use "sass:selector";\n$result: selector.parse("b ~~");\na {\n  result: $result;\n  structure: $result == (b "~" "~",);\n}\n',
-  },
-  {
-    name: 'complex/bogus/multiple/trailing/output.css',
-    data: 'a {\n  result: b ~ ~;\n  structure: true;\n}\n',
-  },
-  {
     name: 'complex/bogus/only/input.scss',
     data: '@use "sass:list";\n@use "sass:selector";\n$result: selector.parse(">");\na {\n  result: $result;\n  structure: $result == (list.append((), ">"),);\n}\n',
   },

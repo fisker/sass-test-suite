@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'legacy/max_saturation/output.css',
-    data: 'a {\n  b: rgb(127.5, 127.5, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(50%, 50%, 50%);\n}\n',
   },
   {
     name: 'legacy/mid_saturation/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'legacy/mid_saturation/output.css',
-    data: 'a {\n  b: rgb(76.5, 76.5, 76.5);\n}\n',
+    data: 'a {\n  b: rgb(30%, 30%, 30%);\n}\n',
   },
   {
     name: 'legacy/alpha/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'legacy/alpha/output.css',
-    data: 'a {\n  b: rgba(76.5, 76.5, 76.5, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(30%, 30%, 30%, 0.3);\n}\n',
   },
   {
     name: 'legacy/powerless/same/input.scss',

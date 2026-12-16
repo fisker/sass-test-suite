@@ -74,18 +74,6 @@ export default [
     data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse math.round instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: round($number: -3)}\n  |       ^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
   },
   {
-    name: 'math/slash_as_division/input.scss',
-    data: 'b {\n  a: 2px / round(1.5);\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/output.css',
-    data: 'b {\n  a: 1px;\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(2px, round(1.5)) or calc(2px / round(1.5))\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 |   a: 2px / round(1.5);\n  |      ^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:6  root stylesheet\n",
-  },
-  {
     name: 'calc_unsafe_in_binary_operator/input.scss',
     data: '// Regression test for sass/dart-sass#2523\nb {\n  a: round(-(1) + 2);\n}\n',
   },

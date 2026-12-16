@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'foo {\n  foo: 3-"bar";\n  foo: 3-"bar";\n  foo: 3/"bar";\n  foo: 3/"bar";\n}\n',
+    data: 'foo {\n  foo: 3-"bar";\n  foo: 3-"bar";\n  foo: 3 / "bar";\n  foo: 3 / "bar";\n}\n',
   },
 ]

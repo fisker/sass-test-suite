@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'error/before_optional/sass/error',
-    data: "Error: Expected newline.\n  ,\n2 |   @extend b\n  |            ^\n  '\n  input.sass 2:12  root stylesheet\n",
+    data: "Error: unrecognized syntax\n  ,\n3 |   !optional\n  |   ^^^^^^^^^\n  '\n  input.sass 3:3  root stylesheet\n",
   },
   {
     name: 'error/after_arg_indented/sass/input.sass',

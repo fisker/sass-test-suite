@@ -89,4 +89,12 @@ export default [
     name: 'missing/blue/output.css',
     data: 'a {\n  b: oklch(26.2341471549% 0.100338325 143.5990675722deg);\n}\n',
   },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(a98-rgb none none none), oklch)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklch(none none none);\n}\n',
+  },
 ]

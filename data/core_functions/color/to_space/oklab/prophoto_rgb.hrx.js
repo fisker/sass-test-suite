@@ -43,11 +43,11 @@ export default [
   },
   {
     name: 'out_of_range/far/input.scss',
-    data: '@use "sass:color";\na {b: color.to-space(oklab(50% -999999 0), prophoto-rgb)}\n',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(50% -99999 0), prophoto-rgb)}\n',
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color(prophoto-rgb -2922132835.874805 1810415087.1875782 574653499.7241842);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb -62953357.545661636 39003046.47732807 12380258.956467552);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -88,5 +88,21 @@ export default [
   {
     name: 'missing/b/output.css',
     data: 'a {\n  b: color(prophoto-rgb 0.0759873336 -0.0414646624 0.0022071927);\n}\n',
+  },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(10% none none), prophoto-rgb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: color(prophoto-rgb 0.016 0.016 0.016);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(none none none), prophoto-rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: color(prophoto-rgb none none none);\n}\n',
   },
 ]

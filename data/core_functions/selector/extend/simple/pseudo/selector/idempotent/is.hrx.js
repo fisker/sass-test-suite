@@ -25,4 +25,12 @@ export default [
     name: 'is_in_extender/output.css',
     data: 'a {\n  b: :is(.c, .d, .e);\n}\n',
   },
+  {
+    name: 'where_in_extender/input.scss',
+    data: '@use "sass:selector";\na {b: selector.extend(":is(.c)", ".c", ":where(.d, .e)")}\n',
+  },
+  {
+    name: 'where_in_extender/output.css',
+    data: 'a {\n  b: :is(.c, :where(.d, .e));\n}\n',
+  },
 ]

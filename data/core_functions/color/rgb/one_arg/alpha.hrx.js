@@ -130,27 +130,11 @@ export default [
     data: 'a {\n  value: rgba(0, 0, 0, 0);\n  space: rgb;\n  channels: 0 0 0 / 0;\n}\n',
   },
   {
-    name: 'slash_list/input.scss',
-    data: '@use "sass:list";\na {b: rgb(list.slash(0 255 127, 0))}\n',
-  },
-  {
-    name: 'slash_list/output.css',
-    data: 'a {\n  b: rgba(0, 255, 127, 0);\n}\n',
-  },
-  {
     name: 'missing/slash/input.scss',
     data: 'a {b: rgb(0 255 127 / none)}\n',
   },
   {
     name: 'missing/slash/output.css',
-    data: 'a {\n  b: rgb(0 255 127 / none);\n}\n',
-  },
-  {
-    name: 'missing/slash_list/input.scss',
-    data: "@use 'sass:list';\na {b: rgb(list.slash(0 255 127, none))}\n",
-  },
-  {
-    name: 'missing/slash_list/output.css',
     data: 'a {\n  b: rgb(0 255 127 / none);\n}\n',
   },
 ]

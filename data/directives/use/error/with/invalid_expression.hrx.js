@@ -39,6 +39,6 @@ export default [
   },
   {
     name: 'module_loaded_later/error',
-    data: 'Error: There is no module with the namespace "other".\n  ,\n1 | @use "configured" with ($a: other.$b);\n  |                             ^^^^^^^^\n  \'\n  input.scss 1:29  root stylesheet\n',
+    data: 'Error: There is no module with namespace "other".\n  ,\n1 | @use "configured" with ($a: other.$b);\n  |                             ^^^^^^^^\n  \'\n  input.scss 1:29  root stylesheet\n',
   },
 ]

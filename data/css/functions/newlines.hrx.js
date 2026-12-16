@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'slash/before/output.css',
-    data: 'a {\n  b: c(d/e);\n}\n',
+    data: 'a {\n  b: c(d / e);\n}\n',
   },
   {
     name: 'slash/after/input.sass',
@@ -71,6 +71,6 @@ export default [
   },
   {
     name: 'slash/after/output.css',
-    data: 'a {\n  b: c(d/e);\n}\n',
+    data: 'a {\n  b: c(d / e);\n}\n',
   },
 ]

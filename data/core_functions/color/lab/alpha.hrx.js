@@ -58,19 +58,19 @@ export default [
     data: 'a {\n  value: lab(1% 2 -3 / 0);\n  space: lab;\n  channels: 1% 2 -3 / 0;\n}\n',
   },
   {
+    name: 'negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(lab(1% 2 -3 / -0));\n",
+  },
+  {
+    name: 'negative_zero/output.css',
+    data: 'a {\n  value: lab(1% 2 -3 / 0);\n  space: lab;\n  channels: 1% 2 -3 / 0;\n}\n',
+  },
+  {
     name: 'named/input.scss',
     data: "@use 'core_functions/color/utils';\n@include utils.inspect(lab($channels: 1% 2 3 / 0.4));\n",
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  value: lab(1% 2 3 / 0.4);\n  space: lab;\n  channels: 1% 2 3 / 0.4;\n}\n',
-  },
-  {
-    name: 'slash_list/input.scss',
-    data: '@use "sass:list";\n@use \'core_functions/color/utils\';\n@include utils.inspect(lab(list.slash(1% 2 3, 0.4)));\n',
-  },
-  {
-    name: 'slash_list/output.css',
     data: 'a {\n  value: lab(1% 2 3 / 0.4);\n  space: lab;\n  channels: 1% 2 3 / 0.4;\n}\n',
   },
   {
@@ -95,30 +95,6 @@ export default [
   },
   {
     name: 'none/slash/b_and_alpha/output.css',
-    data: 'a {\n  value: lab(1% 2 none / none);\n  space: lab;\n  channels: 1% 2 none / none;\n}\n',
-  },
-  {
-    name: 'none/slash_list/b/input.scss',
-    data: "@use 'sass:list';\n@use 'core_functions/color/utils';\n@include utils.inspect(lab(list.slash(1% 2 none, 0.4)));\n",
-  },
-  {
-    name: 'none/slash_list/b/output.css',
-    data: 'a {\n  value: lab(1% 2 none / 0.4);\n  space: lab;\n  channels: 1% 2 none / 0.4;\n}\n',
-  },
-  {
-    name: 'none/slash_list/alpha/input.scss',
-    data: "@use 'sass:list';\n@use 'core_functions/color/utils';\n@include utils.inspect(lab(list.slash(1% 2 3, none)));\n",
-  },
-  {
-    name: 'none/slash_list/alpha/output.css',
-    data: 'a {\n  value: lab(1% 2 3 / none);\n  space: lab;\n  channels: 1% 2 3 / none;\n}\n',
-  },
-  {
-    name: 'none/slash_list/b_and_alpha/input.scss',
-    data: "@use 'sass:list';\n@use 'core_functions/color/utils';\n@include utils.inspect(lab(list.slash(1% 2 none, none)));\n",
-  },
-  {
-    name: 'none/slash_list/b_and_alpha/output.css',
     data: 'a {\n  value: lab(1% 2 none / none);\n  space: lab;\n  channels: 1% 2 none / none;\n}\n',
   },
 ]

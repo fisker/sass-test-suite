@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'global/input.scss',
-    data: '@use "sass:meta";\n@meta.load-css("other");\n\na {b: $c}\n',
+    data: '@use "sass:meta";\n@include meta.load-css("other");\n\na {b: $c}\n',
   },
   {
     name: 'global/_other.scss',
@@ -19,7 +19,7 @@ export default [
   },
   {
     name: 'namespace/input.scss',
-    data: '@use "sass:meta";\n@meta.load-css("other");\n\na {b: other.$c}\n',
+    data: '@use "sass:meta";\n@include meta.load-css("other");\n\na {b: other.$c}\n',
   },
   {
     name: 'namespace/_other.scss',
@@ -27,6 +27,6 @@ export default [
   },
   {
     name: 'namespace/error',
-    data: 'Error: There is no module with the namespace "other".\n  ,\n4 | a {b: other.$c}\n  |       ^^^^^^^^\n  \'\n  input.scss 4:7  root stylesheet\n',
+    data: 'Error: There is no module with namespace "other".\n  ,\n4 | a {b: other.$c}\n  |       ^^^^^^^^\n  \'\n  input.scss 4:7  root stylesheet\n',
   },
 ]

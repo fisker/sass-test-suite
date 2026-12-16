@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'a {\n  zero: 0;\n  zero: 0;\n}\n\na {\n  near: 0;\n  near: 0;\n}\n',
+    data: 'a {\n  zero: -0;\n  zero: -0;\n}\n\na {\n  near: 0;\n  near: 0;\n}\n',
   },
 ]

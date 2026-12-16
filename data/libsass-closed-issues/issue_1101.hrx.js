@@ -3,10 +3,10 @@
 export default [
   {
     name: 'input.scss',
-    data: '@use "sass:color";\n$foo: white;\r\nfoo {\r\n  bar: color.adjust($foo, $hue: -6deg, $lightness: -16%, $saturation: -7%);\r\n}',
+    data: '@use "sass:color";\n$foo: white;\nfoo {\n  bar: color.adjust($foo, $hue: -6deg, $lightness: -16%, $saturation: -7%);\n}',
   },
   {
     name: 'output.css',
-    data: 'foo {\n  bar: rgb(214.2, 214.2, 214.2);\n}\n',
+    data: 'foo {\n  bar: rgb(84%, 84%, 84%);\n}\n',
   },
 ]

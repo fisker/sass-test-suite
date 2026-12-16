@@ -89,4 +89,12 @@ export default [
     name: 'missing/blue/output.css',
     data: 'a {\n  b: oklab(53.2843793949% -0.1024723411 0.1284163638);\n}\n',
   },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(display-p3-linear none none none), oklab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklab(none none none);\n}\n',
+  },
 ]

@@ -82,18 +82,6 @@ export default [
     data: 'a {\n  b: rgba(255, 0, 0, 0.5);\n}\n',
   },
   {
-    name: 'alpha/units/unknown/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $alpha: 0.5px)}\n',
-  },
-  {
-    name: 'alpha/units/unknown/output.css',
-    data: 'a {\n  b: rgba(255, 0, 0, 0.5);\n}\n',
-  },
-  {
-    name: 'alpha/units/unknown/warning',
-    data: "DEPRECATION WARNING [function-units]: $alpha: Passing a unit other than % (0.5px) is deprecated.\n\nTo preserve current behavior: calc($alpha / 1px)\n\nSee https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $alpha: 0.5px)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
     name: 'alpha/none/input.scss',
     data: '@use "sass:color";\na {b: color.change(red, $alpha: none)}\n',
   },

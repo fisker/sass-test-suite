@@ -31,51 +31,51 @@ export default [
   },
   {
     name: 'one_denominator/input.scss',
-    data: '@use "sass:math";\na {b: math.unit(1/1px)}\n',
+    data: '@use "sass:math";\na {b: math.unit(math.div(1, 1px))}\n',
   },
   {
     name: 'one_denominator/output.css',
     data: 'a {\n  b: "px^-1";\n}\n',
   },
   {
-    name: 'one_denominator/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1, 1px)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.unit(1/1px)}\n  |                 ^^^^^\n  '\n    input.scss 2:17  root stylesheet\n",
-  },
-  {
     name: 'multiple_denominators/input.scss',
-    data: '@use "sass:math";\na {b: math.unit(1 / 1px / 3em / 4rad)}\n',
+    data: '@use "sass:math";\na {b: math.unit(calc(1 / 1px / 3em / 4rad))}\n',
   },
   {
     name: 'multiple_denominators/output.css',
     data: 'a {\n  b: "(px*em*rad)^-1";\n}\n',
   },
   {
-    name: 'multiple_denominators/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(math.div(math.div(1, 1px), 3em), 4rad)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.unit(1 / 1px / 3em / 4rad)}\n  |                 ^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:17  root stylesheet\n",
-  },
-  {
     name: 'numerator_and_denominator/single/input.scss',
-    data: '@use "sass:math";\na {b: math.unit(1px / 1em)}\n',
+    data: '@use "sass:math";\na {b: math.unit(math.div(1px, 1em))}\n',
   },
   {
     name: 'numerator_and_denominator/single/output.css',
     data: 'a {\n  b: "px/em";\n}\n',
   },
   {
-    name: 'numerator_and_denominator/single/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1px, 1em)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.unit(1px / 1em)}\n  |                 ^^^^^^^^^\n  '\n    input.scss 2:17  root stylesheet\n",
-  },
-  {
     name: 'numerator_and_denominator/multiple/input.scss',
-    data: '@use "sass:math";\na {b: math.unit(1px * 1em / 1rad / 1s)}\n',
+    data: '@use "sass:math";\na {b: math.unit(calc(1px * 1em / 1rad / 1s))}\n',
   },
   {
     name: 'numerator_and_denominator/multiple/output.css',
     data: 'a {\n  b: "px*em/(rad*s)";\n}\n',
   },
   {
-    name: 'numerator_and_denominator/multiple/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1px * 1em, 1rad) or calc(1px * 1em / 1rad)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.unit(1px * 1em / 1rad / 1s)}\n  |                 ^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:17  root stylesheet\n\nDEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(math.div(1px * 1em, 1rad), 1s) or calc(1px * 1em / 1rad / 1s)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.unit(1px * 1em / 1rad / 1s)}\n  |                 ^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:17  root stylesheet\n",
+    name: 'escape/normalized/input.scss',
+    data: '@use "sass:math";\na {b: math.unit(1\\65 m)}\n',
+  },
+  {
+    name: 'escape/normalized/output.css',
+    data: 'a {\n  b: "em";\n}\n',
+  },
+  {
+    name: 'escape/preserved/input.scss',
+    data: '@use "sass:math";\na {b: math.unit(1\\%)}\n',
+  },
+  {
+    name: 'escape/preserved/output.css',
+    data: 'a {\n  b: "\\\\%";\n}\n',
   },
   {
     name: 'named/input.scss',

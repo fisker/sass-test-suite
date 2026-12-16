@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'div {\n  answer: YES;\n  flanswer: fudge(muxflux)mudge(a/b);\n}\n',
+    data: 'div {\n  answer: YES;\n  flanswer: fudge(muxflux)mudge(a / b);\n}\n',
   },
 ]

@@ -97,4 +97,20 @@ export default [
     name: 'missing/blackness/output.css',
     data: 'a {\n  b: color(srgb 1 0.3333333333 0.2);\n}\n',
   },
+  {
+    name: 'missing/non_hue/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(10deg none none), srgb)}\n',
+  },
+  {
+    name: 'missing/non_hue/output.css',
+    data: 'a {\n  b: color(srgb 1 0.1666666667 0);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(none none none), srgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: color(srgb none none none);\n}\n',
+  },
 ]

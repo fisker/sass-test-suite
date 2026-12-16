@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'error',
-    data: 'Error: $extendee: Parent selectors aren\'t allowed here.\n  ,\n1 | &b\n  | ^^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | @debug(selector.extend(".a .b", "&b", ndll));\n  |        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:8  root stylesheet\n',
+    data: 'Error: $extendee: Parent selectors aren\'t allowed here.\n  ,\n1 | &b\n  | ^^ \n  \'\n  ,--> input.scss\n2 | @debug(selector.extend(".a .b", "&b", ndll));\n  |        ==================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
 ]

@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: oklab(63.8020771117% 0 0);\n}\n',
+    data: 'a {\n  b: oklab(57.4349177499% 0 0);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: oklab(55.2815994844% -0.0857471817 -0.1749134475);\n}\n',
+    data: 'a {\n  b: oklab(48.8307497788% -0.1013198893 -0.2002702709);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: oklab(33.9832639902% -2.4377897172 -0.6677877124);\n}\n',
+    data: 'a {\n  b: oklab(37.9216267643% -2.5061681132 -0.7189925745);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color-mix(in oklab, color(xyz -11119280444659.652 -4585917923503.698 0.0014648438) 100%, black);\n}\n',
+    data: 'a {\n  b: color-mix(in oklab, color(xyz -159996243905245.12 -65987151441146.23 -0.0234375) 100%, black);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: oklab(36.3512306877% -0.0502174557 -0.0580072486 / 0.4);\n}\n',
+    data: 'a {\n  b: oklab(26.0943666826% -0.0561015249 -0.0661325197 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: oklab(36.3512306877% -0.0502174557 -0.0580072486 / 0);\n}\n',
+    data: 'a {\n  b: oklab(26.0943666826% -0.0561015249 -0.0661325197 / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: oklab(34.1361543818% -0.1128551272 -0.0678309011);\n}\n',
+    data: 'a {\n  b: oklab(25.3377299665% -0.0795437029 -0.0695312518);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: oklab(25.3247541971% 0.0750439017 -0.1364735129);\n}\n',
+    data: 'a {\n  b: oklab(17.9852042001% 0.0052091913 -0.1239009702);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,14 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: oklab(34.1356037439% -0.0917726141 0.0859786261);\n}\n',
+    data: 'a {\n  b: oklab(23.7844679127% -0.0891920746 0.0607987891);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(rec2020 none none none), oklab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklab(none none none);\n}\n',
   },
 ]

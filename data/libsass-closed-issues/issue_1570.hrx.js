@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'a {\n  font: 12px/normal serif;\n}\n\nb {\n  font: normal 12px/normal serif;\n}\n',
+    data: 'a {\n  font: 12px / normal serif;\n}\n\nb {\n  font: normal 12px / normal serif;\n}\n',
   },
 ]

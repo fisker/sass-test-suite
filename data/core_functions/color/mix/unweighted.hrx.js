@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'min_and_max/output.css',
-    data: 'a {\n  b: rgb(127.5, 127.5, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(50%, 50%, 50%);\n}\n',
   },
   {
     name: 'identical/input.scss',
@@ -23,6 +23,6 @@ export default [
   },
   {
     name: 'average/output.css',
-    data: 'a {\n  b: rgb(73, 146.5, 151);\n}\n',
+    data: 'a {\n  b: rgb(28.6274509804%, 57.4509803922%, 59.2156862745%);\n}\n',
   },
 ]

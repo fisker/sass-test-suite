@@ -97,4 +97,28 @@ export default [
     name: 'missing/hue/output.css',
     data: 'a {\n  b: hsl(0, 169.3004993061%, 3.4369836159%);\n}\n',
   },
+  {
+    name: 'missing/non_hue/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklch(none none 10deg), hwb)}\n',
+  },
+  {
+    name: 'missing/non_hue/output.css',
+    data: 'a {\n  b: red;\n}\n',
+  },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklch(50% none none), hwb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: hsl(0, 0%, 38.8572859046%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklch(none none none), hwb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: red;\n}\n',
+  },
 ]

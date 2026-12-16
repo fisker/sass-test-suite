@@ -37,4 +37,16 @@ export default [
     name: 'url/quoted/output.css',
     data: '@import url("whatever");\n',
   },
+  {
+    name: 'url/escaped/input.scss',
+    data: '@use "plain";\n',
+  },
+  {
+    name: 'url/escaped/plain.css',
+    data: '@import \\75 rl(http://example.org);\n',
+  },
+  {
+    name: 'url/escaped/output.css',
+    data: '@import url(http://example.org);\n',
+  },
 ]

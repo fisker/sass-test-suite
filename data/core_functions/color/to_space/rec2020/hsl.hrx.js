@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: hsl(0, 0%, 54.6583590878%);\n}\n',
+    data: 'a {\n  b: hsl(0, 0%, 47.25%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: hsl(200.8128966593, 189.0732219315%, 29.5081773497%);\n}\n',
+    data: 'a {\n  b: hsl(203.7709520539, 214.3683584242%, 26.1752302928%);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: hsl(204.9795970204, 570.1567645938%, 29.20918492%);\n}\n',
+    data: 'a {\n  b: hsl(208.2154252683, 458.8282922904%, 38.5998726017%);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: hsl(351.6022221471, 202.9643125658%, -14161586.907056699%);\n}\n',
+    data: 'a {\n  b: hsl(351.602223225, 202.9643386172%, -43015573.24931286%);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: hsla(194.5479244469, 123.11735267%, 16.5168092719%, 0.4);\n}\n',
+    data: 'a {\n  b: hsla(197.5454983219, 213.6685362748%, 8.663307507%, 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: hsla(194.5479244469, 123.11735267%, 16.5168092719%, 0);\n}\n',
+    data: 'a {\n  b: hsla(197.5454983219, 213.6685362748%, 8.663307507%, 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: hsl(189.4362583411, 400.9276505087%, 7.3695655834%);\n}\n',
+    data: 'a {\n  b: hsl(195.6868905228, 298.0635998534%, 6.8306811002%);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: hsl(273.3326815842, 128.5408000864%, 16.5048029077%);\n}\n',
+    data: 'a {\n  b: hsl(249.4455101576, 109.394326268%, 13.2040950469%);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,14 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: hsl(97.48398538, 169.4637013095%, 10.0907863158%);\n}\n',
+    data: 'a {\n  b: hsl(130.1929265324, 239.2223908609%, 4.873488282%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(rec2020 none none none), hsl)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: hsl(0, 0%, 0%);\n}\n',
   },
 ]

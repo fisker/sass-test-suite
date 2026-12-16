@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'red/low/output.css',
-    data: 'a {\n  b: rgb(160.8, 128, 128);\n}\n',
+    data: 'a {\n  b: rgb(63.0588235294%, 50.1960784314%, 50.1960784314%);\n}\n',
   },
   {
     name: 'red/high/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'red/high/output.css',
-    data: 'a {\n  b: rgb(228.26, 224, 208);\n}\n',
+    data: 'a {\n  b: rgb(89.5137254902%, 87.8431372549%, 81.568627451%);\n}\n',
   },
   {
     name: 'green/max/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'green/low/output.css',
-    data: 'a {\n  b: rgb(46, 19.46, 87);\n}\n',
+    data: 'a {\n  b: rgb(18.0392156863%, 7.631372549%, 34.1176470588%);\n}\n',
   },
   {
     name: 'green/high/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'green/high/output.css',
-    data: 'a {\n  b: rgb(95, 169.64, 160);\n}\n',
+    data: 'a {\n  b: rgb(37.2549019608%, 66.5254901961%, 62.7450980392%);\n}\n',
   },
   {
     name: 'blue/max/input.scss',
@@ -111,7 +111,7 @@ export default [
   },
   {
     name: 'blue/low/output.css',
-    data: 'a {\n  b: rgb(112, 128, 120.96);\n}\n',
+    data: 'a {\n  b: rgb(43.9215686275%, 50.1960784314%, 47.4352941176%);\n}\n',
   },
   {
     name: 'blue/high/input.scss',
@@ -119,7 +119,7 @@ export default [
   },
   {
     name: 'blue/high/output.css',
-    data: 'a {\n  b: rgb(250, 128, 173.22);\n}\n',
+    data: 'a {\n  b: rgb(98.0392156863%, 50.1960784314%, 67.9294117647%);\n}\n',
   },
   {
     name: 'all/input.scss',
@@ -127,7 +127,7 @@ export default [
   },
   {
     name: 'all/output.css',
-    data: 'a {\n  b: rgb(171.4, 123.52, 145.8);\n}\n',
+    data: 'a {\n  b: rgb(67.2156862745%, 48.4392156863%, 57.1764705882%);\n}\n',
   },
   {
     name: 'alpha_input/input.scss',
@@ -135,7 +135,7 @@ export default [
   },
   {
     name: 'alpha_input/output.css',
-    data: 'a {\n  b: rgba(171.4, 123.52, 145.8, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(67.2156862745%, 48.4392156863%, 57.1764705882%, 0.3);\n}\n',
   },
   {
     name: 'alpha_arg/input.scss',
@@ -143,7 +143,7 @@ export default [
   },
   {
     name: 'alpha_arg/output.css',
-    data: 'a {\n  b: rgba(171.4, 123.52, 145.8, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(67.2156862745%, 48.4392156863%, 57.1764705882%, 0.3);\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -151,6 +151,6 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: rgb(171.4, 123.52, 145.8);\n}\n',
+    data: 'a {\n  b: rgb(67.2156862745%, 48.4392156863%, 57.1764705882%);\n}\n',
   },
 ]

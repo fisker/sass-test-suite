@@ -7,7 +7,23 @@ export default [
   },
   {
     name: 'super/parent/error',
-    data: 'Error: $super: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.is-superselector("&", "c")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $super: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("&", "c")}\n  |       =================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
+  },
+  {
+    name: 'super/leading_combinator/input.scss',
+    data: '@use "sass:selector";\na {b: selector.is-superselector("> c", "c")}\n',
+  },
+  {
+    name: 'super/leading_combinator/error',
+    data: 'Error: $super: Selectors that aren\'t valid on their own aren\'t allowed in this function.\n  ,\n1 | > c\n  | ^^^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("> c", "c")}\n  |       ===================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
+  },
+  {
+    name: 'super/trailing_combinator/input.scss',
+    data: '@use "sass:selector";\na {b: selector.is-superselector("c >", "c")}\n',
+  },
+  {
+    name: 'super/trailing_combinator/error',
+    data: 'Error: $super: Selectors that aren\'t valid on their own aren\'t allowed in this function.\n  ,\n1 | c >\n  | ^^^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("c >", "c")}\n  |       ===================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
   {
     name: 'super/invalid/input.scss',
@@ -15,7 +31,7 @@ export default [
   },
   {
     name: 'super/invalid/error',
-    data: 'Error: $super: expected more input.\n  ,\n1 | [c\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.is-superselector("[c", "d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $super: expected more input.\n  ,\n1 | [c\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("[c", "d")}\n  |       ==================================== invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'super/type/input.scss',
@@ -31,7 +47,23 @@ export default [
   },
   {
     name: 'sub/parent/error',
-    data: 'Error: $sub: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.is-superselector("c", "&")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $sub: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("c", "&")}\n  |       =================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
+  },
+  {
+    name: 'sub/leading_combinator/input.scss',
+    data: '@use "sass:selector";\na {b: selector.is-superselector("c", "> c")}\n',
+  },
+  {
+    name: 'sub/leading_combinator/error',
+    data: 'Error: $sub: Selectors that aren\'t valid on their own aren\'t allowed in this function.\n  ,\n1 | > c\n  | ^^^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("c", "> c")}\n  |       ===================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
+  },
+  {
+    name: 'sub/trailing_combinator/input.scss',
+    data: '@use "sass:selector";\na {b: selector.is-superselector("c", "c >")}\n',
+  },
+  {
+    name: 'sub/trailing_combinator/error',
+    data: 'Error: $sub: Selectors that aren\'t valid on their own aren\'t allowed in this function.\n  ,\n1 | c >\n  | ^^^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("c", "c >")}\n  |       ===================================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
   {
     name: 'sub/invalid/input.scss',
@@ -39,7 +71,7 @@ export default [
   },
   {
     name: 'sub/invalid/error',
-    data: 'Error: $sub: expected more input.\n  ,\n1 | [d\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.is-superselector("c", "[d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $sub: expected more input.\n  ,\n1 | [d\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.is-superselector("c", "[d")}\n  |       ==================================== invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'sub/type/input.scss',

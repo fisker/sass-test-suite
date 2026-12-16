@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: '.result {\n  dquoted: "\\\\0 _\\\\a _\\\\a ";\n  dquoted: "[\\\\0 _\\\\a _\\\\a ]";\n  dquoted: "\\\\0 _\\\\a _\\\\a ";\n  dquoted: "\\\\0 _\\\\a _\\\\a ";\n  dquoted: "[\'\\\\0 _\\\\a _\\\\a \']";\n  squoted: "\\\\0 _\\\\a _\\\\a ";\n  squoted: "[\\\\0 _\\\\a _\\\\a ]";\n  squoted: "\\\\0 _\\\\a _\\\\a ";\n  squoted: "\\\\0 _\\\\a _\\\\a ";\n  squoted: "[\'\\\\0 _\\\\a _\\\\a \']";\n}\n',
+    data: '@charset "UTF-8";\n.result {\n  dquoted: "�_\\\\a _\\\\a ";\n  dquoted: "[�_\\\\a _\\\\a ]";\n  dquoted: "�_\\\\a _\\\\a ";\n  dquoted: "�_\\\\a _\\\\a ";\n  dquoted: "[\'�_\\\\a _\\\\a \']";\n  squoted: "�_\\\\a _\\\\a ";\n  squoted: "[�_\\\\a _\\\\a ]";\n  squoted: "�_\\\\a _\\\\a ";\n  squoted: "�_\\\\a _\\\\a ";\n  squoted: "[\'�_\\\\a _\\\\a \']";\n}\n',
   },
 ]

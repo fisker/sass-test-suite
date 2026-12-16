@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'argument/type/module/error',
-    data: "Error: $module: 1 is not a string.\n  ,\n2 | a {b: meta.get-function(c, $module: 1)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+    data: "Error: $module: 1 is neither a string nor a module reference.\n  ,\n2 | a {b: meta.get-function(c, $module: 1)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'argument/function_ref/input.scss',
@@ -83,11 +83,11 @@ export default [
   },
   {
     name: 'division/input.scss',
-    data: '@use "sass:meta";\na {b: meta.get-function(rgb) / meta.get-function(lighten)}\n',
+    data: '@use "sass:meta";\na {b: meta.get-function(rgb) / meta.get-function(rgb)}\n',
   },
   {
     name: 'division/error',
-    data: 'Error: get-function("rgb") isn\'t a valid CSS value.\n  ,\n2 | a {b: meta.get-function(rgb) / meta.get-function(lighten)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: get-function("rgb") isn\'t a valid CSS value.\n  ,\n2 | a {b: meta.get-function(rgb) / meta.get-function(rgb)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'function_exists/input.scss',
@@ -111,7 +111,55 @@ export default [
   },
   {
     name: 'conflict/error',
-    data: 'Error: This function is available from multiple global modules.\n    ,\n2   | @use "other1" as *;\n    | ================== includes function\n3   | @use "other2" as *;\n    | ================== includes function\n... |\n5   | a {b: meta.get-function(member)}\n    |       ^^^^^^^^^^^^^^^^^^^^^^^^^ function use\n    \'\n  input.scss 5:7  root stylesheet\n',
+    data: 'Error: This function is available from multiple global modules.\n    ,\n2   | @use "other1" as *;\n    | ================== includes function\n3   | @use "other2" as *;\n    | ================== includes function\n... |\n5   | a {b: meta.get-function(member)}\n    |       ^^^^^^^^^^^^^^^^^^^^^^^^^ function use\n    \'\n  input.scss 5:7  root stylesheet\n\n',
+  },
+  {
+    name: 'escape/unquoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@function \\$($arg) {@return $arg + 1}\na {b: meta.get-function(string.unquote("\\\\24"))}\n',
+  },
+  {
+    name: 'escape/unquoted/non_normalized/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will interpret the\nunquoted string `\\24` as its value with escapes resolved in Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string in canonical form instead:\n\nSuggestion: meta.get-function(\\$)\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.get-function(string.unquote("\\\\24"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n\nError: Function not found: \\24\n  ,\n4 | a {b: meta.get-function(string.unquote("\\\\24"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/unquoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@function a-b($arg) {@return $arg + 1}\nc {d: meta.get-function(string.unquote("a\\\\5f b"))}\n',
+  },
+  {
+    name: 'escape/unquoted/dash_insensitive/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will interpret the\nunquoted string `a\\5f b` as its value with escapes resolved in Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string in canonical form instead:\n\nSuggestion: meta.get-function(a_b)\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | c {d: meta.get-function(string.unquote("a\\\\5f b"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n\nError: Function not found: a\\5f b\n  ,\n4 | c {d: meta.get-function(string.unquote("a\\\\5f b"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/unquoted/semantic/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@function \\$($arg) {@return $arg + 1}\na {b: meta.get-function(string.unquote("$"))}\n',
+  },
+  {
+    name: 'escape/unquoted/semantic/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will throw an error or\nthe unquoted string `$` in Dart Sass 3.0.0 because it\nisn\'t a valid CSS identifier.\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.get-function(string.unquote("$"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n\nError: Function not found: $\n  ,\n4 | a {b: meta.get-function(string.unquote("$"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@function \\$($arg) {@return $arg + 1}\na {b: meta.get-function("\\\\24")}\n',
+  },
+  {
+    name: 'escape/quoted/non_normalized/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will interpret the\nquoted string "\\\\24" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.get-function(\\\\24))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.get-function("\\\\24")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n\nError: Function not found: "\\\\24"\n  ,\n3 | a {b: meta.get-function("\\\\24")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n@function a-b($arg) {@return $arg + 1}\nc {d: meta.get-function("a\\\\5f b")}\n',
+  },
+  {
+    name: 'escape/quoted/dash_insensitive/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will interpret the\nquoted string "a\\\\5f b" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.get-function(a\\\\5f\\ b))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | c {d: meta.get-function("a\\\\5f b")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n\nError: Function not found: "a\\\\5f b"\n  ,\n3 | c {d: meta.get-function("a\\\\5f b")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/semantic/input.scss',
+    data: '@use "sass:meta";\n@function \\$($arg) {@return $arg + 1}\na {b: meta.get-function("$")}\n',
+  },
+  {
+    name: 'escape/quoted/semantic/error',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-function() will interpret the\nquoted string "$" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.get-function(\\$))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.get-function("$")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n\nError: Function not found: "$"\n  ,\n3 | a {b: meta.get-function("$")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
   },
   {
     name: 'module/undefined/input.scss',
@@ -127,7 +175,7 @@ export default [
   },
   {
     name: 'module/non_existent/error',
-    data: 'Error: There is no module with the namespace "d".\n  ,\n2 | a {b: meta.get-function("c", $module: "d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: There is no module with namespace "d".\n  ,\n2 | a {b: meta.get-function("c", $module: "d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'module/built_in_but_not_loaded/input.scss',
@@ -135,7 +183,7 @@ export default [
   },
   {
     name: 'module/built_in_but_not_loaded/error',
-    data: 'Error: There is no module with the namespace "color".\n  ,\n2 | a {b: meta.get-function("red", $module: "color")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: There is no module with namespace "color".\n  ,\n2 | a {b: meta.get-function("red", $module: "color")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'module/dash_sensitive/input.scss',
@@ -143,7 +191,7 @@ export default [
   },
   {
     name: 'module/dash_sensitive/error',
-    data: 'Error: There is no module with the namespace "a_b".\n  ,\n3 | c {d: meta.get-function("c", $module: "a_b")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
+    data: 'Error: There is no module with namespace "a_b".\n  ,\n3 | c {d: meta.get-function("c", $module: "a_b")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
   },
   {
     name: 'module/and_css/input.scss',

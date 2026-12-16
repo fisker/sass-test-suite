@@ -70,28 +70,12 @@ export default [
     data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse math.abs instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: abs($number: -3)}\n  |       ^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
   },
   {
-    name: 'percentage_warning/input.scss',
+    name: 'percentage/input.scss',
     data: 'a {b: abs(-7.5%)}\n',
   },
   {
-    name: 'percentage_warning/output.css',
-    data: 'a {\n  b: 7.5%;\n}\n',
-  },
-  {
-    name: 'percentage_warning/warning',
-    data: "DEPRECATION WARNING [abs-percent]: Passing percentage units to the global abs() function is deprecated.\nIn the future, this will emit a CSS abs() function to be resolved by the browser.\nTo preserve current behavior: math.abs(-7.5%)\nTo emit a CSS abs() now: abs(#{-7.5%})\nMore info: https://sass-lang.com/d/abs-percent\n\n  ,\n1 | a {b: abs(-7.5%)}\n  |       ^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
-  },
-  {
-    name: 'math/slash_as_division/input.scss',
-    data: 'b {\n  a: 2px / abs(1.5);\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/output.css',
-    data: 'b {\n  a: 1.3333333333px;\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(2px, abs(1.5)) or calc(2px / abs(1.5))\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 |   a: 2px / abs(1.5);\n  |      ^^^^^^^^^^^^^^\n  '\n    input.scss 2:6  root stylesheet\n",
+    name: 'percentage/output.css',
+    data: 'a {\n  b: abs(-7.5%);\n}\n',
   },
   {
     name: 'case_insensitive/input.scss',

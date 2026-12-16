@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: color(display-p3-linear 0.2597194371 0.2597194371 0.2597194371);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear 0.1894645708 0.1894645708 0.1894645708);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: color(display-p3-linear -0.0135546635 0.1758893866 0.6475247066);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -0.0390027449 0.1117956533 0.5930564766);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: color(display-p3-linear -1.6509563592 0.2073539476 4.2751149466);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -1.6989365329 0.1292367522 5.3615843124);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color(display-p3-linear -23454642624696.52 1139887770977.1968 -49259514031.88749);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -337490788254524.3 16401939202591.645 -708799212406.3163);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: color(display-p3-linear 0.0080819628 0.0571495153 0.1060903074 / 0.4);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -0.0039942293 0.0217614496 0.0561343221 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: color(display-p3-linear 0.0080819628 0.0571495153 0.1060903074 / 0);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -0.0039942293 0.0217614496 0.0561343221 / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: color(display-p3-linear none 0.0586179811 0.1060268486);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear none 0.0220214035 0.0561230884);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: color(display-p3-linear 0.0237473662 none 0.1071783316);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear 0.0019349927 none 0.05654613);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,6 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: color(display-p3-linear 0.0145501492 0.0582546593 none);\n}\n',
+    data: 'a {\n  b: color(display-p3-linear -0.0005803406 0.0223447411 none);\n}\n',
   },
 ]

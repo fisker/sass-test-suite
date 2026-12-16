@@ -97,4 +97,12 @@ export default [
     name: 'missing/blue/output.css',
     data: 'a {\n  b: lab(5.1399777246% -5.9321982521 7.5003938134);\n}\n',
   },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(rgb(none none none), lab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: lab(none none none);\n}\n',
+  },
 ]

@@ -50,6 +50,14 @@ export default [
     data: 'a {\n  value: lch(0% 2 3deg);\n  space: lch;\n  channels: 0% 2 3deg / 1;\n}\n',
   },
   {
+    name: 'unitless/lightness/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(-0% 2 3deg));\n",
+  },
+  {
+    name: 'unitless/lightness/negative_zero/output.css',
+    data: 'a {\n  value: lch(0% 2 3deg);\n  space: lch;\n  channels: 0% 2 3deg / 1;\n}\n',
+  },
+  {
     name: 'unitless/chroma/above_range/input.scss',
     data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(1% 0.5 3deg));\n",
   },
@@ -90,6 +98,14 @@ export default [
     data: 'a {\n  value: lch(1% 0 3deg);\n  space: lch;\n  channels: 1% 0 3deg / 1;\n}\n',
   },
   {
+    name: 'unitless/chroma/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(1% -0 3deg));\n",
+  },
+  {
+    name: 'unitless/chroma/negative_zero/output.css',
+    data: 'a {\n  value: lch(1% 0 3deg);\n  space: lch;\n  channels: 1% 0 3deg / 1;\n}\n',
+  },
+  {
     name: 'unitless/hue/above_range/input.scss',
     data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(1% 2 361deg));\n",
   },
@@ -111,7 +127,7 @@ export default [
   },
   {
     name: 'unitless/hue/degenerate/positive_infinity/output.css',
-    data: 'a {\n  value: lch(1% 2 calc(NaN * 1deg));\n  space: lch;\n  channels: 1% 2 calc(NaN * 1deg) / 1;\n}\n',
+    data: 'a {\n  value: lch(1% 2 0deg);\n  space: lch;\n  channels: 1% 2 0deg / 1;\n}\n',
   },
   {
     name: 'unitless/hue/degenerate/negative_infinity/input.scss',
@@ -119,7 +135,7 @@ export default [
   },
   {
     name: 'unitless/hue/degenerate/negative_infinity/output.css',
-    data: 'a {\n  value: lch(1% 2 calc(NaN * 1deg));\n  space: lch;\n  channels: 1% 2 calc(NaN * 1deg) / 1;\n}\n',
+    data: 'a {\n  value: lch(1% 2 0deg);\n  space: lch;\n  channels: 1% 2 0deg / 1;\n}\n',
   },
   {
     name: 'unitless/hue/degenerate/nan/input.scss',
@@ -127,7 +143,15 @@ export default [
   },
   {
     name: 'unitless/hue/degenerate/nan/output.css',
-    data: 'a {\n  value: lch(1% 2 calc(NaN * 1deg));\n  space: lch;\n  channels: 1% 2 calc(NaN * 1deg) / 1;\n}\n',
+    data: 'a {\n  value: lch(1% 2 0deg);\n  space: lch;\n  channels: 1% 2 0deg / 1;\n}\n',
+  },
+  {
+    name: 'unitless/hue/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(1% 2 -0));\n",
+  },
+  {
+    name: 'unitless/hue/negative_zero/output.css',
+    data: 'a {\n  value: lch(1% 2 0deg);\n  space: lch;\n  channels: 1% 2 0deg / 1;\n}\n',
   },
   {
     name: 'percent/in_range/input.scss',

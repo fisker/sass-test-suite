@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'static/alpha/output.css',
-    data: 'a {\n  b: rgb(from #aaa r g b/25%);\n}\n',
+    data: 'a {\n  b: rgb(from #aaa r g b / 25%);\n}\n',
   },
   {
     name: 'static/no_alpha/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'calc/alpha/output.css',
-    data: 'a {\n  b: rgb(from #aaa calc(r + 2) g b/25%);\n}\n',
+    data: 'a {\n  b: rgb(from #aaa calc(r + 2) g b / 25%);\n}\n',
   },
   {
     name: 'calc/no_alpha/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'var/alpha/output.css',
-    data: 'a {\n  b: rgb(from var(--c) r g b/25%);\n}\n',
+    data: 'a {\n  b: rgb(from var(--c) r g b / 25%);\n}\n',
   },
   {
     name: 'var/no_alpha/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'different_case/alpha/output.css',
-    data: 'a {\n  b: rgb(From #aaa r g b/25%);\n}\n',
+    data: 'a {\n  b: rgb(From #aaa r g b / 25%);\n}\n',
   },
   {
     name: 'different_case/no_alpha/input.scss',
@@ -64,14 +64,6 @@ export default [
   {
     name: 'different_case/no_alpha/output.css',
     data: 'a {\n  b: rgb(From #aaa r g b);\n}\n',
-  },
-  {
-    name: 'slash_list_alpha/input.scss',
-    data: '@use "sass:list";\na {b: rgb(list.slash(from #aaa r g b, 25%))}\n',
-  },
-  {
-    name: 'slash_list_alpha/output.css',
-    data: 'a {\n  b: rgb(from #aaa r g b / 25%);\n}\n',
   },
   {
     name: 'error/quoted/alpha/input.scss',

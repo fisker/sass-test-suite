@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'alpha/output.css',
-    data: 'a {\n  b: rgba(224, 64, 80, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(87.8431372549%, 25.0980392157%, 31.3725490196%, 0.7);\n}\n',
   },
   {
     name: 'explicit_space/input.scss',

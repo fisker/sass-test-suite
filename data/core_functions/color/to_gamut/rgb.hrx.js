@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'local_minde/out_of_gamut/output.css',
-    data: 'a {\n  b: rgb(255, 222.6637650714, 237.9231048356);\n}\n',
+    data: 'a {\n  b: rgb(100%, 87.3191235574%, 93.3031783669%);\n}\n',
   },
   {
     name: 'local_minde/to_white/input.scss',

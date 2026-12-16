@@ -113,4 +113,12 @@ export default [
     name: 'uppercase/type/interpolation/output.css',
     data: 'a {\n  b: type(0);\n}\n',
   },
+  {
+    name: 'escaped/input.scss',
+    data: 'a {b: \\75 rl(http://example.org)}\n',
+  },
+  {
+    name: 'escaped/output.css',
+    data: 'a {\n  b: url(http://example.org);\n}\n',
+  },
 ]

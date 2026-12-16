@@ -89,4 +89,12 @@ export default [
     name: 'missing/blue/output.css',
     data: 'a {\n  b: lch(18.3483752329% 30.8320028773 124.8397077198deg);\n}\n',
   },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(srgb none none none), lch)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: lch(none none none);\n}\n',
+  },
 ]

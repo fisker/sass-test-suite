@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'local_minde/out_of_gamut/output.css',
-    data: 'a {\n  b: color(rec2020 1 0.572094984 0.7959437908);\n}\n',
+    data: 'a {\n  b: color(rec2020 1 0.594237338 0.7988213133);\n}\n',
   },
   {
     name: 'local_minde/to_white/input.scss',

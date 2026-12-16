@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'calculation/arg_4/output.css',
-    data: 'a {\n  value: oklch(1% 0.2 3deg/calc(1px + 1%));\n  type: string;\n}\n',
+    data: 'a {\n  value: oklch(1% 0.2 3deg / calc(1px + 1%));\n  type: string;\n}\n',
   },
   {
     name: 'var/arg_1/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'var/arg_4/output.css',
-    data: 'a {\n  value: oklch(1% 0.2 3deg/var(--foo));\n  type: string;\n}\n',
+    data: 'a {\n  value: oklch(1% 0.2 3deg / var(--foo));\n  type: string;\n}\n',
   },
   {
     name: 'multi_argument_var/1_of_2/input.scss',
@@ -95,6 +95,6 @@ export default [
   },
   {
     name: 'multi_argument_var/1_of_1/alpha/output.css',
-    data: 'a {\n  value: oklch(var(--foo)/0.4);\n  type: string;\n}\n',
+    data: 'a {\n  value: oklch(var(--foo) / 0.4);\n  type: string;\n}\n',
   },
 ]

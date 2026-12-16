@@ -66,27 +66,35 @@ export default [
     data: 'a {\n  value: hsla(179.5022543706, 556.250481638%, 8.7700702541%, 0);\n  space: hwb;\n  channels: 179.5022543706deg -40.0134877742% 42.4463717177% / 0;\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\n@use \'core_functions/color/utils\';\n@include utils.inspect(color.to-space(color(xyz none 0.2 0.3), hwb));\n',
   },
   {
-    name: 'missing/red/output.css',
+    name: 'missing/x/output.css',
     data: 'a {\n  value: hsl(355.8794204538, 2697.9214173204%, -2.5244914397%);\n  space: hwb;\n  channels: 175.8794204538deg -70.6332866707% 34.4156962088% / 1;\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\n@use \'core_functions/color/utils\';\n@include utils.inspect(color.to-space(color(xyz 0.1 none 0.3), hwb));\n',
   },
   {
-    name: 'missing/green/output.css',
+    name: 'missing/y/output.css',
     data: 'a {\n  value: hsl(290.3526254976, 328.3439800543%, 14.0892871543%);\n  space: hwb;\n  channels: 290.3526254976deg -32.1720390494% 39.6493866421% / 1;\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\n@use \'core_functions/color/utils\';\na {b: color.to-space(color(xyz 0.1 0.2 none), hwb)}\n',
   },
   {
-    name: 'missing/blue/output.css',
+    name: 'missing/z/output.css',
     data: 'a {\n  b: hsl(93.2964667331, 215.664278299%, 17.8710983929%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(xyz none none none), hwb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: red;\n}\n',
   },
 ]

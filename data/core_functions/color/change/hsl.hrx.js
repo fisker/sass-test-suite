@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'hue/max/output.css',
-    data: 'a {\n  b: rgb(255, 0, 4.25);\n}\n',
+    data: 'a {\n  b: rgb(100%, 0%, 1.6666666667%);\n}\n',
   },
   {
     name: 'hue/above_max/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'hue/middle/output.css',
-    data: 'a {\n  b: rgb(0, 255, 12.75);\n}\n',
+    data: 'a {\n  b: rgb(0%, 100%, 5%);\n}\n',
   },
   {
     name: 'hue/fraction/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'hue/fraction/output.css',
-    data: 'a {\n  b: rgb(255, 2.125, 0);\n}\n',
+    data: 'a {\n  b: rgb(100%, 0.8333333333%, 0%);\n}\n',
   },
   {
     name: 'hue/none/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'saturation/min/output.css',
-    data: 'a {\n  b: rgb(190.5, 190.5, 190.5);\n}\n',
+    data: 'a {\n  b: rgb(74.7058823529%, 74.7058823529%, 74.7058823529%);\n}\n',
   },
   {
     name: 'saturation/high/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'saturation/high/output.css',
-    data: 'a {\n  b: rgb(239.52, 141.48, 239.52);\n}\n',
+    data: 'a {\n  b: rgb(93.9294117647%, 55.4823529412%, 93.9294117647%);\n}\n',
   },
   {
     name: 'saturation/low/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'saturation/low/output.css',
-    data: 'a {\n  b: rgb(199.53, 181.47, 199.53);\n}\n',
+    data: 'a {\n  b: rgb(78.2470588235%, 71.1647058824%, 78.2470588235%);\n}\n',
   },
   {
     name: 'saturation/above_range/input.scss',
@@ -103,7 +103,7 @@ export default [
   },
   {
     name: 'saturation/below_range/output.css',
-    data: 'a {\n  b: rgb(177.6, 203.4, 177.6);\n}\n',
+    data: 'a {\n  b: rgb(69.6470588235%, 79.7647058824%, 69.6470588235%);\n}\n',
   },
   {
     name: 'saturation/none/input.scss',
@@ -127,7 +127,7 @@ export default [
   },
   {
     name: 'lightness/fraction/output.css',
-    data: 'a {\n  b: rgb(2.55, 0, 0);\n}\n',
+    data: 'a {\n  b: rgb(1%, 0%, 0%);\n}\n',
   },
   {
     name: 'lightness/min/input.scss',
@@ -143,7 +143,7 @@ export default [
   },
   {
     name: 'lightness/high/output.css',
-    data: 'a {\n  b: rgb(255, 66.3, 66.3);\n}\n',
+    data: 'a {\n  b: rgb(100%, 26%, 26%);\n}\n',
   },
   {
     name: 'lightness/low/input.scss',
@@ -151,7 +151,7 @@ export default [
   },
   {
     name: 'lightness/low/output.css',
-    data: 'a {\n  b: rgb(137.7, 0, 0);\n}\n',
+    data: 'a {\n  b: rgb(54%, 0%, 0%);\n}\n',
   },
   {
     name: 'lightness/above_range/input.scss',
@@ -183,7 +183,7 @@ export default [
   },
   {
     name: 'all/output.css',
-    data: 'a {\n  b: rgb(151.776, 104.7744, 93.024);\n}\n',
+    data: 'a {\n  b: rgb(59.52%, 41.088%, 36.48%);\n}\n',
   },
   {
     name: 'alpha_input/input.scss',
@@ -191,7 +191,7 @@ export default [
   },
   {
     name: 'alpha_input/output.css',
-    data: 'a {\n  b: rgba(151.776, 104.7744, 93.024, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(59.52%, 41.088%, 36.48%, 0.7);\n}\n',
   },
   {
     name: 'alpha_arg/input.scss',
@@ -199,7 +199,7 @@ export default [
   },
   {
     name: 'alpha_arg/output.css',
-    data: 'a {\n  b: rgba(151.776, 104.7744, 93.024, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(59.52%, 41.088%, 36.48%, 0.7);\n}\n',
   },
   {
     name: 'units/hue/deg/input.scss',
@@ -218,24 +218,12 @@ export default [
     data: 'a {\n  b: yellow;\n}\n',
   },
   {
-    name: 'units/hue/unknown/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $hue: 60in)}\n',
-  },
-  {
-    name: 'units/hue/unknown/output.css',
-    data: 'a {\n  b: yellow;\n}\n',
-  },
-  {
-    name: 'units/hue/unknown/warning',
-    data: "DEPRECATION WARNING [function-units]: $hue: Passing a unit other than deg (60in) is deprecated.\n\nTo preserve current behavior: calc($hue / 1in)\n\nSee https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $hue: 60in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
     name: 'units/hue/angle/input.scss',
     data: '@use "sass:color";\na {b: color.change(red, $hue: 60rad)}\n',
   },
   {
     name: 'units/hue/angle/output.css',
-    data: 'a {\n  b: rgb(0, 179.576224164, 255);\n}\n',
+    data: 'a {\n  b: rgb(0%, 70.4220486918%, 100%);\n}\n',
   },
   {
     name: 'units/saturation/percent/input.scss',
@@ -243,31 +231,7 @@ export default [
   },
   {
     name: 'units/saturation/percent/output.css',
-    data: 'a {\n  b: rgb(191.25, 63.75, 63.75);\n}\n',
-  },
-  {
-    name: 'units/saturation/unitless/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $saturation: 50)}\n',
-  },
-  {
-    name: 'units/saturation/unitless/output.css',
-    data: 'a {\n  b: rgb(191.25, 63.75, 63.75);\n}\n',
-  },
-  {
-    name: 'units/saturation/unitless/warning',
-    data: "DEPRECATION WARNING [function-units]: $saturation: Passing a number without unit % (50) is deprecated.\n\nTo preserve current behavior: $saturation * 1%\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $saturation: 50)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
-    name: 'units/saturation/unknown/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $saturation: 50in)}\n',
-  },
-  {
-    name: 'units/saturation/unknown/output.css',
-    data: 'a {\n  b: rgb(191.25, 63.75, 63.75);\n}\n',
-  },
-  {
-    name: 'units/saturation/unknown/warning',
-    data: "DEPRECATION WARNING [function-units]: $saturation: Passing a number without unit % (50in) is deprecated.\n\nTo preserve current behavior: calc($saturation / 1in * 1%)\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $saturation: 50in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
+    data: 'a {\n  b: rgb(75%, 25%, 25%);\n}\n',
   },
   {
     name: 'units/lightness/percent/input.scss',
@@ -278,35 +242,11 @@ export default [
     data: 'a {\n  b: #990000;\n}\n',
   },
   {
-    name: 'units/lightness/unitless/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $lightness: 30)}\n',
-  },
-  {
-    name: 'units/lightness/unitless/output.css',
-    data: 'a {\n  b: #990000;\n}\n',
-  },
-  {
-    name: 'units/lightness/unitless/warning',
-    data: "DEPRECATION WARNING [function-units]: $lightness: Passing a number without unit % (30) is deprecated.\n\nTo preserve current behavior: $lightness * 1%\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $lightness: 30)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
-    name: 'units/lightness/unknown/input.scss',
-    data: '@use "sass:color";\na {b: color.change(red, $lightness: 30in)}\n',
-  },
-  {
-    name: 'units/lightness/unknown/output.css',
-    data: 'a {\n  b: #990000;\n}\n',
-  },
-  {
-    name: 'units/lightness/unknown/warning',
-    data: "DEPRECATION WARNING [function-units]: $lightness: Passing a number without unit % (30in) is deprecated.\n\nTo preserve current behavior: calc($lightness / 1in * 1%)\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.change(red, $lightness: 30in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
     name: 'named/input.scss',
     data: '@use "sass:color";\na {b: color.change($color: black, $hue: 12, $saturation: 24%, $lightness: 48%)}\n',
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: rgb(151.776, 104.7744, 93.024);\n}\n',
+    data: 'a {\n  b: rgb(59.52%, 41.088%, 36.48%);\n}\n',
   },
 ]

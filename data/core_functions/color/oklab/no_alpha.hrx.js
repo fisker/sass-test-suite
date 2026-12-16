@@ -47,7 +47,15 @@ export default [
   },
   {
     name: 'unitless/a/degenerate/nan/output.css',
-    data: 'a {\n  value: oklab(1% calc(NaN) -300);\n  space: oklab;\n  channels: 1% calc(NaN) -300 / 1;\n}\n',
+    data: 'a {\n  value: oklab(1% 0 -300);\n  space: oklab;\n  channels: 1% 0 -300 / 1;\n}\n',
+  },
+  {
+    name: 'unitless/a/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(oklab(1% -0 -300));\n",
+  },
+  {
+    name: 'unitless/a/negative_zero/output.css',
+    data: 'a {\n  value: oklab(1% 0 -300);\n  space: oklab;\n  channels: 1% 0 -300 / 1;\n}\n',
   },
   {
     name: 'unitless/b/degenerate/positive_infinity/input.scss',
@@ -71,7 +79,15 @@ export default [
   },
   {
     name: 'unitless/b/degenerate/nan/output.css',
-    data: 'a {\n  value: oklab(1% 2 calc(NaN));\n  space: oklab;\n  channels: 1% 2 calc(NaN) / 1;\n}\n',
+    data: 'a {\n  value: oklab(1% 2 0);\n  space: oklab;\n  channels: 1% 2 0 / 1;\n}\n',
+  },
+  {
+    name: 'unitless/b/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(oklab(1% 2 -0));\n",
+  },
+  {
+    name: 'unitless/b/negative_zero/output.css',
+    data: 'a {\n  value: oklab(1% 2 0);\n  space: oklab;\n  channels: 1% 2 0 / 1;\n}\n',
   },
   {
     name: 'unitless/lightness/in_range/input.scss',
@@ -119,6 +135,14 @@ export default [
   },
   {
     name: 'unitless/lightness/degenerate/nan/output.css',
+    data: 'a {\n  value: oklab(0% 2 -3);\n  space: oklab;\n  channels: 0% 2 -3 / 1;\n}\n',
+  },
+  {
+    name: 'unitless/lightness/negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(oklab(-0% 2 -3));\n",
+  },
+  {
+    name: 'unitless/lightness/negative_zero/output.css',
     data: 'a {\n  value: oklab(0% 2 -3);\n  space: oklab;\n  channels: 0% 2 -3 / 1;\n}\n',
   },
   {

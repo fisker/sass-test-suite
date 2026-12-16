@@ -49,4 +49,20 @@ export default [
     name: 'new-line/sass/raw/error',
     data: "Error: Expected '.\n  ,\n2 |   b: 'line1\n  |            ^\n  '\n  input.sass 2:12  root stylesheet\n",
   },
+  {
+    name: 'escape/max_valid/input.scss',
+    data: '// Regression test. This used to be parsed incorrectly as U+FFFD REPLACEMENT\n// CHARACTER.\na {b: "\\10FFFF"}\n',
+  },
+  {
+    name: 'escape/max_valid/output.css',
+    data: 'a {\n  b: "\\10ffff";\n}\n',
+  },
+  {
+    name: 'escape/min_invalid/input.scss',
+    data: '// This one should be parsed as a replacement character.\na {b: "\\110000"}\n',
+  },
+  {
+    name: 'escape/min_invalid/output.css',
+    data: '@charset "UTF-8";\na {\n  b: "�";\n}\n',
+  },
 ]

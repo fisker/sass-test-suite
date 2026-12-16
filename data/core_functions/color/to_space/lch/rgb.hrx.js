@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(118.9132853673, 118.9132853673, 118.9132853673);\n}\n',
+    data: 'a {\n  b: rgb(46.6326609284%, 46.6326609284%, 46.6326609284%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: rgb(50.3195306005, 16.4012435608, 12.9749871225);\n}\n',
+    data: 'a {\n  b: rgb(19.7331492551%, 6.4318602199%, 5.0882302441%);\n}\n',
   },
   {
     name: 'float/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'float/output.css',
-    data: 'a {\n  b: rgb(51.5386378704, 15.8847345936, 12.2512406149);\n}\n',
+    data: 'a {\n  b: rgb(20.2112305374%, 6.2293076838%, 4.8044080843%);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: rgba(50.3195306005, 16.4012435608, 12.9749871225, 0.4);\n}\n',
+    data: 'a {\n  b: rgba(19.7331492551%, 6.4318602199%, 5.0882302441%, 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: rgba(50.3195306005, 16.4012435608, 12.9749871225, 0);\n}\n',
+    data: 'a {\n  b: rgba(19.7331492551%, 6.4318602199%, 5.0882302441%, 0);\n}\n',
   },
   {
     name: 'missing/lightness/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'missing/chroma/output.css',
-    data: 'a {\n  b: rgb(27.4643698292, 27.4643698292, 27.4643698292);\n}\n',
+    data: 'a {\n  b: rgb(10.7703411095%, 10.7703411095%, 10.7703411095%);\n}\n',
   },
   {
     name: 'missing/hue/input.scss',
@@ -95,6 +95,30 @@ export default [
   },
   {
     name: 'missing/hue/output.css',
-    data: 'a {\n  b: rgb(50.8524583137, 14.2717063113, 28.2183712056);\n}\n',
+    data: 'a {\n  b: rgb(19.9421405152%, 5.5967475731%, 11.0660279238%);\n}\n',
+  },
+  {
+    name: 'missing/non_hue/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lch(none none 10deg), rgb)}\n',
+  },
+  {
+    name: 'missing/non_hue/output.css',
+    data: 'a {\n  b: black;\n}\n',
+  },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lch(50% none none), rgb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: rgb(46.6326609284%, 46.6326609284%, 46.6326609284%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lch(none none none), rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: black;\n}\n',
   },
 ]

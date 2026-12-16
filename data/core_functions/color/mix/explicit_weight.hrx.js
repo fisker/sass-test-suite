@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'even/output.css',
-    data: 'a {\n  b: rgb(73, 146.5, 151);\n}\n',
+    data: 'a {\n  b: rgb(28.6274509804%, 57.4509803922%, 59.2156862745%);\n}\n',
   },
   {
     name: 'first/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'firstwards/output.css',
-    data: 'a {\n  b: rgb(133.48, 212.44, 117.4);\n}\n',
+    data: 'a {\n  b: rgb(52.3450980392%, 83.3098039216%, 46.0392156863%);\n}\n',
   },
   {
     name: 'lastwards/input.scss',
@@ -39,6 +39,6 @@ export default [
   },
   {
     name: 'lastwards/output.css',
-    data: 'a {\n  b: rgb(62.92, 135.51, 156.6);\n}\n',
+    data: 'a {\n  b: rgb(24.6745098039%, 53.1411764706%, 61.4117647059%);\n}\n',
   },
 ]

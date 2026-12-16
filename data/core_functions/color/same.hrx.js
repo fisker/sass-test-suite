@@ -59,7 +59,7 @@ export default [
   },
   {
     name: 'true/different_space/one_none/input.scss',
-    data: '@use "sass:color";\na {\n  b: color.same(\n    color(rec2020 0.5 none 0.2),\n    oklab(44.66886691637825% 0.2366736512579 0.01872833430856)\n  );\n}\n',
+    data: '@use "sass:color";\na {\n  b: color.same(\n    color(rec2020 0.5 none 0.2),\n    oklab(39.853163697274695% 0.20545316630805804 0.044516505430218456)\n  );\n}\n',
   },
   {
     name: 'true/different_space/one_none/output.css',

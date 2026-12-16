@@ -75,7 +75,7 @@ export default [
   },
   {
     name: 'first/undecided/and_slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join((), list.slash(1, 2, 3))}\n',
+    data: '@use "sass:list";\na {b: list.join((), 1 / 2 / 3)}\n',
   },
   {
     name: 'first/undecided/and_slash/output.css',
@@ -123,7 +123,7 @@ export default [
   },
   {
     name: 'second/undecided/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(1, 2, 3), ())}\n',
+    data: '@use "sass:list";\na {b: list.join(1 / 2 / 3, ())}\n',
   },
   {
     name: 'second/undecided/slash/output.css',
@@ -179,7 +179,7 @@ export default [
   },
   {
     name: 'map/first/slash/input.scss',
-    data: '@use "sass:list";\n@use "core_functions/list/utils";\na {b: list.join(utils.$empty-map, list.slash(1, 2, 3))}\n',
+    data: '@use "sass:list";\n@use "core_functions/list/utils";\na {b: list.join(utils.$empty-map, 1 / 2 / 3)}\n',
   },
   {
     name: 'map/first/slash/output.css',
@@ -203,7 +203,7 @@ export default [
   },
   {
     name: 'map/second/slash/input.scss',
-    data: '@use "sass:list";\n@use "core_functions/list/utils";\na {b: list.join(list.slash(1, 2, 3), utils.$empty-map)}\n',
+    data: '@use "sass:list";\n@use "core_functions/list/utils";\na {b: list.join(1 / 2 / 3, utils.$empty-map)}\n',
   },
   {
     name: 'map/second/slash/output.css',

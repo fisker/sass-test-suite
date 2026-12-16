@@ -34,14 +34,6 @@ export default [
     data: 'Error: $alpha: Expected 0.4px to have unit "%" or no units.\n  ,\n1 | a {b: oklab(1% 2 3/0.4px)}\n  |       ^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 1:7  root stylesheet\n',
   },
   {
-    name: 'unit/alpha/slash_list/input.scss',
-    data: "@use 'sass:list';\na {b: oklab(list.slash(1% 2 3, 0.4px))}\n",
-  },
-  {
-    name: 'unit/alpha/slash_list/error',
-    data: 'Error: $alpha: Expected 0.4px to have unit "%" or no units.\n  ,\n2 | a {b: oklab(list.slash(1% 2 3, 0.4px))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
-  },
-  {
     name: 'type/lightness/input.scss',
     data: 'a {b: oklab(c 2 3)}\n',
   },
@@ -66,12 +58,12 @@ export default [
     data: "Error: $channels: Expected b channel to be a number, was c.\n  ,\n1 | a {b: oklab(1% 2 c)}\n  |       ^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
   },
   {
-    name: 'type/alpha/slash_list/input.scss',
-    data: "@use 'sass:list';\na {b: oklab(list.slash(1% 2 3, c))}\n",
+    name: 'type/alpha/slash/input.scss',
+    data: 'a {b: oklab(1% 2 3 / c)}\n',
   },
   {
-    name: 'type/alpha/slash_list/error',
-    data: "Error: $channels: c is not a number.\n  ,\n2 | a {b: oklab(list.slash(1% 2 3, c))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+    name: 'type/alpha/slash/error',
+    data: "Error: $channels: c is not a number.\n  ,\n1 | a {b: oklab(1% 2 3 / c)}\n  |       ^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
   },
   {
     name: 'list/bracketed/input.scss',
@@ -91,11 +83,11 @@ export default [
   },
   {
     name: 'list/slash/three/input.scss',
-    data: "@use 'sass:list';\na {b: oklab(list.slash(1%, 2, 3))}\n",
+    data: 'a {b: oklab(1% / 2 / 3)}\n',
   },
   {
     name: 'list/slash/three/error',
-    data: "Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.\n  ,\n2 | a {b: oklab(list.slash(1%, 2, 3))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+    data: "Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.\n  ,\n1 | a {b: oklab(1% / 2 / 3)}\n  |       ^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
   },
   {
     name: 'list/slash/one/input.scss',

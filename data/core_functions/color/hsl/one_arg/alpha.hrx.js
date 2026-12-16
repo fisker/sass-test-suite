@@ -74,27 +74,11 @@ export default [
     data: 'a {\n  b: hsla(0, 100%, 50%, 0);\n}\n',
   },
   {
-    name: 'slash_list/input.scss',
-    data: '@use "sass:list";\na {b: hsl(list.slash(180 60% 50%, 0))}\n',
-  },
-  {
-    name: 'slash_list/output.css',
-    data: 'a {\n  b: hsla(180, 60%, 50%, 0);\n}\n',
-  },
-  {
     name: 'missing/slash/input.scss',
     data: 'a {b: hsl(180 60% 50% / none)}\n',
   },
   {
     name: 'missing/slash/output.css',
-    data: 'a {\n  b: hsl(180deg 60% 50% / none);\n}\n',
-  },
-  {
-    name: 'missing/slash_list/input.scss',
-    data: "@use 'sass:list';\na {b: hsl(list.slash(180 60% 50%, none))}\n",
-  },
-  {
-    name: 'missing/slash_list/output.css',
     data: 'a {\n  b: hsl(180deg 60% 50% / none);\n}\n',
   },
 ]

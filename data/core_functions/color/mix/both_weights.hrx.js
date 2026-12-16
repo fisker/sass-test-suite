@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'mixed/firstwards/output.css',
-    data: 'a {\n  b: rgba(121.4247787611, 199.296460177, 124.0973451327, 0.615);\n}\n',
+    data: 'a {\n  b: rgba(47.6175602985%, 78.1554745792%, 48.6656255423%, 0.615);\n}\n',
   },
   {
     name: 'mixed/lastwards/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'mixed/lastwards/output.css',
-    data: 'a {\n  b: rgba(29, 98.5277777778, 175.4444444444, 0.49);\n}\n',
+    data: 'a {\n  b: rgba(11.3725490196%, 38.6383442266%, 68.8017429194%, 0.49);\n}\n',
   },
   {
     name: 'contradiction/input.scss',

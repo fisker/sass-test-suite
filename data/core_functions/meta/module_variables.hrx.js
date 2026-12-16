@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'multiple/output.css',
-    data: 'a {\n  b: ("c": c value, "d": d value, "e": e value);\n}\n',
+    data: 'a {\n  b: (c: c value, d: d value, e: e value);\n}\n',
   },
   {
     name: 'dash_sensitive/input.scss',
@@ -35,7 +35,19 @@ export default [
   },
   {
     name: 'dash_sensitive/output.css',
-    data: 'a {\n  b: ("c-d": c-d value, "e-f": e_f value);\n}\n',
+    data: 'a {\n  b: (c-d: c-d value, e-f: e_f value);\n}\n',
+  },
+  {
+    name: 'escaped/input.scss',
+    data: '@use "sass:meta";\n@use "other";\n\na {b: meta.inspect(meta.module-variables("other"))}\n',
+  },
+  {
+    name: 'escaped/_other.scss',
+    data: '$\\24: null;\n',
+  },
+  {
+    name: 'escaped/output.css',
+    data: 'a {\n  b: (\\$: null);\n}\n',
   },
   {
     name: 'as/input.scss',
@@ -47,7 +59,7 @@ export default [
   },
   {
     name: 'as/output.css',
-    data: 'b {\n  c: ("d": d value, "e": e value, "f": f value);\n}\n',
+    data: 'b {\n  c: (d: d value, e: e value, f: f value);\n}\n',
   },
   {
     name: 'through_import/input.scss',
@@ -63,7 +75,7 @@ export default [
   },
   {
     name: 'through_import/output.css',
-    data: 'a {\n  b: ("c": c value, "d": d value, "e": e value);\n}\n',
+    data: 'a {\n  b: (c: c value, d: d value, e: e value);\n}\n',
   },
   {
     name: 'through_import/warning',
@@ -91,7 +103,7 @@ export default [
   },
   {
     name: 'through_forward/bare/output.css',
-    data: 'a {\n  b: ("c": c value, "d": d value, "e": e value);\n}\n',
+    data: 'a {\n  b: (c: c value, d: d value, e: e value);\n}\n',
   },
   {
     name: 'through_forward/as/input.scss',
@@ -107,7 +119,7 @@ export default [
   },
   {
     name: 'through_forward/as/output.css',
-    data: 'a {\n  b: ("c-d": d value, "c-e": e value, "c-f": f value);\n}\n',
+    data: 'a {\n  b: (c-d: d value, c-e: e value, c-f: f value);\n}\n',
   },
   {
     name: 'through_forward/show/input.scss',
@@ -123,7 +135,7 @@ export default [
   },
   {
     name: 'through_forward/show/output.css',
-    data: 'a {\n  b: ("c": c value, "d": d value);\n}\n',
+    data: 'a {\n  b: (c: c value, d: d value);\n}\n',
   },
   {
     name: 'through_forward/hide/input.scss',
@@ -139,7 +151,19 @@ export default [
   },
   {
     name: 'through_forward/hide/output.css',
-    data: 'a {\n  b: ("e": e value);\n}\n',
+    data: 'a {\n  b: (e: e value);\n}\n',
+  },
+  {
+    name: 'module_value/input.scss',
+    data: '@use "sass:meta";\n@use "other";\n\na {b: meta.inspect(meta.module-variables(meta.get-module("other")))}\n',
+  },
+  {
+    name: 'module_value/_other.scss',
+    data: '$c: c value;\n$d: d value;\n$e: e value;\n',
+  },
+  {
+    name: 'module_value/output.css',
+    data: 'a {\n  b: (c: c value, d: d value, e: e value);\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -151,7 +175,7 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: ("c": c value, "d": d value, "e": e value);\n}\n',
+    data: 'a {\n  b: (c: c value, d: d value, e: e value);\n}\n',
   },
   {
     name: 'error/type/input.scss',
@@ -159,7 +183,7 @@ export default [
   },
   {
     name: 'error/type/error',
-    data: "Error: $module: 1 is not a string.\n  ,\n2 | a {b: meta.inspect(meta.module-variables(1))}\n  |                    ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:20  root stylesheet\n",
+    data: "Error: $module: 1 is neither a string nor a module reference.\n  ,\n2 | a {b: meta.inspect(meta.module-variables(1))}\n  |                    ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:20  root stylesheet\n",
   },
   {
     name: 'error/too_few_args/input.scss',

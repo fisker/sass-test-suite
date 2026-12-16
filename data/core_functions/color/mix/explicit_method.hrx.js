@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'srgb/output.css',
-    data: 'a {\n  b: rgb(187.5160306784, 92.3735312967, 0);\n}\n',
+    data: 'a {\n  b: rgb(73.5356983052%, 36.224914234%, 0%);\n}\n',
   },
   {
     name: 'non_srgb/input.scss',

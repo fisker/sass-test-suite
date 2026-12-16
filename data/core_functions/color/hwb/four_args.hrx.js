@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'hue/degenerate/positive_infinity/output.css',
-    data: 'a {\n  b: hsla(0, 0%, 30%, 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0.5);\n}\n',
   },
   {
     name: 'hue/degenerate/negative_infinity/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'hue/degenerate/negative_infinity/output.css',
-    data: 'a {\n  b: hsla(0, 0%, 30%, 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0.5);\n}\n',
   },
   {
     name: 'hue/degenerate/nan/input.scss',
@@ -31,7 +31,15 @@ export default [
   },
   {
     name: 'hue/degenerate/nan/output.css',
-    data: 'a {\n  b: hsla(0, 0%, 30%, 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0.5);\n}\n',
+  },
+  {
+    name: 'hue/negative_zero/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(-0, 30%, 40%, 0.5)}\n',
+  },
+  {
+    name: 'hue/negative_zero/output.css',
+    data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0.5);\n}\n',
   },
   {
     name: 'whiteness/above_max/input.scss',
@@ -63,7 +71,7 @@ export default [
   },
   {
     name: 'whiteness/degenerate/positive_infinity/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 100%, 50%, 0.5);\n}\n',
   },
   {
     name: 'whiteness/degenerate/negative_infinity/input.scss',
@@ -71,7 +79,7 @@ export default [
   },
   {
     name: 'whiteness/degenerate/negative_infinity/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 0%, 0%, 0.5);\n}\n',
   },
   {
     name: 'whiteness/degenerate/nan/input.scss',
@@ -79,7 +87,15 @@ export default [
   },
   {
     name: 'whiteness/degenerate/nan/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 100%, 30%, 0.5);\n}\n',
+  },
+  {
+    name: 'whiteness/negative_zero/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(0, -0%, 40%, 0.5)}\n',
+  },
+  {
+    name: 'whiteness/negative_zero/output.css',
+    data: 'a {\n  b: hsla(0, 100%, 30%, 0.5);\n}\n',
   },
   {
     name: 'blackness/above_max/input.scss',
@@ -111,7 +127,7 @@ export default [
   },
   {
     name: 'blackness/degenerate/positive_infinity/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 100%, 50%, 0.5);\n}\n',
   },
   {
     name: 'blackness/degenerate/negative_infinity/input.scss',
@@ -119,7 +135,7 @@ export default [
   },
   {
     name: 'blackness/degenerate/negative_infinity/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 0%, 0%, 0.5);\n}\n',
   },
   {
     name: 'blackness/degenerate/nan/input.scss',
@@ -127,7 +143,15 @@ export default [
   },
   {
     name: 'blackness/degenerate/nan/output.css',
-    data: 'a {\n  b: hsla(calc(NaN), calc(NaN * 1%), calc(NaN * 1%), 0.5);\n}\n',
+    data: 'a {\n  b: hsla(0, 100%, 65%, 0.5);\n}\n',
+  },
+  {
+    name: 'blackness/negative_zero/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(0, 40%, -0%, 0.5)}\n',
+  },
+  {
+    name: 'blackness/negative_zero/output.css',
+    data: 'a {\n  b: hsla(0, 100%, 70%, 0.5);\n}\n',
   },
   {
     name: 'alpha/percent/negative/input.scss',
@@ -239,6 +263,14 @@ export default [
   },
   {
     name: 'alpha/degenerate/nan/output.css',
+    data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0);\n}\n',
+  },
+  {
+    name: 'alpha/negative_zero/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(0, 30%, 40%, -0)}\n',
+  },
+  {
+    name: 'alpha/negative_zero/output.css',
     data: 'a {\n  b: hsla(0, 33.3333333333%, 45%, 0);\n}\n',
   },
   {

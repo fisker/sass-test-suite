@@ -241,4 +241,32 @@ export default [
     name: 'after_close_paren/silent/output.css',
     data: '',
   },
+  {
+    name: 'loud/repeated_use/input.scss',
+    data: '// Regression test for sass/dart-sass#2851\n/* before */\n@use "other" as *;\n/* between */\n@use "other" as *;\n/* after */\n',
+  },
+  {
+    name: 'loud/repeated_use/_other.scss',
+    data: 'a {b: c}\n',
+  },
+  {
+    name: 'loud/repeated_use/output.css',
+    data: '/* before */\na {\n  b: c;\n}\n/* between */\n/* after */\n',
+  },
+  {
+    name: 'loud/skip/input.scss',
+    data: '// Regression test for sass/dart-sass#2851\n/* before */\n@use "upstream";\n@use "midstream";\n',
+  },
+  {
+    name: 'loud/skip/_midstream.scss',
+    data: '@use "upstream";\n',
+  },
+  {
+    name: 'loud/skip/_upstream.scss',
+    data: 'a {b: c}\n',
+  },
+  {
+    name: 'loud/skip/output.css',
+    data: '/* before */\na {\n  b: c;\n}\n',
+  },
 ]

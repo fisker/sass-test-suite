@@ -35,15 +35,11 @@ export default [
   },
   {
     name: 'preserves_units/input.scss',
-    data: '@use "sass:math";\na {b: math.ceil(7px / 4em) * 1em}\n',
+    data: '@use "sass:math";\na {b: math.ceil(math.div(7px, 4em)) * 1em}\n',
   },
   {
     name: 'preserves_units/output.css',
     data: 'a {\n  b: 2px;\n}\n',
-  },
-  {
-    name: 'preserves_units/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(7px, 4em)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.ceil(7px / 4em) * 1em}\n  |                 ^^^^^^^^^\n  '\n    input.scss 2:17  root stylesheet\n",
   },
   {
     name: 'named/input.scss',

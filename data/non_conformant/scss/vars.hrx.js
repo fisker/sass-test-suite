@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'div {\n  content: 1 2 hello;\n  content: 1/2 3/4 5;\n}\n',
+    data: 'div {\n  content: 1 2 hello;\n  content: 1 / 2 3 / 4 5;\n}\n',
   },
 ]

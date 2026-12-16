@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(187.5160306784, 187.5160306784, 187.5160306784);\n}\n',
+    data: 'a {\n  b: rgb(73.5356983052%, 73.5356983052%, 73.5356983052%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: rgb(109.6963970696, 171.2215276397, 236.5503345783);\n}\n',
+    data: 'a {\n  b: rgb(43.0181949293%, 67.1456971136%, 92.7648370895%);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: rgba(78.6613223953, 124.7530916647, 151.5148395665, 0.4);\n}\n',
+    data: 'a {\n  b: rgba(30.8475774099%, 48.922781045%, 59.4175841437%, 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: rgba(78.6613223953, 124.7530916647, 151.5148395665, 0);\n}\n',
+    data: 'a {\n  b: rgba(30.8475774099%, 48.922781045%, 59.4175841437%, 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: rgb(0, 125.9369265301, 151.9484693152);\n}\n',
+    data: 'a {\n  b: rgb(0%, 49.3870300118%, 59.5876350256%);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: rgb(98.1356471296, 0, 154.9441716243);\n}\n',
+    data: 'a {\n  b: rgb(38.4845675018%, 0%, 60.7624202448%);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,6 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: rgb(78.6613223953, 124.7530916647, 0);\n}\n',
+    data: 'a {\n  b: rgb(30.8475774099%, 48.922781045%, 0%);\n}\n',
   },
 ]

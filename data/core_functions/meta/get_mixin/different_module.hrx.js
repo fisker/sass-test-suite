@@ -2,15 +2,27 @@
 
 export default [
   {
-    name: 'defined/input.scss',
+    name: 'defined/string/input.scss',
     data: '@use "sass:meta";\n@use "other";\na {@include meta.apply(meta.get-mixin("a", $module: "other"), #abcdef)}\n',
   },
   {
-    name: 'defined/_other.scss',
+    name: 'defined/string/_other.scss',
     data: '@use "sass:color";\n@mixin a($color) {b: color.channel($color, \'red\')}\n',
   },
   {
-    name: 'defined/output.css',
+    name: 'defined/string/output.css',
+    data: 'a {\n  b: 171;\n}\n',
+  },
+  {
+    name: 'defined/module_value/input.scss',
+    data: '@use "sass:meta";\n@use "other";\na {@include meta.apply(meta.get-mixin("a", $module: meta.get-module("other")), #abcdef)}\n',
+  },
+  {
+    name: 'defined/module_value/_other.scss',
+    data: '@use "sass:color";\n@mixin a($color) {b: color.channel($color, \'red\')}\n',
+  },
+  {
+    name: 'defined/module_value/output.css',
     data: 'a {\n  b: 171;\n}\n',
   },
   {

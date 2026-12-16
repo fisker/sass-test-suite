@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'negative/with_x/zero/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'negative/with_x/zero_fuzzy/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'negative/with_x/zero_fuzzy/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'negative/with_x/finite/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'negative/with_x/finite/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'negative/with_x/infinity/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'negative/with_x/infinity/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'negative_fuzzy/with_x/negative_infinity/input.scss',
@@ -111,7 +111,7 @@ export default [
   },
   {
     name: 'negative_fuzzy/with_x/infinity/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'positive/with_x/negative_infinity/input.scss',

@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(127.5, 127.5, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(50%, 50%, 50%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'float/output.css',
-    data: 'a {\n  b: rgb(152.5082644643, 103.6663139681, 79.0185185186);\n}\n',
+    data: 'a {\n  b: rgb(59.807162535%, 40.6534564581%, 30.987654321%);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: rgba(178.5, 72.25, 51, 0.4);\n}\n',
+    data: 'a {\n  b: rgba(70%, 28.3333333333%, 20%, 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: rgba(178.5, 72.25, 51, 0);\n}\n',
+    data: 'a {\n  b: rgba(70%, 28.3333333333%, 20%, 0);\n}\n',
   },
   {
     name: 'missing/hue/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/hue/output.css',
-    data: 'a {\n  b: rgb(178.5, 51, 51);\n}\n',
+    data: 'a {\n  b: rgb(70%, 20%, 20%);\n}\n',
   },
   {
     name: 'missing/whiteness/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'missing/whiteness/output.css',
-    data: 'a {\n  b: rgb(178.5, 29.75, 0);\n}\n',
+    data: 'a {\n  b: rgb(70%, 11.6666666667%, 0%);\n}\n',
   },
   {
     name: 'missing/blackness/input.scss',
@@ -96,5 +96,21 @@ export default [
   {
     name: 'missing/blackness/output.css',
     data: 'a {\n  b: #ff5533;\n}\n',
+  },
+  {
+    name: 'missing/non_hue/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(10deg none none), rgb)}\n',
+  },
+  {
+    name: 'missing/non_hue/output.css',
+    data: 'a {\n  b: rgb(100%, 16.6666666667%, 0%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(none none none), rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: black;\n}\n',
   },
 ]

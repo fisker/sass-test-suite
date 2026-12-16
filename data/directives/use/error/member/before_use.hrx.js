@@ -11,7 +11,7 @@ export default [
   },
   {
     name: 'variable_use/error',
-    data: 'Error: There is no module with the namespace "other".\n  ,\n1 | $variable: other.$member;\n  |            ^^^^^^^^^^^^^\n  \'\n  input.scss 1:12  root stylesheet\n',
+    data: 'Error: There is no module with namespace "other".\n  ,\n1 | $variable: other.$member;\n  |            ^^^^^^^^^^^^^\n  \'\n  input.scss 1:12  root stylesheet\n',
   },
   {
     name: 'variable_declaration/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'variable_declaration/error',
-    data: 'Error: There is no module with the namespace "other".\n  ,\n1 | other.$member: value;\n  | ^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 1:1  root stylesheet\n',
+    data: 'Error: There is no module with namespace "other".\n  ,\n1 | other.$member: value;\n  | ^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 1:1  root stylesheet\n',
   },
   {
     name: 'variable_declaration_without_namespace/input.scss',
@@ -47,6 +47,6 @@ export default [
   },
   {
     name: 'function/error',
-    data: 'Error: There is no module with the namespace "other".\n  ,\n1 | $variable: other.member();\n  |            ^^^^^^^^^^^^^^\n  \'\n  input.scss 1:12  root stylesheet\n',
+    data: 'Error: There is no module with namespace "other".\n  ,\n1 | $variable: other.member();\n  |            ^^^^^^^^^^^^^^\n  \'\n  input.scss 1:12  root stylesheet\n',
   },
 ]

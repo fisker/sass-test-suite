@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'negative_zero/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'negative_zero_fuzzy/input.scss',

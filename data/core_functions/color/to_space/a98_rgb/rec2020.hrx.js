@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: color(rec2020 0.4543095825 0.4543095825 0.4543095825);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.529851086 0.529851086 0.529851086);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: color(rec2020 0.2185447527 0.3379568627 0.7598138887);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.3169673802 0.4258693615 0.7959118383);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: color(rec2020 -0.8122496028 0.2467395561 2.013750701);\n}\n',
+    data: 'a {\n  b: color(rec2020 -0.8407922932 0.3429189392 1.8313548032);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color(rec2020 -898316.3792876494 -332882.1030921165 -174225.0344960701);\n}\n',
+    data: 'a {\n  b: color(rec2020 -298102.1977103576 -118894.7270630609 -65284.631320063);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: color(rec2020 0.0494709718 0.1182706557 0.2275848731 / 0.4);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1526889012 0.2231473214 0.3253061345 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: color(rec2020 0.0494709718 0.1182706557 0.2275848731 / 0);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1526889012 0.2231473214 0.3253061345 / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: color(rec2020 none 0.116069056 0.2272691007);\n}\n',
+    data: 'a {\n  b: color(rec2020 none 0.2210557359 0.3250151515);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: color(rec2020 0.0393483967 none 0.2248497454);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1387973112 none 0.3227850322);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,6 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: color(rec2020 0.0350776367 0.1152389042 none);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1323094167 0.2202666564 none);\n}\n',
   },
 ]

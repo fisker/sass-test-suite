@@ -83,7 +83,7 @@ export default [
   },
   {
     name: 'space/missing_converted/input.scss',
-    data: '@use "sass:color";\na {b: color.invert(color(rec2020 none none none), $space: lab)}\n',
+    data: '@use "sass:color";\na {b: color.invert(color(rec2020 none 0 0), $space: lab)}\n',
   },
   {
     name: 'space/missing_converted/output.css',

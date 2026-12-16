@@ -10,12 +10,32 @@ export default [
     data: 'a {\n  b: if(css(!@#$%^&*(){}[]_-+=|:;\'\'""<>,./?): c);\n}\n',
   },
   {
-    name: 'alone/no_else/input.scss',
+    name: 'alone/no_else/unquoted/input.scss',
     data: 'a {b: if(css(): c)}\n',
   },
   {
-    name: 'alone/no_else/output.css',
+    name: 'alone/no_else/unquoted/output.css',
     data: 'a {\n  b: if(css(): c);\n}\n',
+  },
+  {
+    name: 'alone/no_else/quoted/input.scss',
+    data: 'a {b: if(css(): "c")}\n',
+  },
+  {
+    name: 'alone/no_else/quoted/output.css',
+    data: 'a {\n  b: if(css(): "c");\n}\n',
+  },
+  {
+    name: 'alone/no_else/list/input.scss',
+    data: 'a {b: if(css(): c d e)}\n',
+  },
+  {
+    name: 'alone/no_else/list/README.md',
+    data: 'Regression test for https://github.com/sass/dart-sass/issues/2807.\n',
+  },
+  {
+    name: 'alone/no_else/list/output.css',
+    data: 'a {\n  b: if(css(): c d e);\n}\n',
   },
   {
     name: 'alone/else/input.scss',

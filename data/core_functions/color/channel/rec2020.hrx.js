@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'foreign/red/output.css',
-    data: 'a {\n  b: 0.9098509852;\n}\n',
+    data: 'a {\n  b: 0.9238307533;\n}\n',
   },
   {
     name: 'foreign/green/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'foreign/green/output.css',
-    data: 'a {\n  b: 0.747938727;\n}\n',
+    data: 'a {\n  b: 0.7857199421;\n}\n',
   },
   {
     name: 'foreign/blue/input.scss',
@@ -47,6 +47,6 @@ export default [
   },
   {
     name: 'foreign/blue/output.css',
-    data: 'a {\n  b: 0.7726929727;\n}\n',
+    data: 'a {\n  b: 0.8069535686;\n}\n',
   },
 ]

@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'no_space/weighted/middle/output.css',
-    data: 'a {\n  b: rgb(127.5, 127.5, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(50%, 50%, 50%);\n}\n',
   },
   {
     name: 'no_space/weighted/low/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'no_space/weighted/low/output.css',
-    data: 'a {\n  b: rgb(93.21, 179.61, 170.97);\n}\n',
+    data: 'a {\n  b: rgb(36.5529411765%, 70.4352941176%, 67.0470588235%);\n}\n',
   },
   {
     name: 'no_space/weighted/high/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'no_space/weighted/high/output.css',
-    data: 'a {\n  b: rgb(180.84, 46.44, 59.88);\n}\n',
+    data: 'a {\n  b: rgb(70.9176470588%, 18.2117647059%, 23.4823529412%);\n}\n',
   },
   {
     name: 'no_space/hsl/input.scss',
@@ -159,30 +159,6 @@ export default [
   },
   {
     name: 'space/modern/output.css',
-    data: 'a {\n  b: rgb(81.948808543, 49.5520621504, 10.5024231747);\n}\n',
-  },
-  {
-    name: 'units/weight/unitless/input.scss',
-    data: '@use "sass:color";\na {b: color.invert(turquoise, 10)}\n',
-  },
-  {
-    name: 'units/weight/unitless/output.css',
-    data: 'a {\n  b: rgb(76.7, 204.7, 191.9);\n}\n',
-  },
-  {
-    name: 'units/weight/unitless/warning',
-    data: "DEPRECATION WARNING [function-units]: $weight: Passing a number without unit % (10) is deprecated.\n\nTo preserve current behavior: $weight * 1%\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.invert(turquoise, 10)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
-    name: 'units/weight/unknown/input.scss',
-    data: '@use "sass:color";\na {b: color.invert(turquoise, 10px)}\n',
-  },
-  {
-    name: 'units/weight/unknown/output.css',
-    data: 'a {\n  b: rgb(76.7, 204.7, 191.9);\n}\n',
-  },
-  {
-    name: 'units/weight/unknown/warning',
-    data: "DEPRECATION WARNING [function-units]: $weight: Passing a number without unit % (10px) is deprecated.\n\nTo preserve current behavior: calc($weight / 1px * 1%)\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: color.invert(turquoise, 10px)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
+    data: 'a {\n  b: rgb(32.1367876639%, 19.4321812355%, 4.1185973234%);\n}\n',
   },
 ]

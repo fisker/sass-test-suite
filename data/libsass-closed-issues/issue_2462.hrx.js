@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'b {\n  color: rgb(236.75, 54.25, 90.75);\n}\n',
+    data: 'b {\n  color: rgb(92.8431372549%, 21.2745098039%, 35.5882352941%);\n}\n',
   },
 ]

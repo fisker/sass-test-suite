@@ -38,6 +38,14 @@ export default [
     data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
   },
   {
+    name: 'red/negative_zero/input.scss',
+    data: 'a {b: rgb(-0, 0, 0, 0.5)}\n',
+  },
+  {
+    name: 'red/negative_zero/output.css',
+    data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
+  },
+  {
     name: 'green/finite/input.scss',
     data: 'a {b: rgb(0, -1, 0, 0.5)}\n',
   },
@@ -70,6 +78,14 @@ export default [
     data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
   },
   {
+    name: 'green/negative_zero/input.scss',
+    data: 'a {b: rgb(0, -0, 0, 0.5)}\n',
+  },
+  {
+    name: 'green/negative_zero/output.css',
+    data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
+  },
+  {
     name: 'blue/finite/input.scss',
     data: 'a {b: rgb(0, 0, 9999, 0.5)}\n',
   },
@@ -99,6 +115,14 @@ export default [
   },
   {
     name: 'blue/degenerate/nan/output.css',
+    data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
+  },
+  {
+    name: 'blue/negative_zero/input.scss',
+    data: 'a {b: rgb(0, 0, -0, 0.5)}\n',
+  },
+  {
+    name: 'blue/negative_zero/output.css',
     data: 'a {\n  b: rgba(0, 0, 0, 0.5);\n}\n',
   },
   {
@@ -139,6 +163,14 @@ export default [
   },
   {
     name: 'alpha/degenerate/nan/output.css',
+    data: 'a {\n  b: rgba(0, 0, 0, 0);\n}\n',
+  },
+  {
+    name: 'alpha/negative_zero/input.scss',
+    data: 'a {b: rgb(0, 0, 0, -0)}\n',
+  },
+  {
+    name: 'alpha/negative_zero/output.css',
     data: 'a {\n  b: rgba(0, 0, 0, 0);\n}\n',
   },
 ]

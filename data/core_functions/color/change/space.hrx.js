@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'legacy/to_legacy/output.css',
-    data: 'a {\n  b: rgb(225.075, 221.925, 222.475);\n}\n',
+    data: 'a {\n  b: rgb(88.2647058824%, 87.0294117647%, 87.2450980392%);\n}\n',
   },
   {
     name: 'legacy/to_modern/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'legacy/to_modern/output.css',
-    data: 'a {\n  b: rgb(217.7587741846, 208.8497862891, 210.1600712342);\n}\n',
+    data: 'a {\n  b: rgb(85.3955977194%, 81.9018769761%, 82.4157142095%);\n}\n',
   },
   {
     name: 'modern/to_legacy/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'missing/arg/legacy/analogous/modern/output.css',
-    data: 'a {\n  b: rgb(0, 198.1453699836, 205.7002828396);\n}\n',
+    data: 'a {\n  b: rgb(0%, 77.7040666602%, 80.6667775842%);\n}\n',
   },
   {
     name: 'missing/arg/modern/same/implicit/input.scss',

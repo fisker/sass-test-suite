@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'error',
-    data: 'Error: expected "}".\n  ,\n2 | {\n  |  ^\n  \'\n  input.scss 2:2  root stylesheet\n',
+    data: "Error: expected end of rule.\n  ,\n2 | {\n  |  ^\n  '\n  input.scss 2:2  root stylesheet\n",
   },
 ]

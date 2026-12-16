@@ -43,15 +43,11 @@ export default [
   },
   {
     name: 'unit/to_inverse/input.scss',
-    data: '@use "sass:math";\na {b: math.compatible(1px, 1/1px)}\n',
+    data: '@use "sass:math";\na {b: math.compatible(1px, math.div(1, 1px))}\n',
   },
   {
     name: 'unit/to_inverse/output.css',
     data: 'a {\n  b: false;\n}\n',
-  },
-  {
-    name: 'unit/to_inverse/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1, 1px)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.compatible(1px, 1/1px)}\n  |                            ^^^^^\n  '\n    input.scss 2:28  root stylesheet\n",
   },
   {
     name: 'named/input.scss',

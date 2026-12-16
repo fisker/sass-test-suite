@@ -66,30 +66,6 @@ export default [
     data: 'a {\n  b: hsl(0, 100%, 50%);\n}\n',
   },
   {
-    name: 'units/saturation/unitless/input.scss',
-    data: 'a {b: hsl(0 50 50%)}\n',
-  },
-  {
-    name: 'units/saturation/unitless/output.css',
-    data: 'a {\n  b: hsl(0, 50%, 50%);\n}\n',
-  },
-  {
-    name: 'units/saturation/unitless/warning',
-    data: "DEPRECATION WARNING [function-units]: $saturation: Passing a number without unit % (50) is deprecated.\n\nTo preserve current behavior: $saturation * 1%\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n1 | a {b: hsl(0 50 50%)}\n  |       ^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
-  },
-  {
-    name: 'units/lightness/unitless/input.scss',
-    data: 'a {b: hsl(0 100% 50)}\n',
-  },
-  {
-    name: 'units/lightness/unitless/output.css',
-    data: 'a {\n  b: hsl(0, 100%, 50%);\n}\n',
-  },
-  {
-    name: 'units/lightness/unitless/warning',
-    data: "DEPRECATION WARNING [function-units]: $lightness: Passing a number without unit % (50) is deprecated.\n\nTo preserve current behavior: $lightness * 1%\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n1 | a {b: hsl(0 100% 50)}\n  |       ^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
-  },
-  {
     name: 'missing/hue/input.scss',
     data: 'a {b: hsl(none 100% 50%)}\n',
   },

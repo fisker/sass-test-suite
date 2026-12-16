@@ -19,7 +19,7 @@ export default [
   },
   {
     name: 'non_legacy/output.css',
-    data: 'a {\n  b: rgb(217.7587741846, 208.8497862891, 210.1600712342);\n}\n',
+    data: 'a {\n  b: rgb(85.3955977194%, 81.9018769761%, 82.4157142095%);\n}\n',
   },
   {
     name: 'non_legacy/warning',

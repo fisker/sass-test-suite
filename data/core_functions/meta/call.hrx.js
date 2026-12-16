@@ -50,30 +50,6 @@ export default [
     data: 'a {\n  b: rgb(1, 2, 3);\n}\n',
   },
   {
-    name: 'string/local/input.scss',
-    data: '@use "sass:meta";\n@function a($arg) {@return $arg + 1}\na {b: meta.call("a", 1)}\n',
-  },
-  {
-    name: 'string/local/output.css',
-    data: 'a {\n  b: 2;\n}\n',
-  },
-  {
-    name: 'string/local/warning',
-    data: 'DEPRECATION WARNING [call-string]: Passing a string to call() is deprecated and will be illegal in Dart Sass 2.0.0.\n\nRecommendation: call(get-function("a"))\n\n  ,\n3 | a {b: meta.call("a", 1)}\n  |       ^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n',
-  },
-  {
-    name: 'string/built_in/input.scss',
-    data: '@use "sass:meta";\na {b: meta.call("rgb", 1, 2, 3)}\n',
-  },
-  {
-    name: 'string/built_in/output.css',
-    data: 'a {\n  b: rgb(1, 2, 3);\n}\n',
-  },
-  {
-    name: 'string/built_in/warning',
-    data: 'DEPRECATION WARNING [call-string]: Passing a string to call() is deprecated and will be illegal in Dart Sass 2.0.0.\n\nRecommendation: call(get-function("rgb"))\n\n  ,\n2 | a {b: meta.call("rgb", 1, 2, 3)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 2:7  root stylesheet\n',
-  },
-  {
     name: 'named/input.scss',
     data: '@use "sass:meta";\na {b: meta.call($function: meta.get-function("rgb"), $red: 1, $green: 2, $blue: 3)}\n',
   },
@@ -104,6 +80,22 @@ export default [
   {
     name: 'error/invalid_args/error',
     data: 'Error: $channels: The rgb color space has 3 channels but 1 has 1.\n  ,\n2 | a {b: meta.call(meta.get-function("rgb"), 1)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+  },
+  {
+    name: 'error/string/local/input.scss',
+    data: '@use "sass:meta";\n@function a($arg) {@return $arg + 1}\na {b: meta.call("a", 1)}\n',
+  },
+  {
+    name: 'error/string/local/error',
+    data: 'Error: $function: "a" is not a function reference.\nCall meta.get-function() to get a reference for a function name.\n  ,\n3 | a {b: meta.call("a", 1)}\n  |       ^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'error/string/built_in/input.scss',
+    data: '@use "sass:meta";\na {b: meta.call("rgb", 1, 2, 3)}\n',
+  },
+  {
+    name: 'error/string/built_in/error',
+    data: 'Error: $function: "rgb" is not a function reference.\nCall meta.get-function() to get a reference for a function name.\n  ,\n2 | a {b: meta.call("rgb", 1, 2, 3)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'error/if_args/input.scss',

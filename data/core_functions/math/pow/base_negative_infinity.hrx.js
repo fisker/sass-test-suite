@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'with_exponent/negative_odd_integer/output.css',
-    data: 'a {\n  b: 0;\n}\n',
+    data: 'a {\n  b: -0;\n}\n',
   },
   {
     name: 'with_exponent/negative_odd_integer_fuzzy/input.scss',

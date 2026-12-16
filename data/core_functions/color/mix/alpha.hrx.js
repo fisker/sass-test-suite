@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'even/output.css',
-    data: 'a {\n  b: rgba(73, 146.5, 151, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(28.6274509804%, 57.4509803922%, 59.2156862745%, 0.3);\n}\n',
   },
   {
     name: 'first/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'firstwards/output.css',
-    data: 'a {\n  b: rgba(109, 185.75, 131, 0.55);\n}\n',
+    data: 'a {\n  b: rgba(42.7450980392%, 72.8431372549%, 51.3725490196%, 0.55);\n}\n',
   },
   {
     name: 'lastwards/input.scss',
@@ -39,6 +39,6 @@ export default [
   },
   {
     name: 'lastwards/output.css',
-    data: 'a {\n  b: rgba(37, 107.25, 171, 0.65);\n}\n',
+    data: 'a {\n  b: rgba(14.5098039216%, 42.0588235294%, 67.0588235294%, 0.65);\n}\n',
   },
 ]

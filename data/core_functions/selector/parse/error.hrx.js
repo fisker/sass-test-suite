@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'parent/error',
-    data: "Error: $selector: Parent selectors aren't allowed here.\n  ,\n1 | &\n  | ^\n  '\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.parse(\"&\")}\n  |       ^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+    data: "Error: $selector: Parent selectors aren't allowed here.\n  ,\n1 | &\n  | ^ \n  '\n  ,--> input.scss\n2 | a {b: selector.parse(\"&\")}\n  |       =================== invocation\n  '\n  - 1:1  root stylesheet\n",
   },
   {
     name: 'parse/invalid/input.scss',
@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'parse/invalid/error',
-    data: 'Error: $selector: expected more input.\n  ,\n1 | [c\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.parse("[c")}\n  |       ^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector: expected more input.\n  ,\n1 | [c\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.parse("[c")}\n  |       ==================== invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'parse/extra/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'parse/extra/error',
-    data: 'Error: $selector: expected selector.\n  ,\n1 | c {\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.parse("c {")}\n  |       ^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector: expected selector.\n  ,\n1 | c {\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.parse("c {")}\n  |       ===================== invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'too_nested/input.scss',
@@ -51,19 +51,19 @@ export default [
   },
   {
     name: 'slash_list/top_level/input.scss',
-    data: '@use "sass:selector";\n@use "sass:list";\na {b: selector.parse(list.slash(c d, e f))}\n',
+    data: '@use "sass:selector";\na {b: selector.parse(c d / e f)}\n',
   },
   {
     name: 'slash_list/top_level/error',
-    data: "Error: $selector: (c d / e f) is not a valid selector: it must be a string,\na list of strings, or a list of lists of strings.\n  ,\n3 | a {b: selector.parse(list.slash(c d, e f))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 3:7  root stylesheet\n",
+    data: "Error: $selector: (c d / e f) is not a valid selector: it must be a string,\na list of strings, or a list of lists of strings.\n  ,\n2 | a {b: selector.parse(c d / e f)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'slash_list/in_comma_list/input.scss',
-    data: '@use "sass:selector";\n@use "sass:list";\na {b: selector.parse((list.slash(c, d), list.slash(e, f)))}\n',
+    data: '@use "sass:selector";\na {b: selector.parse((c / d, e / f))}\n',
   },
   {
     name: 'slash_list/in_comma_list/error',
-    data: "Error: $selector: (c / d, e / f) is not a valid selector: it must be a string,\na list of strings, or a list of lists of strings.\n  ,\n3 | a {b: selector.parse((list.slash(c, d), list.slash(e, f)))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 3:7  root stylesheet\n",
+    data: "Error: $selector: (c / d, e / f) is not a valid selector: it must be a string,\na list of strings, or a list of lists of strings.\n  ,\n2 | a {b: selector.parse((c / d, e / f))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'type/input.scss',

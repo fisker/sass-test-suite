@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'selector1/parent/error',
-    data: 'Error: $selector1: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.unify("&", "c")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector1: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.unify("&", "c")}\n  |       ======================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
   {
     name: 'selector1/invalid/input.scss',
@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'selector1/invalid/error',
-    data: 'Error: $selector1: expected more input.\n  ,\n1 | [c\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.unify("[c", "d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector1: expected more input.\n  ,\n1 | [c\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.unify("[c", "d")}\n  |       ========================= invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'selector1/type/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'selector2/parent/error',
-    data: 'Error: $selector2: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.unify("c", "&")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector2: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.unify("c", "&")}\n  |       ======================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
   {
     name: 'selector2/invalid/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'selector2/invalid/error',
-    data: 'Error: $selector2: expected more input.\n  ,\n1 | [d\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.unify("c", "[d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $selector2: expected more input.\n  ,\n1 | [d\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.unify("c", "[d")}\n  |       ========================= invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'selector2/type/input.scss',

@@ -2,11 +2,19 @@
 
 export default [
   {
-    name: 'defined/input.scss',
+    name: 'defined/string/input.scss',
     data: '@use "sass:math";\n@use "sass:meta";\na {b: meta.call(meta.get-function("round", $module: "math"), 0.6)}\n',
   },
   {
-    name: 'defined/output.css',
+    name: 'defined/string/output.css',
+    data: 'a {\n  b: 1;\n}\n',
+  },
+  {
+    name: 'defined/module_value/input.scss',
+    data: '@use "sass:math";\n@use "sass:meta";\na {b: meta.call(meta.get-function("round", $module: meta.get-module("math")), 0.6)}\n',
+  },
+  {
+    name: 'defined/module_value/output.css',
     data: 'a {\n  b: 1;\n}\n',
   },
   {

@@ -34,6 +34,30 @@ export default [
     data: 'a:b([c]) {\n  d: e;\n}\n',
   },
   {
+    name: 'an_plus_b/escape/n/input.scss',
+    data: ':nth-child(1\\6e+2) {a: b}\n',
+  },
+  {
+    name: 'an_plus_b/escape/n/output.css',
+    data: ':nth-child(1n+2) {\n  a: b;\n}\n',
+  },
+  {
+    name: 'an_plus_b/escape/odd/input.scss',
+    data: ':nth-child(\\6f dd) {a: b}\n',
+  },
+  {
+    name: 'an_plus_b/escape/odd/output.css',
+    data: ':nth-child(odd) {\n  a: b;\n}\n',
+  },
+  {
+    name: 'an_plus_b/escape/even/input.scss',
+    data: ':nth-child(\\65 ven) {a: b}\n',
+  },
+  {
+    name: 'an_plus_b/escape/even/output.css',
+    data: ':nth-child(even) {\n  a: b;\n}\n',
+  },
+  {
     name: 'error/with_attribute_mismatched/sass/input.scss',
     data: 'a:b([c)]{\n  d: e;\n}\n',
   },

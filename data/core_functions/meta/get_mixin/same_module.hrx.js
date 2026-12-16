@@ -49,4 +49,24 @@ export default [
     name: 'dash_insensitive/underscore_to_dash/output.css',
     data: 'a {\n  b: 12;\n}\n',
   },
+  {
+    name: 'escape/unquoted/normalized/input.scss',
+    data: '@use "sass:meta";\n@mixin \\$($v) {b: $v + 2}\na {@include meta.apply(meta.get-mixin(\\$), 10)}\n',
+  },
+  {
+    name: 'escape/unquoted/normalized/output.css',
+    data: 'a {\n  b: 12;\n}\n',
+  },
+  {
+    name: 'escape/quoted/normalized/input.scss',
+    data: '@use "sass:meta";\n@mixin \\$($v) {b: $v + 2}\na {@include meta.apply(meta.get-mixin("\\\\$"), 10)}\n',
+  },
+  {
+    name: 'escape/quoted/normalized/output.css',
+    data: 'a {\n  b: 12;\n}\n',
+  },
+  {
+    name: 'escape/quoted/normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.get-mixin() will interpret the\nquoted string "\\\\$" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.get-mixin(\\\\\\$))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {@include meta.apply(meta.get-mixin("\\\\$"), 10)}\n  |                        ^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:24  root stylesheet\n',
+  },
 ]

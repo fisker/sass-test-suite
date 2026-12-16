@@ -225,4 +225,36 @@ export default [
     name: 'sass/nested/output.css',
     data: 'a {\n  b: c;\n}\na d {\n  e: f;\n}\n',
   },
+  {
+    name: 'error/commented_closing_comment_in_interpolation/input.scss',
+    data: '// Regression test for the second report in sass/dart-sass#2874. This isn\'t\n// actually unique to style rules; it would happen for any interpolation that\n// injects the left-hand edge of an error or warning. This is just the most\n// convenient way to reproduce it.\n#{\n  // */\n  "++"\n} {a: b}\n',
+  },
+  {
+    name: 'error/commented_closing_comment_in_interpolation/error',
+    data: 'Error: expected selector.\n  ,--> input.scss\n7 |   "++"\n  |   ^^^^ \n  \'\n  ,\n1 | ++ \n  |  = error in interpolated output\n  \'\n  input.scss 7:3  root stylesheet\n',
+  },
+  {
+    name: 'error/sass/initial_indent/first_line/input.sass',
+    data: '  a\n',
+  },
+  {
+    name: 'error/sass/initial_indent/first_line/error',
+    data: "Error: Indenting at the beginning of the document is illegal.\n  ,\n1 |   a\n  | ^^\n  '\n  input.sass 1:1  root stylesheet\n",
+  },
+  {
+    name: 'error/sass/initial_indent/second_line/input.sass',
+    data: '\n  a\n',
+  },
+  {
+    name: 'error/sass/initial_indent/second_line/error',
+    data: "Error: Indenting at the beginning of the document is illegal.\n  ,\n2 |   a\n  | ^^\n  '\n  input.sass 2:1  root stylesheet\n",
+  },
+  {
+    name: 'error/sass/initial_indent/after_empty_line_with_whitespace/input.sass',
+    data: '  \t\n  a\n',
+  },
+  {
+    name: 'error/sass/initial_indent/after_empty_line_with_whitespace/error',
+    data: "Error: Indenting at the beginning of the document is illegal.\n  ,\n2 |   a\n  | ^^\n  '\n  input.sass 2:1  root stylesheet\n",
+  },
 ]

@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: oklch(63.8020771117% 0 none);\n}\n',
+    data: 'a {\n  b: oklch(57.4349177499% 0 none);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: oklch(55.2815994844% 0.1948006501 243.8846887728deg);\n}\n',
+    data: 'a {\n  b: oklch(48.8307497788% 0.2244413094 243.1644318247deg);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: oklch(33.9832639902% 2.5275994806 195.3193264278deg);\n}\n',
+    data: 'a {\n  b: oklch(37.9216267643% 2.6072646459 196.0076138199deg);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color-mix(in oklch, color(xyz -11119280444659.656 -4585917923503.694 -0.0034179688) 100%, black);\n}\n',
+    data: 'a {\n  b: color-mix(in oklch, color(xyz -159996243905245.12 -65987151441146.27 -0.0078125) 100%, black);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: oklch(36.3512306877% 0.0767244012 229.1169331127deg / 0.4);\n}\n',
+    data: 'a {\n  b: oklch(26.0943666826% 0.0867230722 229.6913990521deg / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: oklch(36.3512306877% 0.0767244012 229.1169331127deg / 0);\n}\n',
+    data: 'a {\n  b: oklch(26.0943666826% 0.0867230722 229.6913990521deg / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: oklch(34.1361543818% 0.1316712227 211.0077207039deg);\n}\n',
+    data: 'a {\n  b: oklch(25.3377299665% 0.1056493997 221.157564445deg);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: oklch(25.3247541971% 0.1557453271 298.8054652954deg);\n}\n',
+    data: 'a {\n  b: oklch(17.9852042001% 0.1240104273 272.4074791641deg);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,14 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: oklch(34.1356037439% 0.1257558621 136.8669549645deg);\n}\n',
+    data: 'a {\n  b: oklch(23.7844679127% 0.1079431282 145.7192580256deg);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(rec2020 none none none), oklch)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklch(none none none);\n}\n',
   },
 ]
