@@ -60,6 +60,9 @@
       "text"
     ]
   },
+  "resolutions": {
+    "typescript": "6.0.3"
+  },
   "devDependencies": {
     "@fisker/eslint-config": "16.0.0",
     "@fisker/lint-staged-config": "4.0.0",
@@ -79,9 +82,6 @@
     "sort-package-json": "4.0.0",
     "tsd": "0.33.0",
     "write-prettier-file": "3.0.3"
-  },
-  "resolutions": {
-    "typescript": "6.0.3"
   },
   "packageManager": "yarn@4.19.0",
   "publishConfig": {
