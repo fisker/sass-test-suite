@@ -66,27 +66,35 @@ export default [
     data: 'a {\n  b: lab(51.373608379% -60.0251143111 -14.0399860293 / 0);\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz none 0.2 0.3), lab)}\n',
   },
   {
-    name: 'missing/red/output.css',
+    name: 'missing/x/output.css',
     data: 'a {\n  b: lab(51.0322781723% -262.2343975897 -14.80446365);\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz 0.1 none 0.3), lab)}\n',
   },
   {
-    name: 'missing/green/output.css',
+    name: 'missing/y/output.css',
     data: 'a {\n  b: color-mix(in lab, color(xyz 0.1 0 0.3) 100%, black);\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz 0.1 0.2 none), lab)}\n',
   },
   {
-    name: 'missing/blue/output.css',
+    name: 'missing/z/output.css',
     data: 'a {\n  b: lab(51.9556818936% -50.8750926576 85.6399941916);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(xyz none none none), lab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: lab(none none none);\n}\n',
   },
 ]

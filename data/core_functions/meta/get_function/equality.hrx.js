@@ -3,7 +3,7 @@
 export default [
   {
     name: 'same_value/input.scss',
-    data: '@use "sass:meta";\n$lighten-fn: meta.get-function(lighten);\na {b: $lighten-fn == $lighten-fn}\n',
+    data: '@use "sass:meta";\n$rgb-fn: meta.get-function(rgb);\na {b: $rgb-fn == $rgb-fn}\n',
   },
   {
     name: 'same_value/output.css',
@@ -11,7 +11,7 @@ export default [
   },
   {
     name: 'built_in/same/input.scss',
-    data: '@use "sass:meta";\na {b: meta.get-function(lighten) == meta.get-function(lighten)}\n',
+    data: '@use "sass:meta";\na {b: meta.get-function(rgb) == meta.get-function(rgb)}\n',
   },
   {
     name: 'built_in/same/output.css',
@@ -19,7 +19,7 @@ export default [
   },
   {
     name: 'built_in/different/input.scss',
-    data: '@use "sass:meta";\na {b: meta.get-function(lighten) == meta.get-function(darken)}\n',
+    data: '@use "sass:meta";\na {b: meta.get-function(rgb) == meta.get-function(hsl)}\n',
   },
   {
     name: 'built_in/different/output.css',

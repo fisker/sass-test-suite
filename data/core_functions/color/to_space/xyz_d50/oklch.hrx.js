@@ -66,27 +66,35 @@ export default [
     data: 'a {\n  b: oklch(56.9970930189% 0.1921417558 201.5843445791deg / 0);\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 none 0.2 0.3), oklch)}\n',
   },
   {
-    name: 'missing/red/output.css',
+    name: 'missing/x/output.css',
     data: 'a {\n  b: oklch(53.7370326457% 0.4868840502 188.5426040002deg);\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 none 0.3), oklch)}\n',
   },
   {
-    name: 'missing/green/output.css',
+    name: 'missing/y/output.css',
     data: 'a {\n  b: oklch(29.1994680372% 0.4226922646 316.7740746587deg);\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 0.2 none), oklch)}\n',
   },
   {
-    name: 'missing/blue/output.css',
+    name: 'missing/z/output.css',
     data: 'a {\n  b: oklch(56.4114763984% 0.2339193642 138.7662106424deg);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 none none none), oklch)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklch(none none none);\n}\n',
   },
 ]

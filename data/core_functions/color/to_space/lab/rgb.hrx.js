@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(118.9132853673, 118.9132853673, 118.9132853673);\n}\n',
+    data: 'a {\n  b: rgb(46.6326609284%, 46.6326609284%, 46.6326609284%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: rgb(140.9956907717, 86.2404630336, 249.7700164402);\n}\n',
+    data: 'a {\n  b: rgb(55.2924277536%, 33.8197894249%, 97.949026055%);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -87,6 +87,22 @@ export default [
   },
   {
     name: 'missing/b/output.css',
-    data: 'a {\n  b: rgb(50.8524583137, 14.2717063113, 28.2183712056);\n}\n',
+    data: 'a {\n  b: rgb(19.9421405152%, 5.5967475731%, 11.0660279238%);\n}\n',
+  },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(10% none none), rgb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: rgb(10.7703411095%, 10.7703411095%, 10.7703411095%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(none none none), rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: black;\n}\n',
   },
 ]

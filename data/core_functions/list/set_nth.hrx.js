@@ -98,24 +98,20 @@ export default [
     data: 'a {\n  b: [c, e];\n}\n',
   },
   {
-    name: 'units/input.scss',
-    data: '@use "sass:list";\na {b: list.set-nth(c d, 1px, e)}\n',
-  },
-  {
-    name: 'units/output.css',
-    data: 'a {\n  b: e d;\n}\n',
-  },
-  {
-    name: 'units/warning',
-    data: "DEPRECATION WARNING [function-units]: $n: Passing a number with unit px is deprecated.\n\nTo preserve current behavior: calc($n / 1px)\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: list.set-nth(c d, 1px, e)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
-  },
-  {
     name: 'error/type/input.scss',
     data: '@use "sass:list";\na {b: list.set-nth(c d, e, f)}\n',
   },
   {
     name: 'error/type/error',
     data: "Error: $n: e is not a number.\n  ,\n2 | a {b: list.set-nth(c d, e, f)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'error/units/input.scss',
+    data: '@use "sass:list";\na {b: list.set-nth(c d, 1px, e)}\n',
+  },
+  {
+    name: 'error/units/error',
+    data: "Error: $n: Expected 1px to have no units.\n  ,\n2 | a {b: list.set-nth(c d, 1px, e)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'error/index/0/input.scss',

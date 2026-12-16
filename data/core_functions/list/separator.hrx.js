@@ -75,7 +75,7 @@ export default [
   },
   {
     name: 'multi/slash/input.scss',
-    data: "@use 'sass:list';\na {b: list.separator(list.slash(1, 2, 3))}\n",
+    data: "@use 'sass:list';\na {b: list.separator(1 / 2 / 3)}\n",
   },
   {
     name: 'multi/slash/output.css',

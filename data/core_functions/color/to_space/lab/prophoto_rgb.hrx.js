@@ -89,4 +89,20 @@ export default [
     name: 'missing/b/output.css',
     data: 'a {\n  b: color(prophoto-rgb 0.1155645311 0.0659678734 0.0827038254);\n}\n',
   },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(10% none none), prophoto-rgb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: color(prophoto-rgb 0.0827038254 0.0827038254 0.0827038254);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(lab(none none none), prophoto-rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: color(prophoto-rgb none none none);\n}\n',
+  },
 ]

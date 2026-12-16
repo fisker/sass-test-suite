@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'a {\n  background: url("img.png") no-repeat 6px 0/5px;\n  background: url("img.png") no-repeat 6px 1/5px;\n  background: url("img.png") no-repeat 6px 1px/5px;\n  background: url("img.png") no-repeat 6px 5px/0;\n  background: url("img.png") no-repeat 6px 5px/1;\n  background: url("img.png") no-repeat 6px 5px/1px;\n}\n',
+    data: 'a {\n  background: url("img.png") no-repeat 6px 0 / 5px;\n  background: url("img.png") no-repeat 6px 1 / 5px;\n  background: url("img.png") no-repeat 6px 1px / 5px;\n  background: url("img.png") no-repeat 6px 5px / 0;\n  background: url("img.png") no-repeat 6px 5px / 1;\n  background: url("img.png") no-repeat 6px 5px / 1px;\n}\n',
   },
 ]

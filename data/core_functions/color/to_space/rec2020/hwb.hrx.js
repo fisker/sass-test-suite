@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  value: hsl(0, 0%, 54.6583590878%);\n  space: hwb;\n  channels: 0deg 54.6583590878% 45.3416409122% / 1;\n}\n',
+    data: 'a {\n  value: hsl(0, 0%, 47.25%);\n  space: hwb;\n  channels: 0deg 47.25% 52.75% / 1;\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  value: hsl(200.8128966593, 189.0732219315%, 29.5081773497%);\n  space: hwb;\n  channels: 200.8128966593deg -26.2838842987% 14.6997610019% / 1;\n}\n',
+    data: 'a {\n  value: hsl(203.7709520539, 214.3683584242%, 26.1752302928%);\n  space: hwb;\n  channels: 203.7709520539deg -29.9361811997% 17.7133582147% / 1;\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  value: hsl(204.9795970204, 570.1567645938%, 29.20918492%);\n  space: hwb;\n  channels: 204.9795970204deg -137.3289587842% -95.7473286243% / 1;\n}\n',
+    data: 'a {\n  value: hsl(208.2154252683, 458.8282922904%, 38.5998726017%);\n  space: hwb;\n  channels: 208.2154252683deg -138.5072636829% -115.7070088863% / 1;\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  value: hsl(351.6022221471, 202.9643125658%, -14161586.907056702%);\n  space: hwb;\n  channels: 171.6022221471deg -42904554.421379425% -14581280.607266026% / 1;\n}\n',
+    data: 'a {\n  value: hsl(351.602223225, 202.9643386172%, -43015573.24931286%);\n  space: hwb;\n  channels: 171.602223225deg -130321846.99719346% -44290600.49856773% / 1;\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  value: hsla(194.5479244469, 123.11735267%, 16.5168092719%, 0.4);\n  space: hwb;\n  channels: 194.5479244469deg -3.8182490492% 63.148132407% / 0.4;\n}\n',
+    data: 'a {\n  value: hsla(197.5454983219, 213.6685362748%, 8.663307507%, 0.4);\n  space: hwb;\n  channels: 197.5454983219deg -9.8474548362% 72.8259301499% / 0.4;\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  value: hsla(194.5479244469, 123.11735267%, 16.5168092719%, 0);\n  space: hwb;\n  channels: 194.5479244469deg -3.8182490492% 63.148132407% / 0;\n}\n',
+    data: 'a {\n  value: hsla(197.5454983219, 213.6685362748%, 8.663307507%, 0);\n  space: hwb;\n  channels: 197.5454983219deg -9.8474548362% 72.8259301499% / 0;\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  value: hsl(189.4362583411, 400.9276505087%, 7.3695655834%);\n  space: hwb;\n  channels: 189.4362583411deg -22.1770605629% 63.0838082703% / 1;\n}\n',
+    data: 'a {\n  value: hsl(195.6868905228, 298.0635998534%, 6.8306811002%);\n  space: hwb;\n  channels: 195.6868905228deg -13.5290928816% 72.8095449179% / 1;\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  value: hsl(273.3326815842, 128.5408000864%, 16.5048029077%);\n  space: hwb;\n  channels: 273.3326815842deg -4.7106028025% 62.2797913821% / 1;\n}\n',
+    data: 'a {\n  value: hsl(249.4455101576, 109.394326268%, 13.2040950469%);\n  space: hwb;\n  channels: 249.4455101576deg -1.2404357694% 72.3513741368% / 1;\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,14 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: hsl(97.48398538, 169.4637013095%, 10.0907863158%);\n}\n',
+    data: 'a {\n  b: hsl(130.1929265324, 239.2223908609%, 4.873488282%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(rec2020 none none none), hwb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: red;\n}\n',
   },
 ]

@@ -97,4 +97,20 @@ export default [
     name: 'missing/blackness/output.css',
     data: 'a {\n  b: oklab(67.8200001785% 0.1771510813 0.1158916503);\n}\n',
   },
+  {
+    name: 'missing/non_hue/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(10deg none none), oklab)}\n',
+  },
+  {
+    name: 'missing/non_hue/output.css',
+    data: 'a {\n  b: oklab(64.1192926423% 0.2089584016 0.1287346815);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(hwb(none none none), oklab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: oklab(none none none);\n}\n',
+  },
 ]

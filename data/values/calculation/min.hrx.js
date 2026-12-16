@@ -246,18 +246,6 @@ export default [
     data: "DEPRECATION WARNING [global-builtin]: In future versions of Sass, min() will be interpreted as the CSS min() calculation. This doesn't allow unitless numbers to be mixed with numbers with units. If you want to use the Sass function, call math.min() instead.\n\nSee https://sass-lang.com/d/import\n\n  ,\n1 | a {b: calc(min(1%, 2.5 + 0.9px))}\n  |                    ^^^^^^^^^^^\n  '\n    input.scss 1:20  root stylesheet\n",
   },
   {
-    name: 'math/slash_as_division/input.scss',
-    data: 'b { \n  a: 2px / min(1.5);\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/output.css',
-    data: 'b {\n  a: 1.3333333333px;\n}\n',
-  },
-  {
-    name: 'math/slash_as_division/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(2px, min(1.5)) or calc(2px / min(1.5))\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 |   a: 2px / min(1.5);\n  |      ^^^^^^^^^^^^^^\n  '\n    input.scss 2:6  root stylesheet\n",
-  },
-  {
     name: 'case_insensitive/input.scss',
     data: 'a {b: MiN(1px)}\n',
   },

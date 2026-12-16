@@ -175,7 +175,7 @@ export default [
   },
   {
     name: 'local_minde/missing/legacy/same/with_mapping/output.css',
-    data: 'a {\n  b: rgb(220.0211077797, 255, 215.6454381401);\n}\n',
+    data: 'a {\n  b: rgb(86.2827873646%, 100%, 84.5668384863%);\n}\n',
   },
   {
     name: 'local_minde/missing/legacy/analogous/legacy/input.scss',

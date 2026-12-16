@@ -66,27 +66,27 @@ export default [
     data: 'a {\n  b: color(prophoto-rgb 0.2248370109 0.4663680632 0.5700273474 / 0);\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 none 0.2 0.3), prophoto-rgb)}\n',
   },
   {
-    name: 'missing/red/output.css',
+    name: 'missing/x/output.css',
     data: 'a {\n  b: color(prophoto-rgb none 0.5196499466 0.5700273474);\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 none 0.3), prophoto-rgb)}\n',
   },
   {
-    name: 'missing/green/output.css',
+    name: 'missing/y/output.css',
     data: 'a {\n  b: color(prophoto-rgb 0.3068439327 none 0.5700273474);\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 0.2 none), prophoto-rgb)}\n',
   },
   {
-    name: 'missing/blue/output.css',
+    name: 'missing/z/output.css',
     data: 'a {\n  b: color(prophoto-rgb 0.251671286 0.4600356682 none);\n}\n',
   },
 ]

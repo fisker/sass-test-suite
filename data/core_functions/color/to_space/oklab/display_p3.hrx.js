@@ -89,4 +89,20 @@ export default [
     name: 'missing/b/output.css',
     data: 'a {\n  b: color(display-p3 0.1380887336 -0.0636630559 0.0058108369);\n}\n',
   },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(10% none none), display-p3)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: color(display-p3 0.01292 0.01292 0.01292);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(none none none), display-p3)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: color(display-p3 none none none);\n}\n',
+  },
 ]

@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'negative/with_x/infinity/output.css',
-    data: 'a {\n  b: 0deg;\n}\n',
+    data: 'a {\n  b: -0deg;\n}\n',
   },
   {
     name: 'positive/with_x/negative_infinity/input.scss',

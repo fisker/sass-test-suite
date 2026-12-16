@@ -34,6 +34,98 @@ export default [
     data: 'c {\n  d: true;\n}\n',
   },
   {
+    name: 'escape/unquoted/normalized/input.scss',
+    data: '@use "sass:meta";\n$\\$: null;\na {b: meta.variable-exists(\\$)}\n',
+  },
+  {
+    name: 'escape/unquoted/normalized/output.css',
+    data: 'a {\n  b: true;\n}\n',
+  },
+  {
+    name: 'escape/unquoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n$\\$: null;\na {b: meta.variable-exists(unquoted("\\\\24"))}\n',
+  },
+  {
+    name: 'escape/unquoted/non_normalized/output.css',
+    data: 'a {\n  b: false;\n}\n',
+  },
+  {
+    name: 'escape/unquoted/non_normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will throw an error or\nthe unquoted string `unquoted("\\\\24")` in Dart Sass 3.0.0 because it\nisn\'t a valid CSS identifier.\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.variable-exists(unquoted("\\\\24"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/unquoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n$a-b: null;\nc {d: meta.variable-exists(unquoted("a\\\\5f b"))}\n',
+  },
+  {
+    name: 'escape/unquoted/dash_insensitive/output.css',
+    data: 'c {\n  d: false;\n}\n',
+  },
+  {
+    name: 'escape/unquoted/dash_insensitive/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will throw an error or\nthe unquoted string `unquoted("a\\\\5f b")` in Dart Sass 3.0.0 because it\nisn\'t a valid CSS identifier.\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | c {d: meta.variable-exists(unquoted("a\\\\5f b"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/unquoted/semantic/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n$\\$: null;\na {b: meta.variable-exists(string.unquote("$"))}\n',
+  },
+  {
+    name: 'escape/unquoted/semantic/output.css',
+    data: 'a {\n  b: false;\n}\n',
+  },
+  {
+    name: 'escape/unquoted/semantic/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will throw an error or\nthe unquoted string `$` in Dart Sass 3.0.0 because it\nisn\'t a valid CSS identifier.\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.variable-exists(string.unquote("$"))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/normalized/input.scss',
+    data: '@use "sass:meta";\n$\\$: null;\na {b: meta.variable-exists("\\\\$")}\n',
+  },
+  {
+    name: 'escape/quoted/normalized/output.css',
+    data: 'a {\n  b: true;\n}\n',
+  },
+  {
+    name: 'escape/quoted/normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will interpret the\nquoted string "\\\\$" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.variable-exists(\\\\\\$))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.variable-exists("\\\\$")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n$\\$: null;\na {b: meta.variable-exists("\\\\24")}\n',
+  },
+  {
+    name: 'escape/quoted/non_normalized/output.css',
+    data: 'a {\n  b: false;\n}\n',
+  },
+  {
+    name: 'escape/quoted/non_normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will interpret the\nquoted string "\\\\24" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.variable-exists(\\\\24))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.variable-exists("\\\\24")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n$a-b: null;\nc {d: meta.variable-exists("a\\\\5f b")}\n',
+  },
+  {
+    name: 'escape/quoted/dash_insensitive/output.css',
+    data: 'c {\n  d: false;\n}\n',
+  },
+  {
+    name: 'escape/quoted/dash_insensitive/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will interpret the\nquoted string "a\\\\5f b" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.variable-exists(a\\\\5f\\ b))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | c {d: meta.variable-exists("a\\\\5f b")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n',
+  },
+  {
+    name: 'escape/quoted/semantic/input.scss',
+    data: '@use "sass:meta";\n$\\$: null;\na {b: meta.variable-exists("$")}\n',
+  },
+  {
+    name: 'escape/quoted/semantic/output.css',
+    data: 'a {\n  b: false;\n}\n',
+  },
+  {
+    name: 'escape/quoted/semantic/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: meta.variable-exists() will interpret the\nquoted string "$" as the semantic value of an identifier\nin Dart Sass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: meta.variable-exists(\\$))\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.variable-exists("$")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:7  root stylesheet\n',
+  },
+  {
     name: 'through_import/input.scss',
     data: '@use "sass:meta";\n@import "other";\na {b: meta.variable-exists(global-variable)}\n',
   },

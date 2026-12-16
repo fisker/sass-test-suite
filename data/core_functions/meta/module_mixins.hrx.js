@@ -3,7 +3,7 @@
 export default [
   {
     name: '_utils.scss',
-    data: '@use "sass:meta";\n\n@mixin print-mixin-map($mixins) {\n  a {\n    @each $name, $mixin in $mixins {\n      #{$name}: {@include meta.apply($mixin)};\n    }\n  }\n}\n',
+    data: '@use "sass:map";\n@use "sass:meta";\n\n@mixin print-mixin-map($mixins) {\n  a {\n    names: meta.inspect(map.keys($mixins));\n    @each $name, $mixin in $mixins {\n      #{$name}: {@include meta.apply($mixin)};\n    }\n  }\n}\n',
   },
   {
     name: 'empty/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'multiple/output.css',
-    data: 'a {\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
   },
   {
     name: 'dash_sensitive/input.scss',
@@ -59,7 +59,19 @@ export default [
   },
   {
     name: 'dash_sensitive/output.css',
-    data: 'a {\n  b-c-b-c: value;\n  d-e-d_e: value;\n}\n',
+    data: 'a {\n  names: b-c, d-e;\n  b-c-b-c: value;\n  d-e-d_e: value;\n}\n',
+  },
+  {
+    name: 'escape/input.scss',
+    data: '@use "sass:meta";\n@use "other";\n\na {b: meta.inspect(meta.module-mixins("other"))}\n',
+  },
+  {
+    name: 'escape/_other.scss',
+    data: '@mixin \\24 {}\n',
+  },
+  {
+    name: 'escape/output.css',
+    data: 'a {\n  b: (\\$: get-mixin("\\\\$"));\n}\n',
   },
   {
     name: 'as/input.scss',
@@ -71,7 +83,7 @@ export default [
   },
   {
     name: 'as/output.css',
-    data: 'a {\n  c-c: value;\n  d-d: value;\n  e-e: value;\n}\n',
+    data: 'a {\n  names: c, d, e;\n  c-c: value;\n  d-d: value;\n  e-e: value;\n}\n',
   },
   {
     name: 'through_import/input.scss',
@@ -87,7 +99,7 @@ export default [
   },
   {
     name: 'through_import/output.css',
-    data: 'a {\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
   },
   {
     name: 'through_import/warning',
@@ -115,7 +127,7 @@ export default [
   },
   {
     name: 'through_forward/bare/output.css',
-    data: 'a {\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
   },
   {
     name: 'through_forward/as/input.scss',
@@ -131,7 +143,7 @@ export default [
   },
   {
     name: 'through_forward/as/output.css',
-    data: 'a {\n  b-c-c: value;\n  b-d-d: value;\n  b-e-e: value;\n}\n',
+    data: 'a {\n  names: b-c, b-d, b-e;\n  b-c-c: value;\n  b-d-d: value;\n  b-e-e: value;\n}\n',
   },
   {
     name: 'through_forward/show/input.scss',
@@ -147,7 +159,7 @@ export default [
   },
   {
     name: 'through_forward/show/output.css',
-    data: 'a {\n  b-b: value;\n  c-c: value;\n}\n',
+    data: 'a {\n  names: b, c;\n  b-b: value;\n  c-c: value;\n}\n',
   },
   {
     name: 'through_forward/hide/input.scss',
@@ -163,7 +175,19 @@ export default [
   },
   {
     name: 'through_forward/hide/output.css',
-    data: 'a {\n  d-d: value;\n}\n',
+    data: 'a {\n  names: (d,);\n  d-d: value;\n}\n',
+  },
+  {
+    name: 'module_value/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/module_mixins/utils";\n@use "other";\n\n@include utils.print-mixin-map(meta.module-mixins(meta.get-module("other")));\n',
+  },
+  {
+    name: 'module_value/_other.scss',
+    data: '@mixin b() {b: value}\n@mixin c() {c: value}\n@mixin d() {d: value}\n',
+  },
+  {
+    name: 'module_value/output.css',
+    data: 'a {\n  names: b, c, d;\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -175,7 +199,7 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b-b: value;\n  c-c: value;\n  d-d: value;\n}\n',
   },
   {
     name: 'error/type/input.scss',
@@ -183,7 +207,7 @@ export default [
   },
   {
     name: 'error/type/error',
-    data: "Error: $module: 1 is not a string.\n  ,\n2 | $a: meta.module-mixins(1);\n  |     ^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:5  root stylesheet\n",
+    data: "Error: $module: 1 is neither a string nor a module reference.\n  ,\n2 | $a: meta.module-mixins(1);\n  |     ^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:5  root stylesheet\n",
   },
   {
     name: 'error/too_few_args/input.scss',

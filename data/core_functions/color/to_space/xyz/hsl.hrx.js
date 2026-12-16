@@ -66,27 +66,35 @@ export default [
     data: 'a {\n  b: hsla(179.5022543706, 556.250481638%, 8.7700702541%, 0);\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz none 0.2 0.3), hsl)}\n',
   },
   {
-    name: 'missing/red/output.css',
+    name: 'missing/x/output.css',
     data: 'a {\n  b: hsl(355.8794204538, 2697.9214173204%, -2.5244914397%);\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz 0.1 none 0.3), hsl)}\n',
   },
   {
-    name: 'missing/green/output.css',
+    name: 'missing/y/output.css',
     data: 'a {\n  b: hsl(290.3526254976, 328.3439800543%, 14.0892871543%);\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz 0.1 0.2 none), hsl)}\n',
   },
   {
-    name: 'missing/blue/output.css',
+    name: 'missing/z/output.css',
     data: 'a {\n  b: hsl(93.2964667331, 215.664278299%, 17.8710983929%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(xyz none none none), hsl)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: hsl(0, 0%, 0%);\n}\n',
   },
 ]

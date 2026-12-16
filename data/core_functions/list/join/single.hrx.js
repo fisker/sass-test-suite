@@ -75,7 +75,7 @@ export default [
   },
   {
     name: 'first/undecided/and_slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join([1], list.slash(2, 3, 4))}\n',
+    data: '@use "sass:list";\na {b: list.join([1], 2 / 3 / 4)}\n',
   },
   {
     name: 'first/undecided/and_slash/output.css',
@@ -123,7 +123,7 @@ export default [
   },
   {
     name: 'second/undecided/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(1, 2, 3), [4])}\n',
+    data: '@use "sass:list";\na {b: list.join(1 / 2 / 3, [4])}\n',
   },
   {
     name: 'second/undecided/slash/output.css',
@@ -179,7 +179,7 @@ export default [
   },
   {
     name: 'non_list/first/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(c, list.slash(d, e))}\n',
+    data: '@use "sass:list";\na {b: list.join(c, d / e)}\n',
   },
   {
     name: 'non_list/first/slash/output.css',
@@ -211,7 +211,7 @@ export default [
   },
   {
     name: 'non_list/second/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(c, d), e)}\n',
+    data: '@use "sass:list";\na {b: list.join(c / d, e)}\n',
   },
   {
     name: 'non_list/second/slash/output.css',

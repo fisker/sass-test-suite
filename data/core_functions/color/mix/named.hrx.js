@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'polar_space/output.css',
-    data: 'a {\n  b: rgb(177.749777646, 225.4953896552, 98.9846103448);\n}\n',
+    data: 'a {\n  b: rgb(69.7057951553%, 88.4295645707%, 38.8174942529%);\n}\n',
   },
   {
     name: 'rectangular_space/input.scss',
@@ -15,6 +15,6 @@ export default [
   },
   {
     name: 'rectangular_space/output.css',
-    data: 'a {\n  b: rgb(141.3483384924, 211.5499489073, 120.4340844852);\n}\n',
+    data: 'a {\n  b: rgb(55.4307209774%, 82.9607642774%, 47.2290527393%);\n}\n',
   },
 ]

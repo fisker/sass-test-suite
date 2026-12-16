@@ -51,7 +51,7 @@ export default [
   },
   {
     name: 'base/zero/output.css',
-    data: 'a {\n  b: 0;\n}\n',
+    data: 'a {\n  b: -0;\n}\n',
   },
   {
     name: 'base/between_zero_and_one/input.scss',

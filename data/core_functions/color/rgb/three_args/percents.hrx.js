@@ -11,7 +11,7 @@ export default [
   },
   {
     name: 'all/percent/output.css',
-    data: 'a {\n  b: rgb(18.105, 52.02, 86.445);\n}\n',
+    data: 'a {\n  b: rgb(7.1%, 20.4%, 33.9%);\n}\n',
   },
   {
     name: 'unitless/green/input.scss',
@@ -19,7 +19,7 @@ export default [
   },
   {
     name: 'unitless/green/output.css',
-    data: 'a {\n  b: rgb(190.485, 173, 237.15);\n}\n',
+    data: 'a {\n  b: rgb(74.7%, 67.8431372549%, 93%);\n}\n',
   },
   {
     name: 'percent/green/input.scss',
@@ -27,7 +27,7 @@ export default [
   },
   {
     name: 'percent/green/output.css',
-    data: 'a {\n  b: rgb(190, 173.4, 237);\n}\n',
+    data: 'a {\n  b: rgb(74.5098039216%, 68%, 92.9411764706%);\n}\n',
   },
   {
     name: 'boundaries/input.scss',
@@ -35,7 +35,7 @@ export default [
   },
   {
     name: 'boundaries/output.css',
-    data: 'a {\n  b: rgb(0, 255, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(0%, 100%, 50%);\n}\n',
   },
   {
     name: 'clamped/README.md',

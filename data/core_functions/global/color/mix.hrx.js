@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'a {\n  b: rgb(194.5, 213, 238.5);\n}\n',
+    data: 'a {\n  b: rgb(76.2745098039%, 83.5294117647%, 93.5294117647%);\n}\n',
   },
   {
     name: 'warning',

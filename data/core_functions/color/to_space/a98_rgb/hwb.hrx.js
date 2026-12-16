@@ -89,4 +89,12 @@ export default [
     name: 'missing/blue/output.css',
     data: 'a {\n  b: hsl(125.1711076789, 146.5566174361%, 7.5605855126%);\n}\n',
   },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(a98-rgb none none none), hwb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: red;\n}\n',
+  },
 ]

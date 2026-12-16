@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'legacy/to_legacy/output.css',
-    data: 'a {\n  b: rgb(242.25, 12.75, 12.75);\n}\n',
+    data: 'a {\n  b: rgb(95%, 5%, 5%);\n}\n',
   },
   {
     name: 'legacy/to_modern/input.scss',

@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: lab(58.0104094495% 0 0);\n}\n',
+    data: 'a {\n  b: lab(50.6245045898% 0 0);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: lab(47.1831278283% -5.7697476711 -62.0090026934);\n}\n',
+    data: 'a {\n  b: lab(39.1500175267% 1.6091507246 -70.6857900987);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: lab(20.0233737121% -563.3455911654 -257.3742149404);\n}\n',
+    data: 'a {\n  b: lab(22.5264188072% -76.6956223143 -277.947778702);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color-mix(in lab, color(xyz -11119280450344.598 -4585917925394.642 -119556.2596893311) 100%, black);\n}\n',
+    data: 'a {\n  b: color-mix(in lab, color(xyz -159996243697881.16 -65987151372172.414 4360948.267700195) 100%, black);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: lab(26.3242106967% -12.9991476228 -20.999464924 / 0.4);\n}\n',
+    data: 'a {\n  b: lab(14.3089075958% -11.2831148392 -23.5554727619 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: lab(26.3242106967% -12.9991476228 -20.999464924 / 0);\n}\n',
+    data: 'a {\n  b: lab(14.3089075958% -11.2831148392 -23.5554727619 / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: lab(24.4167376804% -31.5965927959 -24.304113724);\n}\n',
+    data: 'a {\n  b: lab(13.6661446251% -17.2720826701 -24.6680105138);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: lab(9.8621057796% 42.7961734552 -48.7693303375);\n}\n',
+    data: 'a {\n  b: lab(3.2949420149% 24.5286595615 -42.1891966298);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,14 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: lab(24.8794631126% -29.5241312368 39.836355697);\n}\n',
+    data: 'a {\n  b: lab(12.7980788363% -30.2799799635 20.8912193128);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(color(rec2020 none none none), lab)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: lab(none none none);\n}\n',
   },
 ]

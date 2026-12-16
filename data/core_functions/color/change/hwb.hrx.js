@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'whiteness/max/output.css',
-    data: 'a {\n  b: rgb(212.5, 212.5, 212.5);\n}\n',
+    data: 'a {\n  b: rgb(83.3333333333%, 83.3333333333%, 83.3333333333%);\n}\n',
   },
   {
     name: 'whiteness/min/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'blackness/max/output.css',
-    data: 'a {\n  b: rgb(42.5, 42.5, 42.5);\n}\n',
+    data: 'a {\n  b: rgb(16.6666666667%, 16.6666666667%, 16.6666666667%);\n}\n',
   },
   {
     name: 'blackness/min/input.scss',
@@ -103,7 +103,7 @@ export default [
   },
   {
     name: 'alpha_input/output.css',
-    data: 'a {\n  b: rgba(51, 153, 102, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(20%, 60%, 40%, 0.7);\n}\n',
   },
   {
     name: 'alpha_arg/input.scss',
@@ -111,7 +111,7 @@ export default [
   },
   {
     name: 'alpha_arg/output.css',
-    data: 'a {\n  b: rgba(51, 153, 102, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(20%, 60%, 40%, 0.3);\n}\n',
   },
   {
     name: 'named/input.scss',

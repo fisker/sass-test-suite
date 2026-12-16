@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'blackness/var/alpha/output.css',
-    data: 'a {\n  b: hwb(0 30% var(--c)/0.5);\n}\n',
+    data: 'a {\n  b: hwb(0 30% var(--c) / 0.5);\n}\n',
   },
   {
     name: 'blackness/above_max/input.scss',
@@ -111,7 +111,7 @@ export default [
   },
   {
     name: 'alpha/var/output.css',
-    data: 'a {\n  b: hwb(0 0 0/var(--c));\n}\n',
+    data: 'a {\n  b: hwb(0 0 0 / var(--c));\n}\n',
   },
   {
     name: 'alpha/clamped/above/input.scss',
@@ -151,7 +151,7 @@ export default [
   },
   {
     name: 'relative_color/static/alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/static/no_alpha/input.scss',
@@ -167,7 +167,7 @@ export default [
   },
   {
     name: 'relative_color/calc/alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa calc(h + 180deg) w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from #aaa calc(h + 180deg) w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/calc/no_alpha/input.scss',
@@ -183,7 +183,7 @@ export default [
   },
   {
     name: 'relative_color/var/alpha/output.css',
-    data: 'a {\n  b: hwb(from var(--c) h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from var(--c) h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/var/no_alpha/input.scss',
@@ -199,7 +199,7 @@ export default [
   },
   {
     name: 'relative_color/different_case/alpha/output.css',
-    data: 'a {\n  b: hwb(From #aaa h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(From #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/different_case/no_alpha/input.scss',
@@ -208,14 +208,6 @@ export default [
   {
     name: 'relative_color/different_case/no_alpha/output.css',
     data: 'a {\n  b: hwb(From #aaa h w b);\n}\n',
-  },
-  {
-    name: 'relative_color/slash_list_alpha/input.scss',
-    data: '@use "sass:list";\na {b: hwb(list.slash(from #aaa h w b, 25%))}\n',
-  },
-  {
-    name: 'relative_color/slash_list_alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/error/quoted/alpha/input.scss',

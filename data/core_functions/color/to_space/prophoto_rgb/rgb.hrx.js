@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(145.9382220568, 145.9382220568, 145.9382220568);\n}\n',
+    data: 'a {\n  b: rgb(57.2306753164%, 57.2306753164%, 57.2306753164%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: rgb(0, 73.552095814, 98.9254037219);\n}\n',
+    data: 'a {\n  b: rgb(0%, 28.8439591427%, 38.7942759694%);\n}\n',
   },
   {
     name: 'missing/green/input.scss',

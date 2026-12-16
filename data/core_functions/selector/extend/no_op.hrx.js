@@ -183,7 +183,7 @@ export default [
   },
   {
     name: 'unification/subselector_of_target/is/output.css',
-    data: 'a {\n  b: .c:is(d);\n}\n',
+    data: 'a {\n  b: d.c;\n}\n',
   },
   {
     name: 'unification/subselector_of_target/where/input.scss',

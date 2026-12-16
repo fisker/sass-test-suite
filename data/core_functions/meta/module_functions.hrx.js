@@ -3,7 +3,7 @@
 export default [
   {
     name: '_util.scss',
-    data: '@use "sass:meta";\n\n@mixin print-function-map($functions) {\n  a {\n    @each $name, $function in $functions {\n      #{$name}: meta.call($function);\n    }\n  }\n}\n',
+    data: '@use "sass:map";\n@use "sass:meta";\n\n@mixin print-function-map($functions) {\n  a {\n    names: meta.inspect(map.keys($functions));\n    @each $name, $function in $functions {\n      #{$name}: meta.call($function);\n    }\n  }\n}\n',
   },
   {
     name: 'empty/input.scss',
@@ -27,7 +27,7 @@ export default [
   },
   {
     name: 'multiple/output.css',
-    data: 'a {\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
   },
   {
     name: 'dash_sensitive/input.scss',
@@ -39,7 +39,19 @@ export default [
   },
   {
     name: 'dash_sensitive/output.css',
-    data: 'a {\n  b-c: b-c value;\n  d-e: d_e value;\n}\n',
+    data: 'a {\n  names: b-c, d-e;\n  b-c: b-c value;\n  d-e: d_e value;\n}\n',
+  },
+  {
+    name: 'escape/input.scss',
+    data: '@use "sass:meta";\n@use "other";\n\na {b: meta.inspect(meta.module-functions("other"))}\n',
+  },
+  {
+    name: 'escape/_other.scss',
+    data: '@function \\24() {@return null}\n',
+  },
+  {
+    name: 'escape/output.css',
+    data: 'a {\n  b: (\\$: get-function("\\\\$"));\n}\n',
   },
   {
     name: 'as/input.scss',
@@ -51,7 +63,7 @@ export default [
   },
   {
     name: 'as/output.css',
-    data: 'a {\n  c: c value;\n  d: d value;\n  e: e value;\n}\n',
+    data: 'a {\n  names: c, d, e;\n  c: c value;\n  d: d value;\n  e: e value;\n}\n',
   },
   {
     name: 'through_import/input.scss',
@@ -67,7 +79,7 @@ export default [
   },
   {
     name: 'through_import/output.css',
-    data: 'a {\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
   },
   {
     name: 'through_import/warning',
@@ -95,7 +107,7 @@ export default [
   },
   {
     name: 'through_forward/bare/output.css',
-    data: 'a {\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
   },
   {
     name: 'through_forward/as/input.scss',
@@ -111,7 +123,7 @@ export default [
   },
   {
     name: 'through_forward/as/output.css',
-    data: 'a {\n  b-c: c value;\n  b-d: d value;\n  b-e: e value;\n}\n',
+    data: 'a {\n  names: b-c, b-d, b-e;\n  b-c: c value;\n  b-d: d value;\n  b-e: e value;\n}\n',
   },
   {
     name: 'through_forward/show/input.scss',
@@ -127,7 +139,7 @@ export default [
   },
   {
     name: 'through_forward/show/output.css',
-    data: 'a {\n  b: b value;\n  c: c value;\n}\n',
+    data: 'a {\n  names: b, c;\n  b: b value;\n  c: c value;\n}\n',
   },
   {
     name: 'through_forward/hide/input.scss',
@@ -143,7 +155,19 @@ export default [
   },
   {
     name: 'through_forward/hide/output.css',
-    data: 'a {\n  d: d value;\n}\n',
+    data: 'a {\n  names: (d,);\n  d: d value;\n}\n',
+  },
+  {
+    name: 'module_value/input.scss',
+    data: '@use "sass:meta";\n@use "../util";\n@use "other";\n\n@include util.print-function-map(meta.module-functions(meta.get-module("other")));\n',
+  },
+  {
+    name: 'module_value/_other.scss',
+    data: '@function b() {@return b value}\n@function c() {@return c value}\n@function d() {@return d value}\n',
+  },
+  {
+    name: 'module_value/output.css',
+    data: 'a {\n  names: b, c, d;\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -155,7 +179,7 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
+    data: 'a {\n  names: b, c, d;\n  b: b value;\n  c: c value;\n  d: d value;\n}\n',
   },
   {
     name: 'error/type/input.scss',
@@ -163,7 +187,7 @@ export default [
   },
   {
     name: 'error/type/error',
-    data: "Error: $module: 1 is not a string.\n  ,\n2 | $a: meta.module-functions(1);\n  |     ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:5  root stylesheet\n",
+    data: "Error: $module: 1 is neither a string nor a module reference.\n  ,\n2 | $a: meta.module-functions(1);\n  |     ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:5  root stylesheet\n",
   },
   {
     name: 'error/too_few_args/input.scss',

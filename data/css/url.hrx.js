@@ -2,35 +2,43 @@
 
 export default [
   {
-    name: 'escape/close_paren/input.scss',
+    name: 'contents/escape/close_paren/input.scss',
     data: 'a {b: url(\\))}\n',
   },
   {
-    name: 'escape/close_paren/output.css',
+    name: 'contents/escape/close_paren/output.css',
     data: 'a {\n  b: url(\\));\n}\n',
   },
   {
-    name: 'escape/interpolation/input.scss',
+    name: 'contents/escape/interpolation/input.scss',
     data: 'a {b: url(\\#{})}\n',
   },
   {
-    name: 'escape/interpolation/output.css',
+    name: 'contents/escape/interpolation/output.css',
     data: 'a {\n  b: url(\\#{});\n}\n',
   },
   {
-    name: 'escape/ascii/input.scss',
+    name: 'contents/escape/ascii/input.scss',
     data: 'a {b: url(\\41)}\n',
   },
   {
-    name: 'escape/ascii/output.css',
+    name: 'contents/escape/ascii/output.css',
     data: 'a {\n  b: url(A);\n}\n',
   },
   {
-    name: 'escape/non_ascii/input.scss',
+    name: 'contents/escape/non_ascii/input.scss',
     data: 'a {b: url(\\2603)}\n',
   },
   {
-    name: 'escape/non_ascii/output.css',
+    name: 'contents/escape/non_ascii/output.css',
     data: '@charset "UTF-8";\na {\n  b: url(☃);\n}\n',
+  },
+  {
+    name: 'escaped/input.scss',
+    data: 'a {b: \\75 rl(http://example.org)}\n',
+  },
+  {
+    name: 'escaped/output.css',
+    data: 'a {\n  b: url(http://example.org);\n}\n',
   },
 ]

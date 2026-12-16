@@ -50,6 +50,14 @@ export default [
     data: 'Error: expected ";".\n  ,\n1 | a {b: u+abc-de?}\n  |               ^\n  \'\n  input.scss 1:15  root stylesheet\n',
   },
   {
+    name: 'escaped_u/input.scss',
+    data: 'a {b: \\55+?}\n',
+  },
+  {
+    name: 'escaped_u/error',
+    data: "Error: Expected expression.\n  ,\n1 | a {b: \\55+?}\n  |           ^\n  '\n  input.scss 1:11  root stylesheet\n",
+  },
+  {
     name: 'too_many/after_minus/decimal_digits/input.scss',
     data: 'a {b: U+abc-1234567}\n',
   },

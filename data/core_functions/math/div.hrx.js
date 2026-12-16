@@ -78,28 +78,40 @@ export default [
     data: 'a {\n  b: 2c;\n}\n',
   },
   {
-    name: 'non_numeric/numerator/input.scss',
-    data: '@use "sass:meta";\n@use "sass:math";\na {\n  $result: math.div(b, 3);\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    name: 'non_numeric/numerator/calculation/input.scss',
+    data: '@use "sass:math";\na {b: math.div(calc(1px + 1%), 3)}\n',
   },
   {
-    name: 'non_numeric/numerator/output.css',
-    data: 'a {\n  value: b/3;\n  type: string;\n}\n',
+    name: 'non_numeric/numerator/calculation/output.css',
+    data: 'a {\n  b: calc(1px + 1%)/3;\n}\n',
   },
   {
-    name: 'non_numeric/numerator/warning',
-    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n4 |   $result: math.div(b, 3);\n  |            ^^^^^^^^^^^^^^\n  '\n    input.scss 4:12  root stylesheet\n",
+    name: 'non_numeric/numerator/calculation/warning',
+    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n2 | a {b: math.div(calc(1px + 1%), 3)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
   },
   {
-    name: 'non_numeric/denominator/input.scss',
-    data: '@use "sass:meta";\n@use "sass:math";\na {\n  $result: math.div(6, b);\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    name: 'non_numeric/denominator/string/input.scss',
+    data: '@use "sass:math";\na {b: math.div(6, b)}\n',
   },
   {
-    name: 'non_numeric/denominator/output.css',
-    data: 'a {\n  value: 6/b;\n  type: string;\n}\n',
+    name: 'non_numeric/denominator/string/output.css',
+    data: 'a {\n  b: 6/b;\n}\n',
   },
   {
-    name: 'non_numeric/denominator/warning',
-    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n4 |   $result: math.div(6, b);\n  |            ^^^^^^^^^^^^^^\n  '\n    input.scss 4:12  root stylesheet\n",
+    name: 'non_numeric/denominator/string/warning',
+    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n2 | a {b: math.div(6, b)}\n  |       ^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'non_numeric/denominator/calculation/input.scss',
+    data: '@use "sass:math";\na {b: math.div(6, calc(1px + 1%))}\n',
+  },
+  {
+    name: 'non_numeric/denominator/calculation/output.css',
+    data: 'a {\n  b: 6/calc(1px + 1%);\n}\n',
+  },
+  {
+    name: 'non_numeric/denominator/calculation/warning',
+    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n2 | a {b: math.div(6, calc(1px + 1%))}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'error/too_few_args/input.scss',
@@ -116,5 +128,41 @@ export default [
   {
     name: 'error/too_many_args/error',
     data: "Error: Only 2 arguments allowed, but 3 were passed.\n  ,--> input.scss\n2 | a {b: math.div(6, 3, 1)}\n  |       ^^^^^^^^^^^^^^^^^ invocation\n  '\n  ,--> sass:math\n1 | @function div($number1, $number2) {\n  |           ======================= declaration\n  '\n  input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'error/non_numeric/numerator/string/input.scss',
+    data: '@use "sass:math";\na {b: math.div(b, 3)}\n',
+  },
+  {
+    name: 'error/non_numeric/numerator/string/output.css',
+    data: 'a {\n  b: b/3;\n}\n',
+  },
+  {
+    name: 'error/non_numeric/numerator/string/warning',
+    data: "WARNING: math.div() will only support number arguments in a future release.\nUse list.slash() instead for a slash separator.\n\n  ,\n2 | a {b: math.div(b, 3)}\n  |       ^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'error/non_numeric/numerator/color/input.scss',
+    data: '@use "sass:math";\na {b: math.div(red, 3)}\n',
+  },
+  {
+    name: 'error/non_numeric/numerator/color/error',
+    data: 'Error: Undefined operation "red / 3".\n  ,\n2 | a {b: math.div(red, 3)}\n  |       ^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+  },
+  {
+    name: 'error/non_numeric/denominator/color/input.scss',
+    data: '@use "sass:math";\na {b: math.div(6, red)}\n',
+  },
+  {
+    name: 'error/non_numeric/denominator/color/error',
+    data: 'Error: Undefined operation "6 / red".\n  ,\n2 | a {b: math.div(6, red)}\n  |       ^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+  },
+  {
+    name: 'error/non_numeric/both/color/input.scss',
+    data: '@use "sass:math";\na {b: math.div(red, blue)}\n',
+  },
+  {
+    name: 'error/non_numeric/both/color/error',
+    data: 'Error: Undefined operation "red / blue".\n  ,\n2 | a {b: math.div(red, blue)}\n  |       ^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
 ]

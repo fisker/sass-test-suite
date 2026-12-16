@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'div {\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: true;\n}\ndiv span {\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: true;\n}\ndiv span p {\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: true;\n}\n',
+    data: 'div {\n  foo: false;\n  foo: false;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n}\ndiv span {\n  foo: false;\n  foo: false;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n}\ndiv span p {\n  foo: false;\n  foo: false;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: true;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n  foo: false;\n}\n',
   },
 ]

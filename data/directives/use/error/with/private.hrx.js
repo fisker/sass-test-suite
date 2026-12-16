@@ -14,12 +14,8 @@ export default [
     data: '$-a: c !default;\nd {e: $-a}\n',
   },
   {
-    name: 'matching/dash/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'matching/dash/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @use "other" with ($-a: b);\n  |                    ^^^\n  \'\n    input.scss 1:20  root stylesheet\n',
+    name: 'matching/dash/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @use "other" with ($-a: b);\n  |                    ^^^\n  \'\n  input.scss 1:20  root stylesheet\n',
   },
   {
     name: 'matching/underscore/input.scss',
@@ -30,12 +26,8 @@ export default [
     data: '$_a: c !default;\nd {e: $_a}\n',
   },
   {
-    name: 'matching/underscore/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'matching/underscore/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @use "other" with ($_a: b);\n  |                    ^^^\n  \'\n    input.scss 1:20  root stylesheet\n',
+    name: 'matching/underscore/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @use "other" with ($_a: b);\n  |                    ^^^\n  \'\n  input.scss 1:20  root stylesheet\n',
   },
   {
     name: 'different/input.scss',
@@ -46,11 +38,7 @@ export default [
     data: '$_a: c !default;\nd {e: $_a}\n',
   },
   {
-    name: 'different/output.css',
-    data: 'd {\n  e: b;\n}\n',
-  },
-  {
-    name: 'different/warning',
-    data: 'DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.\nThis will be an error in Dart Sass 2.0.0.\n\n  ,\n1 | @use "other" with ($-a: b);\n  |                    ^^^\n  \'\n    input.scss 1:20  root stylesheet\n',
+    name: 'different/error',
+    data: 'Error: Private variables can\'t be configured.\n  ,\n1 | @use "other" with ($-a: b);\n  |                    ^^^\n  \'\n  input.scss 1:20  root stylesheet\n',
   },
 ]

@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'base/zero/output.css',
-    data: 'a {\n  b: 0;\n}\n',
+    data: 'a {\n  b: -0;\n}\n',
   },
   {
     name: 'base/zero_fuzzy/input.scss',

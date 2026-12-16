@@ -54,16 +54,12 @@ export default [
     data: 'a {\n  b: true;\n}\n',
   },
   {
-    name: 'ignores_units/input.scss',
+    name: 'units/input.scss',
     data: '@use "sass:math";\na {b: math.random(1px)}\n',
   },
   {
-    name: 'ignores_units/output.css',
-    data: 'a {\n  b: 1;\n}\n',
-  },
-  {
-    name: 'ignores_units/warning',
-    data: "DEPRECATION WARNING [function-units]: math.random() will no longer ignore $limit units (1px) in a future release.\n\nRecommendation: math.random(math.div($limit, 1px)) * 1px\n\nTo preserve current behavior: math.random(math.div($limit, 1px))\n\nMore info: https://sass-lang.com/d/function-units\n\n  ,\n2 | a {b: math.random(1px)}\n  |       ^^^^^^^^^^^^^^^^\n  '\n    input.scss 2:7  root stylesheet\n",
+    name: 'units/output.css',
+    data: 'a {\n  b: 1px;\n}\n',
   },
   {
     name: 'named/input.scss',

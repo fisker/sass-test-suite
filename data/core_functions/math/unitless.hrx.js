@@ -19,27 +19,19 @@ export default [
   },
   {
     name: 'denominator/input.scss',
-    data: '@use "sass:math";\na {b: math.is-unitless(1/1px)}\n',
+    data: '@use "sass:math";\na {b: math.is-unitless(math.div(1, 1px))}\n',
   },
   {
     name: 'denominator/output.css',
     data: 'a {\n  b: false;\n}\n',
   },
   {
-    name: 'denominator/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1, 1px)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.is-unitless(1/1px)}\n  |                        ^^^^^\n  '\n    input.scss 2:24  root stylesheet\n",
-  },
-  {
     name: 'numerator_and_denominator/input.scss',
-    data: '@use "sass:math";\na {b: math.is-unitless(1px/1em)}\n',
+    data: '@use "sass:math";\na {b: math.is-unitless(math.div(1px, 1em))}\n',
   },
   {
     name: 'numerator_and_denominator/output.css',
     data: 'a {\n  b: false;\n}\n',
-  },
-  {
-    name: 'numerator_and_denominator/warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(1px, 1em)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n2 | a {b: math.is-unitless(1px/1em)}\n  |                        ^^^^^^^\n  '\n    input.scss 2:24  root stylesheet\n",
   },
   {
     name: 'named/input.scss',

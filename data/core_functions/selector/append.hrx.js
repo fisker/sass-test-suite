@@ -102,30 +102,6 @@ export default [
     data: 'a {\n  b: cd ~;\n}\n',
   },
   {
-    name: 'combinator/multiple/middle/input.scss',
-    data: '@use "sass:selector";\na {b: selector.append("c > > d", "e")}\n',
-  },
-  {
-    name: 'combinator/multiple/middle/output.css',
-    data: 'a {\n  b: c > > de;\n}\n',
-  },
-  {
-    name: 'combinator/multiple/initial_leading/input.scss',
-    data: '@use "sass:selector";\na {b: selector.append("~ ~ c", "d")}\n',
-  },
-  {
-    name: 'combinator/multiple/initial_leading/output.css',
-    data: 'a {\n  b: ~ ~ cd;\n}\n',
-  },
-  {
-    name: 'combinator/multiple/final_trailing/input.scss',
-    data: '@use "sass:selector";\na {b: selector.append("c", "d + >")}\n',
-  },
-  {
-    name: 'combinator/multiple/final_trailing/output.css',
-    data: 'a {\n  b: cd + >;\n}\n',
-  },
-  {
     name: 'error/wrong_name/input.scss',
     data: '@use "sass:selector";\na {b: selector.selector-append(c, d)}\n',
   },
@@ -166,6 +142,30 @@ export default [
     data: 'Error: Can\'t append > to .c.\n  ,\n2 | a {b: selector.append(".c", ">", ".d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
+    name: 'error/combinator/multiple/middle/input.scss',
+    data: '@use "sass:selector";\na {b: selector.append("c > > d", "e")}\n',
+  },
+  {
+    name: 'error/combinator/multiple/middle/error',
+    data: 'Error: expected selector.\n  ,\n1 | c > > d\n  |     ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.append("c > > d", "e")}\n  |       =============================== invocation\n  \'\n  - 1:5  root stylesheet\n',
+  },
+  {
+    name: 'error/combinator/multiple/initial_leading/input.scss',
+    data: '@use "sass:selector";\na {b: selector.append("~ ~ c", "d")}\n',
+  },
+  {
+    name: 'error/combinator/multiple/initial_leading/error',
+    data: 'Error: expected selector.\n  ,\n1 | ~ ~ c\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.append("~ ~ c", "d")}\n  |       ============================= invocation\n  \'\n  - 1:3  root stylesheet\n',
+  },
+  {
+    name: 'error/combinator/multiple/final_trailing/input.scss',
+    data: '@use "sass:selector";\na {b: selector.append("c", "d + >")}\n',
+  },
+  {
+    name: 'error/combinator/multiple/final_trailing/error',
+    data: 'Error: expected selector.\n  ,\n1 | d + >\n  |     ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.append("c", "d + >")}\n  |       ============================= invocation\n  \'\n  - 1:5  root stylesheet\n',
+  },
+  {
     name: 'error/namespace/input.scss',
     data: '@use "sass:selector";\na {b: selector.append("c", "|d")}\n',
   },
@@ -179,7 +179,7 @@ export default [
   },
   {
     name: 'error/parent/error',
-    data: 'Error: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^\n  \'\n  - 1:1  root stylesheet\n  ,\n2 | a {b: selector.append(".c", "&")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: Parent selectors aren\'t allowed here.\n  ,\n1 | &\n  | ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.append(".c", "&")}\n  |       ========================== invocation\n  \'\n  - 1:1  root stylesheet\n',
   },
   {
     name: 'error/invalid/input.scss',
@@ -187,7 +187,7 @@ export default [
   },
   {
     name: 'error/invalid/error',
-    data: 'Error: expected more input.\n  ,\n1 | [c\n  |   ^\n  \'\n  - 1:3  root stylesheet\n  ,\n2 | a {b: selector.append("[c", "d")}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: expected more input.\n  ,\n1 | [c\n  |   ^ \n  \'\n  ,--> input.scss\n2 | a {b: selector.append("[c", "d")}\n  |       ========================== invocation\n  \'\n  - 1:3  root stylesheet\n',
   },
   {
     name: 'error/type/input.scss',

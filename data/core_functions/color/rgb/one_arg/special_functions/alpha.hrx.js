@@ -263,7 +263,7 @@ export default [
   },
   {
     name: 'multi_argument_var/1_of_2/output.css',
-    data: 'a {\n  b: rgb(var(--foo) 2/0.4);\n}\n',
+    data: 'a {\n  b: rgb(var(--foo) 2 / 0.4);\n}\n',
   },
   {
     name: 'multi_argument_var/2_of_2/input.scss',
@@ -271,7 +271,7 @@ export default [
   },
   {
     name: 'multi_argument_var/2_of_2/output.css',
-    data: 'a {\n  b: rgb(1 var(--foo)/0.4);\n}\n',
+    data: 'a {\n  b: rgb(1 var(--foo) / 0.4);\n}\n',
   },
   {
     name: 'multi_argument_var/1_of_1/input.scss',
@@ -279,6 +279,6 @@ export default [
   },
   {
     name: 'multi_argument_var/1_of_1/output.css',
-    data: 'a {\n  b: rgb(var(--foo)/0.4);\n}\n',
+    data: 'a {\n  b: rgb(var(--foo) / 0.4);\n}\n',
   },
 ]

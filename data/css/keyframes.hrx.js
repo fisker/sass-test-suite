@@ -145,4 +145,12 @@ export default [
     name: 'error/in_keyframe_block/style_rule/error',
     data: "Error: Style rules may not be used within keyframe blocks.\n  ,\n2 |   to {to {c: d}}\n  |       ^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
+  {
+    name: 'error/escaped_exponent/input.scss',
+    data: '// Regression test. We used to interpret escaped "e" as exponents.\n@keyframes a {\n  1\\65 1% {b: c}\n}\n',
+  },
+  {
+    name: 'error/escaped_exponent/error',
+    data: 'Error: expected "%".\n  ,\n3 |   1\\65 1% {b: c}\n  |    ^\n  \'\n  input.scss 3:4  root stylesheet\n',
+  },
 ]

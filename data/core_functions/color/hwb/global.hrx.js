@@ -66,14 +66,6 @@ export default [
     data: 'a {\n  b: hwb(0deg 30% 40% / none);\n}\n',
   },
   {
-    name: 'alpha/missing/slash_list/input.scss',
-    data: "@use 'sass:list';\na {b: hwb(list.slash(0 30% 40%, none))}\n",
-  },
-  {
-    name: 'alpha/missing/slash_list/output.css',
-    data: 'a {\n  b: hwb(0deg 30% 40% / none);\n}\n',
-  },
-  {
     name: 'no_alpha/input.scss',
     data: 'a {b: hwb(180 30% 40%)}\n',
   },
@@ -119,7 +111,7 @@ export default [
   },
   {
     name: 'relative_color/static/alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/static/no_alpha/input.scss',
@@ -135,7 +127,7 @@ export default [
   },
   {
     name: 'relative_color/calc/alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa calc(h + 180deg) w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from #aaa calc(h + 180deg) w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/calc/no_alpha/input.scss',
@@ -151,7 +143,7 @@ export default [
   },
   {
     name: 'relative_color/var/alpha/output.css',
-    data: 'a {\n  b: hwb(from var(--c) h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(from var(--c) h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/var/no_alpha/input.scss',
@@ -167,7 +159,7 @@ export default [
   },
   {
     name: 'relative_color/different_case/alpha/output.css',
-    data: 'a {\n  b: hwb(From #aaa h w b/25%);\n}\n',
+    data: 'a {\n  b: hwb(From #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/different_case/no_alpha/input.scss',
@@ -176,14 +168,6 @@ export default [
   {
     name: 'relative_color/different_case/no_alpha/output.css',
     data: 'a {\n  b: hwb(From #aaa h w b);\n}\n',
-  },
-  {
-    name: 'relative_color/slash_list_alpha/input.scss',
-    data: '@use "sass:list";\na {b: hwb(list.slash(from #aaa h w b, 25%))}\n',
-  },
-  {
-    name: 'relative_color/slash_list_alpha/output.css',
-    data: 'a {\n  b: hwb(from #aaa h w b / 25%);\n}\n',
   },
   {
     name: 'relative_color/error/quoted/alpha/input.scss',

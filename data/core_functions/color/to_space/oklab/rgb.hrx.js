@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: rgb(99.0860790568, 99.0860790568, 99.0860790568);\n}\n',
+    data: 'a {\n  b: rgb(38.8572859046%, 38.8572859046%, 38.8572859046%);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -88,5 +88,21 @@ export default [
   {
     name: 'missing/b/output.css',
     data: 'a {\n  b: hsl(339.4567051743, 263.6331125505%, 4.4011033198%);\n}\n',
+  },
+  {
+    name: 'missing/non_lightness/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(10% none none), rgb)}\n',
+  },
+  {
+    name: 'missing/non_lightness/output.css',
+    data: 'a {\n  b: rgb(1.292%, 1.292%, 1.292%);\n}\n',
+  },
+  {
+    name: 'missing/all/input.scss',
+    data: '@use "sass:color";\na {b: color.to-space(oklab(none none none), rgb)}\n',
+  },
+  {
+    name: 'missing/all/output.css',
+    data: 'a {\n  b: black;\n}\n',
   },
 ]

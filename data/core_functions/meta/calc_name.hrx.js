@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'calc/output.css',
-    data: 'a {\n  b: "calc";\n}\n',
+    data: 'a {\n  b: calc;\n}\n',
   },
   {
     name: 'clamp/input.scss',
@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'clamp/output.css',
-    data: 'a {\n  b: "clamp";\n}\n',
+    data: 'a {\n  b: clamp;\n}\n',
   },
   {
     name: 'min/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'min/output.css',
-    data: 'a {\n  b: "min";\n}\n',
+    data: 'a {\n  b: min;\n}\n',
   },
   {
     name: 'max/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'max/output.css',
-    data: 'a {\n  b: "max";\n}\n',
+    data: 'a {\n  b: max;\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: "calc";\n}\n',
+    data: 'a {\n  b: calc;\n}\n',
   },
   {
     name: 'error/too_few_args/input.scss',

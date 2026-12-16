@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'weighted/output.css',
-    data: 'a {\n  b: rgb(201.9125152451, 62.5456438786, 25.0531427989);\n}\n',
+    data: 'a {\n  b: rgb(79.1813785275%, 24.5277034818%, 9.8247618819%);\n}\n',
   },
   {
     name: 'case_insensitive/input.scss',

@@ -7,10 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: 'foo {\n  a: 10 rem;\n  a: 10rem;\n  a: false;\n}\n',
-  },
-  {
-    name: 'warning',
-    data: "DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.\n\nRecommendation: math.div(100, 10) or calc(100 / 10)\n\nMore info and automated migrator: https://sass-lang.com/d/slash-div\n\n  ,\n1 | $lhs: (100/10)#{rem};\n  |        ^^^^^^\n  '\n    input.scss 1:8  root stylesheet\n",
+    data: 'foo {\n  a: 100 / 10 rem;\n  a: 10rem;\n  a: false;\n}\n',
   },
 ]

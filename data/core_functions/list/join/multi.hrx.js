@@ -83,7 +83,7 @@ export default [
   },
   {
     name: 'slash/both/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(c, d), list.slash(e, f))}\n',
+    data: '@use "sass:list";\na {b: list.join(c / d, e / f)}\n',
   },
   {
     name: 'slash/both/output.css',
@@ -91,7 +91,7 @@ export default [
   },
   {
     name: 'slash/first/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(c, d), e f)}\n',
+    data: '@use "sass:list";\na {b: list.join(c / d, e f)}\n',
   },
   {
     name: 'slash/first/output.css',
@@ -99,7 +99,7 @@ export default [
   },
   {
     name: 'slash/second/input.scss',
-    data: '@use "sass:list";\na {b: list.join(c d, list.slash(e, f))}\n',
+    data: '@use "sass:list";\na {b: list.join(c d, e / f)}\n',
   },
   {
     name: 'slash/second/output.css',
@@ -115,7 +115,7 @@ export default [
   },
   {
     name: 'slash/separator/forces_not_slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(c, d), list.slash(e, f), $separator: space)}\n',
+    data: '@use "sass:list";\na {b: list.join(c / d, e / f, $separator: space)}\n',
   },
   {
     name: 'slash/separator/forces_not_slash/output.css',
@@ -219,7 +219,7 @@ export default [
   },
   {
     name: 'map/first/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join((c: d, e: f), list.slash(g, h))}\n',
+    data: '@use "sass:list";\na {b: list.join((c: d, e: f), g / h)}\n',
   },
   {
     name: 'map/first/slash/output.css',
@@ -243,7 +243,7 @@ export default [
   },
   {
     name: 'map/second/slash/input.scss',
-    data: '@use "sass:list";\na {b: list.join(list.slash(c, d), (e: f, g: h))}\n',
+    data: '@use "sass:list";\na {b: list.join(c / d, (e: f, g: h))}\n',
   },
   {
     name: 'map/second/slash/output.css',

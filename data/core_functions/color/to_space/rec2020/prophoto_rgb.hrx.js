@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.4728514184 0.4728514184 0.4728514184);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.396850263 0.396850263 0.396850263);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.3205854039 0.3793783564 0.7698022311);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.263788643 0.2994628762 0.7313671022);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: color(prophoto-rgb -0.5478493377 0.3839894918 2.1828841348);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb -0.4288132547 0.3340737633 2.4736091068);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color(prophoto-rgb -20568106.26542821 -4493352.638848251 785798.3189394);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb -90478633.22359292 -19766156.402933683 3456708.9925307552);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.1520851228 0.1987719462 0.283976665 / 0.4);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.0808023791 0.1159349209 0.1985402672 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,7 +63,7 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.1520851228 0.1987719462 0.283976665 / 0);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.0808023791 0.1159349209 0.1985402672 / 0);\n}\n',
   },
   {
     name: 'missing/red/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'missing/red/output.css',
-    data: 'a {\n  b: color(prophoto-rgb none 0.1963011404 0.2840567616);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb none 0.1152634537 0.1985591483);\n}\n',
   },
   {
     name: 'missing/green/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'missing/green/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.1451585947 none 0.2808956158);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.0764391224 none 0.196989411);\n}\n',
   },
   {
     name: 'missing/blue/input.scss',
@@ -87,6 +87,6 @@ export default [
   },
   {
     name: 'missing/blue/output.css',
-    data: 'a {\n  b: color(prophoto-rgb 0.1184473522 0.1951112391 none);\n}\n',
+    data: 'a {\n  b: color(prophoto-rgb 0.0487695227 0.1129520818 none);\n}\n',
   },
 ]

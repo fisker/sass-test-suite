@@ -19,10 +19,18 @@ export default [
   },
   {
     name: 'is_in_extender/input.scss',
-    data: '@use "sass:selector";\na {b: selector.extend(":where(.c)", ".c", ":where(.d, .e)")}\n',
+    data: '@use "sass:selector";\na {b: selector.extend(":where(.c)", ".c", ":is(.d, .e)")}\n',
   },
   {
     name: 'is_in_extender/output.css',
+    data: 'a {\n  b: :where(.c, .d, .e);\n}\n',
+  },
+  {
+    name: 'where_in_extender/input.scss',
+    data: '@use "sass:selector";\na {b: selector.extend(":where(.c)", ".c", ":where(.d, .e)")}\n',
+  },
+  {
+    name: 'where_in_extender/output.css',
     data: 'a {\n  b: :where(.c, .d, .e);\n}\n',
   },
 ]

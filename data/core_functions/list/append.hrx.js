@@ -83,7 +83,7 @@ export default [
   },
   {
     name: 'slash/default/input.scss',
-    data: '@use "sass:list";\na {b: list.append(list.slash(c, d), e)}\n',
+    data: '@use "sass:list";\na {b: list.append(c / d, e)}\n',
   },
   {
     name: 'slash/default/output.css',

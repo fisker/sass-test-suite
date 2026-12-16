@@ -58,19 +58,19 @@ export default [
     data: 'a {\n  value: lch(1% 2 3deg / 0);\n  space: lch;\n  channels: 1% 2 3deg / 0;\n}\n',
   },
   {
+    name: 'negative_zero/input.scss',
+    data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch(1% 2 3deg / -0));\n",
+  },
+  {
+    name: 'negative_zero/output.css',
+    data: 'a {\n  value: lch(1% 2 3deg / 0);\n  space: lch;\n  channels: 1% 2 3deg / 0;\n}\n',
+  },
+  {
     name: 'named/input.scss',
     data: "@use 'core_functions/color/utils';\n@include utils.inspect(lch($channels: 1% 2 3deg / 0.4));\n",
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  value: lch(1% 2 3deg / 0.4);\n  space: lch;\n  channels: 1% 2 3deg / 0.4;\n}\n',
-  },
-  {
-    name: 'slash_list/input.scss',
-    data: '@use "sass:list";\n@use \'core_functions/color/utils\';\n@include utils.inspect(lch(list.slash(1% 2 3deg, 0.4)));\n',
-  },
-  {
-    name: 'slash_list/output.css',
     data: 'a {\n  value: lch(1% 2 3deg / 0.4);\n  space: lch;\n  channels: 1% 2 3deg / 0.4;\n}\n',
   },
   {
@@ -87,22 +87,6 @@ export default [
   },
   {
     name: 'none/slash/alpha/output.css',
-    data: 'a {\n  value: lch(1% 2 3deg / none);\n  space: lch;\n  channels: 1% 2 3deg / none;\n}\n',
-  },
-  {
-    name: 'none/slash_list/hue/input.scss',
-    data: "@use 'sass:list';\n@use 'core_functions/color/utils';\n@include utils.inspect(lch(list.slash(1% 2 none, 0.4)));\n",
-  },
-  {
-    name: 'none/slash_list/hue/output.css',
-    data: 'a {\n  value: lch(1% 2 none / 0.4);\n  space: lch;\n  channels: 1% 2 none / 0.4;\n}\n',
-  },
-  {
-    name: 'none/slash_list/alpha/input.scss',
-    data: "@use 'sass:list';\n@use 'core_functions/color/utils';\n@include utils.inspect(lch(list.slash(1% 2 3deg, none)));\n",
-  },
-  {
-    name: 'none/slash_list/alpha/output.css',
     data: 'a {\n  value: lch(1% 2 3deg / none);\n  space: lch;\n  channels: 1% 2 3deg / none;\n}\n',
   },
 ]

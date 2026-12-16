@@ -14,18 +14,6 @@ export default [
     data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse meta.inspect instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: inspect(())}\n  |       ^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
   },
   {
-    name: 'feature_exists/input.scss',
-    data: 'a {b: feature-exists(at-error)}\n',
-  },
-  {
-    name: 'feature_exists/output.css',
-    data: 'a {\n  b: true;\n}\n',
-  },
-  {
-    name: 'feature_exists/warning',
-    data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse meta.feature-exists instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: feature-exists(at-error)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n\nDEPRECATION WARNING [feature-exists]: The feature-exists() function is deprecated.\n\nMore info: https://sass-lang.com/d/feature-exists\n\n  ,\n1 | a {b: feature-exists(at-error)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n",
-  },
-  {
     name: 'variable_exists/input.scss',
     data: 'a {b: variable-exists(c)}\n',
   },

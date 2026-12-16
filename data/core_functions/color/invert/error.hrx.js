@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'missing/modern/analogous/error',
-    data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse color.invert instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n\nError: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying missing channels (color: color(xyz 0.0237000113 none 0.0589013339)).\n  ,\n1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
+    data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse color.invert instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n\nError: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying missing channels (color: color(xyz 0.0060843403 none 0.022293654)).\n  ,\n1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
   },
   {
     name: 'missing/modern/powerless/input.scss',
@@ -95,7 +95,7 @@ export default [
   },
   {
     name: 'missing/modern/powerless/error',
-    data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse color.invert instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n\nError: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying missing channels (color: lch(48.649404846% 0 none)).\n  ,\n1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
+    data: "DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.\nUse color.invert instead.\n\nMore info and automated migrator: https://sass-lang.com/d/import\n\n  ,\n1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n    input.scss 1:7  root stylesheet\n\nError: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying missing channels (color: lch(39.7321737367% 0 none)).\n  ,\n1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
   },
   {
     name: 'type/color/input.scss',
@@ -152,6 +152,22 @@ export default [
   {
     name: 'space/missing/zero_weight/error',
     data: "Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you must provide a $space.\n  ,\n2 | a {b: color.invert(lab(50% -10 10), 0%)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'units/legacy/weight/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.invert(turquoise, 10)}\n',
+  },
+  {
+    name: 'units/legacy/weight/unitless/error',
+    data: "Error: $weight: Expected 10 to have unit %.\n  ,\n2 | a {b: color.invert(turquoise, 10)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
+  },
+  {
+    name: 'units/legacy/weight/unknown/input.scss',
+    data: '@use "sass:color";\na {b: color.invert(turquoise, 10px)}\n',
+  },
+  {
+    name: 'units/legacy/weight/unknown/error',
+    data: "Error: $weight: Expected 10px to have unit %.\n  ,\n2 | a {b: color.invert(turquoise, 10px)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
     name: 'bounds/too_low/input.scss',

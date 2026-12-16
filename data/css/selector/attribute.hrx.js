@@ -10,6 +10,14 @@ export default [
     data: '[class="--foo"], [class*="--foo"] {\n  x: y;\n}\n',
   },
   {
+    name: 'empty/input.scss',
+    data: '[a=""] {b: c}\n',
+  },
+  {
+    name: 'empty/output.css',
+    data: '[a=""] {\n  b: c;\n}\n',
+  },
+  {
     name: 'modifier/unknown/input.scss',
     data: '// At time of writing, only the modifiers "i" and "s" are allowed by the CSS\n// spec. However, for forwards-compatibility with future CSS additions, any\n// single character should be allowed.\n[a=b c] {d: e}\n',
   },
@@ -42,12 +50,20 @@ export default [
     data: '[a="b."] {\n  c: d;\n}\n',
   },
   {
-    name: 'backslash/input.scss',
+    name: 'backslash/alone/input.scss',
     data: '// Regression test for https://github.com/sass/dart-sass/issues/1423.\n[a="\\\\"] {c: d}\n',
   },
   {
-    name: 'backslash/output.css',
+    name: 'backslash/alone/output.css',
     data: '[a="\\\\"] {\n  c: d;\n}\n',
+  },
+  {
+    name: 'backslash/escape_like/input.scss',
+    data: '// Regression test for https://github.com/sass/dart-sass/issues/1423.\n[a="\\\\b"] {c: d}\n',
+  },
+  {
+    name: 'backslash/escape_like/output.css',
+    data: '[a="\\\\b"] {\n  c: d;\n}\n',
   },
   {
     name: 'empty_namespace/input.scss',
@@ -168,5 +184,21 @@ export default [
   {
     name: 'error/modifier/unicode/error',
     data: 'Error: expected "]".\n  ,\n2 | [a=b ï] {c: d}\n  |      ^\n  \'\n  input.scss 2:6  root stylesheet\n',
+  },
+  {
+    name: 'error/indented/unclosed_with_escape/input.sass',
+    data: "// Regression test for sass/dart-sass#2874. It's important that this not have a\n// trailing newline.\n[a\\b",
+  },
+  {
+    name: 'error/indented/unclosed_with_escape/error',
+    data: "WARNING: This selector doesn't have any properties and won't be rendered.\n\n  ,\n3 | [a\\b\n  | ^^^^\n  '\n    input.sass 3:1  root stylesheet\n\nError: expected more input.\n  ,\n3 | [a\\b\n  |     ^\n  '\n  input.sass 3:5  root stylesheet\n",
+  },
+  {
+    name: 'error/indented/opening_only/input.sass',
+    data: '// Regression test for https://github.com/sass/dart-sass/issues/2848\n[\n',
+  },
+  {
+    name: 'error/indented/opening_only/error',
+    data: "WARNING: This selector doesn't have any properties and won't be rendered.\n\n  ,\n2 | [\n  | ^\n  '\n    input.sass 2:1  root stylesheet\n\nError: Expected identifier.\n  ,\n2 | [\n  |  ^\n  '\n  input.sass 2:2  root stylesheet\n",
   },
 ]

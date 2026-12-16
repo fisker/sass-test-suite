@@ -7,6 +7,6 @@ export default [
   },
   {
     name: 'output.css',
-    data: '@media screen and (hux: 3/4) {\n  foo {\n    bar: baz;\n  }\n}\n',
+    data: '@media screen and (hux: 3 / 4) {\n  foo {\n    bar: baz;\n  }\n}\n',
   },
 ]

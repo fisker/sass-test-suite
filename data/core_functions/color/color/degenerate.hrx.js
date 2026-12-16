@@ -23,7 +23,15 @@ export default [
   },
   {
     name: 'arg1/nan/output.css',
-    data: 'a {\n  b: color(srgb calc(NaN) 0 0);\n}\n',
+    data: 'a {\n  b: color(srgb 0 0 0);\n}\n',
+  },
+  {
+    name: 'arg1/negative_zero/input.scss',
+    data: 'a {b: color(srgb -0 0 0)}\n',
+  },
+  {
+    name: 'arg1/negative_zero/output.css',
+    data: 'a {\n  b: color(srgb 0 0 0);\n}\n',
   },
   {
     name: 'before_alpha/positive_infinity/input.scss',
@@ -47,7 +55,7 @@ export default [
   },
   {
     name: 'before_alpha/nan/output.css',
-    data: 'a {\n  b: color(srgb 0 0 calc(NaN) / 0.5);\n}\n',
+    data: 'a {\n  b: color(srgb 0 0 0 / 0.5);\n}\n',
   },
   {
     name: 'alpha/positive_infinity/input.scss',
@@ -71,6 +79,14 @@ export default [
   },
   {
     name: 'alpha/nan/output.css',
+    data: 'a {\n  b: color(srgb 0 0 0 / 0);\n}\n',
+  },
+  {
+    name: 'alpha/negative_zero/input.scss',
+    data: 'a {b: color(srgb 0 0 0 / -0)}\n',
+  },
+  {
+    name: 'alpha/negative_zero/output.css',
     data: 'a {\n  b: color(srgb 0 0 0 / 0);\n}\n',
   },
 ]

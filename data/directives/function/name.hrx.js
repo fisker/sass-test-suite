@@ -58,52 +58,20 @@ export default [
     data: 'a {\n  b: 1;\n}\n',
   },
   {
-    name: 'special/expression/uppercase/input.scss',
-    data: '@function EXPRESSION() {@return 1}\na {\n  b: EXPRESSION();\n}\n',
-  },
-  {
-    name: 'special/expression/uppercase/output.css',
-    data: 'a {\n  b: expression();\n}\n',
-  },
-  {
-    name: 'special/expression/uppercase/warning',
-    data: "DEPRECATION WARNING [function-name]: Custom functions with this name are deprecated and will be removed in a future\nrelease. Please choose a different name.\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n1 | @function EXPRESSION() {@return 1}\n  |           ^^^^^^^^^^\n  '\n    input.scss 1:11  root stylesheet\n",
-  },
-  {
     name: 'special/expression/prefix/input.scss',
-    data: '@function -a-expression() {@return 1}\nb {\n  c: -a-expression();\n}\n',
+    data: '@function -a-expression($b) {@return $b}\nc {d: -a-expression(1)}\n',
   },
   {
     name: 'special/expression/prefix/output.css',
-    data: 'b {\n  c: -a-expression();\n}\n',
-  },
-  {
-    name: 'special/expression/prefix/warning',
-    data: 'DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:\n\n-a-expression(#{""})\n\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n3 |   c: -a-expression();\n  |      ^^^^^^^^^^^^^^^\n  \'\n    input.scss 3:6  root stylesheet\n',
-  },
-  {
-    name: 'special/url/uppercase/input.scss',
-    data: '@function URL() {@return 1}\na {\n  b: URL();\n}\n',
-  },
-  {
-    name: 'special/url/uppercase/output.css',
-    data: 'a {\n  b: url();\n}\n',
-  },
-  {
-    name: 'special/url/uppercase/warning',
-    data: "DEPRECATION WARNING [function-name]: Custom functions with this name are deprecated and will be removed in a future\nrelease. Please choose a different name.\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n1 | @function URL() {@return 1}\n  |           ^^^\n  '\n    input.scss 1:11  root stylesheet\n",
+    data: 'c {\n  d: 1;\n}\n',
   },
   {
     name: 'special/url/prefix/input.scss',
-    data: '@function -a-url() {@return 1}\nb {\n  c: -a-url();\n}\n',
+    data: '@function -a-url($b) {@return $b}\nc {\n  d: -a-url(1);\n}\n',
   },
   {
     name: 'special/url/prefix/output.css',
-    data: 'b {\n  c: url();\n}\n',
-  },
-  {
-    name: 'special/url/prefix/warning',
-    data: 'DEPRECATION WARNING [function-name]: Vendor-prefixed url() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:\n\nnull(#{"url()"})\n\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n3 |   c: -a-url();\n  |      ^^^^^^^^\n  \'\n    input.scss 3:6  root stylesheet\n',
+    data: 'c {\n  d: 1;\n}\n',
   },
   {
     name: 'special/and/uppercase/input.scss',
@@ -162,36 +130,20 @@ export default [
     data: 'b {\n  c: 1;\n}\n',
   },
   {
-    name: 'special/element/no_prefix/uppercase/input.scss',
-    data: '@function ELEMENT() {@return 1}\na {\n  b: ELEMENT();\n}\n',
-  },
-  {
-    name: 'special/element/no_prefix/uppercase/output.css',
-    data: 'a {\n  b: element();\n}\n',
-  },
-  {
-    name: 'special/element/no_prefix/uppercase/warning',
-    data: "DEPRECATION WARNING [function-name]: Custom functions with this name are deprecated and will be removed in a future\nrelease. Please choose a different name.\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n1 | @function ELEMENT() {@return 1}\n  |           ^^^^^^^\n  '\n    input.scss 1:11  root stylesheet\n",
-  },
-  {
-    name: 'special/element/prefix/uppercase/input.scss',
-    data: '@function -A-ELEMENT() {@return 1}\na {\n  b: -A-ELEMENT();\n}\n',
-  },
-  {
-    name: 'special/element/prefix/uppercase/output.css',
-    data: 'a {\n  b: -a-element();\n}\n',
-  },
-  {
-    name: 'special/element/prefix/uppercase/warning',
-    data: "DEPRECATION WARNING [function-name]: Custom functions with this name are deprecated and will be removed in a future\nrelease. Please choose a different name.\nMore info: https://sass-lang.com/d/function-name\n\n  ,\n1 | @function -A-ELEMENT() {@return 1}\n  |           ^^^^^^^^^^\n  '\n    input.scss 1:11  root stylesheet\n",
-  },
-  {
     name: 'error/special/element/no_prefix/lowercase/input.scss',
     data: '@function element() {@return 1}\n',
   },
   {
     name: 'error/special/element/no_prefix/lowercase/error',
     data: "Error: Invalid function name.\n  ,\n1 | @function element() {@return 1}\n  |           ^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
+  },
+  {
+    name: 'error/special/element/no_prefix/uppercase/input.scss',
+    data: '@function ELEMENT() {@return 1}\n',
+  },
+  {
+    name: 'error/special/element/no_prefix/uppercase/error',
+    data: "Error: Invalid function name.\n  ,\n1 | @function ELEMENT() {@return 1}\n  |           ^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
   },
   {
     name: 'error/special/element/prefix/lowercase/input.scss',
@@ -202,6 +154,14 @@ export default [
     data: "Error: Invalid function name.\n  ,\n1 | @function -a-element() {@return 1}\n  |           ^^^^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
   },
   {
+    name: 'error/special/element/prefix/uppercase/input.scss',
+    data: '@function -A-ELEMENT() {@return 1}\n',
+  },
+  {
+    name: 'error/special/element/prefix/uppercase/error',
+    data: "Error: Invalid function name.\n  ,\n1 | @function -A-ELEMENT() {@return 1}\n  |           ^^^^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
+  },
+  {
     name: 'error/special/expression/no_prefix/lowercase/input.scss',
     data: '@function expression() {@return 1}\n',
   },
@@ -210,12 +170,28 @@ export default [
     data: "Error: Invalid function name.\n  ,\n1 | @function expression() {@return 1}\n  |           ^^^^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
   },
   {
+    name: 'error/special/expression/uppercase/input.scss',
+    data: '@function EXPRESSION() {@return 1}\n',
+  },
+  {
+    name: 'error/special/expression/uppercase/error',
+    data: "Error: Invalid function name.\n  ,\n1 | @function EXPRESSION() {@return 1}\n  |           ^^^^^^^^^^\n  '\n  input.scss 1:11  root stylesheet\n",
+  },
+  {
     name: 'error/special/url/no_prefix/lowercase/input.scss',
     data: '@function url() {@return 1}\n',
   },
   {
     name: 'error/special/url/no_prefix/lowercase/error',
     data: "Error: Invalid function name.\n  ,\n1 | @function url() {@return 1}\n  |           ^^^\n  '\n  input.scss 1:11  root stylesheet\n",
+  },
+  {
+    name: 'error/special/url/uppercase/input.scss',
+    data: '@function URL() {@return 1}\n',
+  },
+  {
+    name: 'error/special/url/uppercase/error',
+    data: "Error: Invalid function name.\n  ,\n1 | @function URL() {@return 1}\n  |           ^^^\n  '\n  input.scss 1:11  root stylesheet\n",
   },
   {
     name: 'error/special/and/lowercase/input.scss',

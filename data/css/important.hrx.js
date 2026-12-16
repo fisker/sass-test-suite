@@ -10,6 +10,14 @@ export default [
     data: 'a {\n  b: c !important;\n}\n',
   },
   {
+    name: 'syntax/escaped/after_bang/input.scss',
+    data: 'a {b: c !\\69 mportant}\n',
+  },
+  {
+    name: 'syntax/escaped/after_bang/output.css',
+    data: 'a {\n  b: c !important;\n}\n',
+  },
+  {
     name: 'error/syntax/eof_after_bang/input.scss',
     data: '// Regression test for sass/dart-sass#1049. The lack of a trailing newline is\n// necessary for the regression test.\na {b: !',
   },

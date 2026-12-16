@@ -15,7 +15,7 @@ export default [
   },
   {
     name: 'white/output.css',
-    data: 'a {\n  b: color(rec2020 1.0086369229 0.9889840495 1.1030370326);\n}\n',
+    data: 'a {\n  b: color(rec2020 1.0072726765 0.9907179269 1.0864953536);\n}\n',
   },
   {
     name: 'gray/input.scss',
@@ -23,7 +23,7 @@ export default [
   },
   {
     name: 'gray/output.css',
-    data: 'a {\n  b: color(rec2020 0.7117581507 0.6973714052 0.7808630758);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.7546018898 0.7421998405 0.8139518386);\n}\n',
   },
   {
     name: 'middle/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'middle/output.css',
-    data: 'a {\n  b: color(rec2020 -0.075615701 0.7287813238 0.9918551161);\n}\n',
+    data: 'a {\n  b: color(rec2020 -0.1822145748 0.7692556516 0.993137764);\n}\n',
   },
   {
     name: 'out_of_range/near/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'out_of_range/near/output.css',
-    data: 'a {\n  b: color(rec2020 -1.4925160884 1.1662135588 1.5466705118);\n}\n',
+    data: 'a {\n  b: color(rec2020 -1.4088593501 1.1392552927 1.4531839464);\n}\n',
   },
   {
     name: 'out_of_range/far/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'out_of_range/far/output.css',
-    data: 'a {\n  b: color(rec2020 -689.5826182995 463.8899975273 -113.049587293);\n}\n',
+    data: 'a {\n  b: color(rec2020 -389.3221679147 269.7239004363 -73.0228219197);\n}\n',
   },
   {
     name: 'alpha/partial/input.scss',
@@ -55,7 +55,7 @@ export default [
   },
   {
     name: 'alpha/partial/output.css',
-    data: 'a {\n  b: color(rec2020 0.0683739868 0.5055777091 0.6004180325 / 0.4);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1747294041 0.5751337079 0.6581713933 / 0.4);\n}\n',
   },
   {
     name: 'alpha/transparent/input.scss',
@@ -63,30 +63,30 @@ export default [
   },
   {
     name: 'alpha/transparent/output.css',
-    data: 'a {\n  b: color(rec2020 0.0683739868 0.5055777091 0.6004180325 / 0);\n}\n',
+    data: 'a {\n  b: color(rec2020 0.1747294041 0.5751337079 0.6581713933 / 0);\n}\n',
   },
   {
-    name: 'missing/red/input.scss',
+    name: 'missing/x/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 none 0.2 0.3), rec2020)}\n',
   },
   {
-    name: 'missing/red/output.css',
-    data: 'a {\n  b: color(rec2020 none 0.57127065 0.5978630317);\n}\n',
+    name: 'missing/x/output.css',
+    data: 'a {\n  b: color(rec2020 none 0.6327456634 0.6559458093);\n}\n',
   },
   {
-    name: 'missing/green/input.scss',
+    name: 'missing/y/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 none 0.3), rec2020)}\n',
   },
   {
-    name: 'missing/green/output.css',
-    data: 'a {\n  b: color(rec2020 0.2799117622 none 0.6111315018);\n}\n',
+    name: 'missing/y/output.css',
+    data: 'a {\n  b: color(rec2020 0.3732526973 none 0.6674970467);\n}\n',
   },
   {
-    name: 'missing/blue/input.scss',
+    name: 'missing/z/input.scss',
     data: '@use "sass:color";\na {b: color.to-space(color(xyz-d50 0.1 0.2 none), rec2020)}\n',
   },
   {
-    name: 'missing/blue/output.css',
-    data: 'a {\n  b: color(rec2020 0.2651201665 0.5016141545 none);\n}\n',
+    name: 'missing/z/output.css',
+    data: 'a {\n  b: color(rec2020 0.3597521318 0.5716433477 none);\n}\n',
   },
 ]

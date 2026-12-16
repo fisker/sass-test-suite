@@ -71,11 +71,115 @@ export default [
   },
   {
     name: 'dash_insensitive/input.scss',
-    data: '@use "sass:meta";\n@use "../utils";\na {b: meta.inspect(utils.args-to-keywords($c-d: e, $f_g: h))}\n',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords($c-d: e, $f_g: h))}\n',
   },
   {
     name: 'dash_insensitive/output.css',
     data: 'a {\n  b: (c-d: e, f-g: h);\n}\n',
+  },
+  {
+    name: 'escape/literal/normalized/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords($\\$: d))}\n',
+  },
+  {
+    name: 'escape/literal/normalized/output.css',
+    data: 'a {\n  b: (\\$: d);\n}\n',
+  },
+  {
+    name: 'escape/literal/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords($\\24: d))}\n',
+  },
+  {
+    name: 'escape/literal/non_normalized/output.css',
+    data: 'a {\n  b: (\\$: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/normalized/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords((\\$: d)...))}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/normalized/output.css',
+    data: 'a {\n  b: (\\$: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords((string.unquote("\\\\24"): d)...))}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/non_normalized/output.css',
+    data: 'a {\n  b: (\\24: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/non_normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the unquoted\nstring `\\24` as its value with escapes resolved in Dart Sass\n3.0.0. For forwards-compatibility, use an unquoted string in canonical form\ninstead:\n\nSuggestion: \\$: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.inspect(utils.args-to-keywords((string.unquote("\\\\24"): d)...))}\n  |                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:43  root stylesheet\n',
+  },
+  {
+    name: 'escape/rest/unquoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords((string.unquote("c\\\\5f d"): e)...))}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/dash_insensitive/output.css',
+    data: 'a {\n  b: (c\\5f d: e);\n}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/dash_insensitive/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the unquoted\nstring `c\\5f d` as its value with escapes resolved in Dart Sass\n3.0.0. For forwards-compatibility, use an unquoted string in canonical form\ninstead:\n\nSuggestion: c_d: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n4 | a {b: meta.inspect(utils.args-to-keywords((string.unquote("c\\\\5f d"): e)...))}\n  |                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n    input.scss 4:43  root stylesheet\n',
+  },
+  {
+    name: 'escape/rest/unquoted/semantic/input.scss',
+    data: '@use "sass:meta";\n@use "sass:string";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords((string.unquote("$"): d)...))}\n',
+  },
+  {
+    name: 'escape/rest/unquoted/semantic/output.css',
+    data: 'a {\n  b: ($: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/quoted/normalized/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords(("\\\\$": d)...))}\n',
+  },
+  {
+    name: 'escape/rest/quoted/normalized/output.css',
+    data: 'a {\n  b: (\\$: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/quoted/normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the quoted\nstring "\\\\$" as the semantic value of an argument name in Dart\nSass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: \\\\\\$: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.inspect(utils.args-to-keywords(("\\\\$": d)...))}\n  |                                           ^^^^^^^^^^\n  \'\n    input.scss 3:43  root stylesheet\n',
+  },
+  {
+    name: 'escape/rest/quoted/non_normalized/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords(("\\\\24": d)...))}\n',
+  },
+  {
+    name: 'escape/rest/quoted/non_normalized/output.css',
+    data: 'a {\n  b: (\\24: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/quoted/non_normalized/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the quoted\nstring "\\\\24" as the semantic value of an argument name in Dart\nSass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: \\\\24: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.inspect(utils.args-to-keywords(("\\\\24": d)...))}\n  |                                           ^^^^^^^^^^^\n  \'\n    input.scss 3:43  root stylesheet\n',
+  },
+  {
+    name: 'escape/rest/quoted/dash_insensitive/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords(("c\\\\5f d": e)...))}\n',
+  },
+  {
+    name: 'escape/rest/quoted/dash_insensitive/output.css',
+    data: 'a {\n  b: (c\\5f d: e);\n}\n',
+  },
+  {
+    name: 'escape/rest/quoted/dash_insensitive/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the quoted\nstring "c\\\\5f d" as the semantic value of an argument name in Dart\nSass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: c\\\\5f\\ d: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.inspect(utils.args-to-keywords(("c\\\\5f d": e)...))}\n  |                                           ^^^^^^^^^^^^^^\n  \'\n    input.scss 3:43  root stylesheet\n',
+  },
+  {
+    name: 'escape/rest/quoted/semantic/input.scss',
+    data: '@use "sass:meta";\n@use "core_functions/meta/keywords/utils";\na {b: meta.inspect(utils.args-to-keywords(("$": d)...))}\n',
+  },
+  {
+    name: 'escape/rest/quoted/semantic/output.css',
+    data: 'a {\n  b: ($: d);\n}\n',
+  },
+  {
+    name: 'escape/rest/quoted/semantic/warning',
+    data: 'DEPRECATION WARNING [meta-escape]: Function calls will interpret the quoted\nstring "$" as the semantic value of an argument name in Dart\nSass 3.0.0. For forwards-compatibility, use an unquoted string instead:\n\nSuggestion: \\$: ...\n\nMore info: https://sass-lang.com/d/meta-escape\n\n  ,\n3 | a {b: meta.inspect(utils.args-to-keywords(("$": d)...))}\n  |                                           ^^^^^^^^\n  \'\n    input.scss 3:43  root stylesheet\n',
   },
   {
     name: 'named/input.scss',

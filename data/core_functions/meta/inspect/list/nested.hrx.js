@@ -43,7 +43,7 @@ export default [
   },
   {
     name: 'empty/in_slash/unbracketed/input.scss',
-    data: '@use "sass:meta";\n@use "sass:list";\n$result: meta.inspect(list.slash((), ()));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    data: '@use "sass:meta";\n$result: meta.inspect(() / ());\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
   },
   {
     name: 'empty/in_slash/unbracketed/output.css',
@@ -99,7 +99,7 @@ export default [
   },
   {
     name: 'space/in_slash/bracketed/input.scss',
-    data: '@use "sass:list";\n@use "sass:meta";\n$result: meta.inspect(list.join([1 2, 3 4], (), $separator: slash));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    data: '@use "sass:meta";\n$result: meta.inspect([1 2 / 3 4]);\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
   },
   {
     name: 'space/in_slash/bracketed/output.css',
@@ -107,7 +107,7 @@ export default [
   },
   {
     name: 'space/in_slash/unbracketed/input.scss',
-    data: '@use "sass:meta";\n@use "sass:list";\n$result: meta.inspect(list.slash(1 2, 3 4));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    data: '@use "sass:meta";\n$result: meta.inspect(1 2 / 3 4);\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
   },
   {
     name: 'space/in_slash/unbracketed/output.css',
@@ -155,7 +155,7 @@ export default [
   },
   {
     name: 'comma/in_slash/unbracketed/input.scss',
-    data: '@use "sass:meta";\n@use "sass:list";\n$result: meta.inspect(list.slash((1, 2), (3, 4)));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    data: '@use "sass:meta";\n$result: meta.inspect((1, 2) / (3, 4));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
   },
   {
     name: 'comma/in_slash/unbracketed/output.css',
@@ -203,7 +203,7 @@ export default [
   },
   {
     name: 'bracketed/in_slash/unbracketed/input.scss',
-    data: '@use "sass:meta";\n@use "sass:list";\n$result: meta.inspect(list.slash([1, 2], [3, 4]));\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
+    data: '@use "sass:meta";\n@use "sass:list";\n$result: meta.inspect([1, 2] / [3, 4]);\na {\n  value: $result;\n  type: meta.type-of($result);\n}\n',
   },
   {
     name: 'bracketed/in_slash/unbracketed/output.css',

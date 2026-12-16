@@ -7,7 +7,7 @@ export default [
   },
   {
     name: 'whiteness/max/output.css',
-    data: 'a {\n  b: rgb(212.5, 212.5, 212.5);\n}\n',
+    data: 'a {\n  b: rgb(83.3333333333%, 83.3333333333%, 83.3333333333%);\n}\n',
   },
   {
     name: 'whiteness/zero/input.scss',
@@ -31,7 +31,7 @@ export default [
   },
   {
     name: 'whiteness/high/output.css',
-    data: 'a {\n  b: rgb(153, 204, 178.6666666667);\n}\n',
+    data: 'a {\n  b: rgb(60%, 80%, 70.0653594771%);\n}\n',
   },
   {
     name: 'whiteness/low/input.scss',
@@ -39,7 +39,7 @@ export default [
   },
   {
     name: 'whiteness/low/output.css',
-    data: 'a {\n  b: rgb(51, 204, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(20%, 80%, 50%);\n}\n',
   },
   {
     name: 'blackness/max/input.scss',
@@ -47,7 +47,7 @@ export default [
   },
   {
     name: 'blackness/max/output.css',
-    data: 'a {\n  b: rgb(42.5, 42.5, 42.5);\n}\n',
+    data: 'a {\n  b: rgb(16.6666666667%, 16.6666666667%, 16.6666666667%);\n}\n',
   },
   {
     name: 'blackness/zero/input.scss',
@@ -71,7 +71,7 @@ export default [
   },
   {
     name: 'blackness/high/output.css',
-    data: 'a {\n  b: rgb(51, 102, 76.6666666667);\n}\n',
+    data: 'a {\n  b: rgb(20%, 40%, 30.0653594771%);\n}\n',
   },
   {
     name: 'blackness/low/input.scss',
@@ -79,7 +79,7 @@ export default [
   },
   {
     name: 'blackness/low/output.css',
-    data: 'a {\n  b: rgb(51, 204, 127.5);\n}\n',
+    data: 'a {\n  b: rgb(20%, 80%, 50%);\n}\n',
   },
   {
     name: 'all/input.scss',
@@ -87,7 +87,7 @@ export default [
   },
   {
     name: 'all/output.css',
-    data: 'a {\n  b: rgb(51, 102, 76.5);\n}\n',
+    data: 'a {\n  b: rgb(20%, 40%, 30%);\n}\n',
   },
   {
     name: 'alpha_input/input.scss',
@@ -95,7 +95,7 @@ export default [
   },
   {
     name: 'alpha_input/output.css',
-    data: 'a {\n  b: rgba(51, 102, 76.5, 0.7);\n}\n',
+    data: 'a {\n  b: rgba(20%, 40%, 30%, 0.7);\n}\n',
   },
   {
     name: 'alpha_arg/input.scss',
@@ -103,7 +103,7 @@ export default [
   },
   {
     name: 'alpha_arg/output.css',
-    data: 'a {\n  b: rgba(51, 102, 76.5, 0.3);\n}\n',
+    data: 'a {\n  b: rgba(20%, 40%, 30%, 0.3);\n}\n',
   },
   {
     name: 'named/input.scss',
@@ -111,6 +111,6 @@ export default [
   },
   {
     name: 'named/output.css',
-    data: 'a {\n  b: rgb(51, 102, 76.5);\n}\n',
+    data: 'a {\n  b: rgb(20%, 40%, 30%);\n}\n',
   },
 ]
