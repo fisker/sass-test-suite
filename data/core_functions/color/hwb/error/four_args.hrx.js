@@ -18,20 +18,12 @@ export default [
     data: 'Error: Expected whiteness channel to be a number, was "foo".\n  ,\n2 | a {b: color.hwb(0, "foo", 40%, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
-    name: 'whiteness/unit/none/input.scss',
-    data: '@use "sass:color";\na {b: color.hwb(0, 30, 40%, 0.5)}\n',
-  },
-  {
-    name: 'whiteness/unit/none/error',
-    data: 'Error: $whiteness: Expected 30 to have unit "%".\n  ,\n2 | a {b: color.hwb(0, 30, 40%, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
-  },
-  {
     name: 'whiteness/unit/wrong/input.scss',
     data: '@use "sass:color";\na {b: color.hwb(0, 30px, 40%, 0.5)}\n',
   },
   {
     name: 'whiteness/unit/wrong/error',
-    data: 'Error: $whiteness: Expected 30px to have unit "%".\n  ,\n2 | a {b: color.hwb(0, 30px, 40%, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $whiteness: Expected 30px to have unit "%" or no units.\n  ,\n2 | a {b: color.hwb(0, 30px, 40%, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'blackness/type/input.scss',
@@ -42,20 +34,12 @@ export default [
     data: 'Error: Expected blackness channel to be a number, was "foo".\n  ,\n2 | a {b: color.hwb(0, 30%, "foo", 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
-    name: 'blackness/unit/none/input.scss',
-    data: '@use "sass:color";\na {b: color.hwb(0, 30%, 40, 0.5)}\n',
-  },
-  {
-    name: 'blackness/unit/none/error',
-    data: 'Error: $blackness: Expected 40 to have unit "%".\n  ,\n2 | a {b: color.hwb(0, 30%, 40, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
-  },
-  {
     name: 'blackness/unit/wrong/input.scss',
     data: '@use "sass:color";\na {b: color.hwb(0, 30%, 40px, 0.5)}\n',
   },
   {
     name: 'blackness/unit/wrong/error',
-    data: 'Error: $blackness: Expected 40px to have unit "%".\n  ,\n2 | a {b: color.hwb(0, 30%, 40px, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $blackness: Expected 40px to have unit "%" or no units.\n  ,\n2 | a {b: color.hwb(0, 30%, 40px, 0.5)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'alpha/unit/input.scss',

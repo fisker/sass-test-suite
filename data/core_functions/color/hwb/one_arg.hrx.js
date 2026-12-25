@@ -10,6 +10,14 @@ export default [
     data: 'a {\n  b: hwb(var(--c) 30% 40%);\n}\n',
   },
   {
+    name: 'whiteness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(180 30 40% / 0.4)}\n',
+  },
+  {
+    name: 'whiteness/unitless/output.css',
+    data: 'a {\n  b: hsla(180, 33.3333333333%, 45%, 0.4);\n}\n',
+  },
+  {
     name: 'whiteness/above_max/input.scss',
     data: '@use "sass:color";\na {b: color.hwb(0 101% 40%)}\n',
   },
@@ -32,6 +40,14 @@ export default [
   {
     name: 'whiteness/var/output.css',
     data: 'a {\n  b: hwb(0 var(--c) 40%);\n}\n',
+  },
+  {
+    name: 'blackness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.hwb(180 30% 40 / 0.4)}\n',
+  },
+  {
+    name: 'blackness/unitless/output.css',
+    data: 'a {\n  b: hsla(180, 33.3333333333%, 45%, 0.4);\n}\n',
   },
   {
     name: 'blackness/var/no_alpha/input.scss',

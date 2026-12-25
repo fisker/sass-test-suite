@@ -34,11 +34,27 @@ export default [
     data: 'a {\n  b: rgb(95%, 5%, 5%);\n}\n',
   },
   {
+    name: 'saturation/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.adjust(red, $saturation: -10)}\n',
+  },
+  {
+    name: 'saturation/unitless/output.css',
+    data: 'a {\n  b: rgb(95%, 5%, 5%);\n}\n',
+  },
+  {
     name: 'lightness/percent/input.scss',
     data: '@use "sass:color";\na {b: color.adjust(red, $lightness: 10%)}\n',
   },
   {
     name: 'lightness/percent/output.css',
+    data: 'a {\n  b: #ff3333;\n}\n',
+  },
+  {
+    name: 'lightness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.adjust(red, $lightness: 10)}\n',
+  },
+  {
+    name: 'lightness/unitless/output.css',
     data: 'a {\n  b: #ff3333;\n}\n',
   },
   {
