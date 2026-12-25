@@ -58,6 +58,14 @@ export default [
     data: 'a {\n  b: #cc3333;\n}\n',
   },
   {
+    name: 'whiteness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.adjust(#cc6666, $whiteness: -20)}\n',
+  },
+  {
+    name: 'whiteness/unitless/output.css',
+    data: 'a {\n  b: #cc3333;\n}\n',
+  },
+  {
     name: 'blackness/max/input.scss',
     data: '@use "sass:color";\na {b: color.adjust(#993333, $blackness: 100%)}\n',
   },
@@ -111,6 +119,14 @@ export default [
   },
   {
     name: 'blackness/low/output.css',
+    data: 'a {\n  b: #cc3333;\n}\n',
+  },
+  {
+    name: 'blackness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.adjust(#993333, $blackness: -20)}\n',
+  },
+  {
+    name: 'blackness/unitless/output.css',
     data: 'a {\n  b: #cc3333;\n}\n',
   },
   {

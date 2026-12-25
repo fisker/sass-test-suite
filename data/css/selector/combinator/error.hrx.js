@@ -122,6 +122,22 @@ export default [
     data: "Error: This selector is invalid CSS.\n  ,\n1 | a, + b {c: d}\n  |    ^^^\n  '\n  input.scss 1:4  root stylesheet\n",
   },
   {
+    name: 'adjacent/stylesheet/input.scss',
+    data: '[a]b {c: d}\n',
+  },
+  {
+    name: 'adjacent/stylesheet/error',
+    data: "Error: Adjacent compound selectors must be separated by whitespace.\n\n[a] b\n\nMore info: https://sass-lang.com/d/adjacent-compounds\n  ,\n1 | [a]b {c: d}\n  | ^^^^\n  '\n  input.scss 1:1  root stylesheet\n",
+  },
+  {
+    name: 'adjacent/function/input.scss',
+    data: '@use \'sass:selector\';\n\na {\n  b: selector.parse("[c]d");\n}\n',
+  },
+  {
+    name: 'adjacent/function/error',
+    data: 'Error: $selector: Adjacent compound selectors must be separated by whitespace.\n\n[c] d\n\nMore info: https://sass-lang.com/d/adjacent-compounds\n  ,\n1 | [c]d\n  | ^^^^ \n  \'\n  ,--> input.scss\n4 |   b: selector.parse("[c]d");\n  |      ====================== invocation\n  \'\n  - 1:1  root stylesheet\n',
+  },
+  {
     name: 'newline/child/before/input.sass',
     data: 'a \n> b\n  c: d\n',
   },
