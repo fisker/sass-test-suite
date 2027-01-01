@@ -997,7 +997,6 @@ export {default as 'css/plain/style_rule/nesting/with_declaration.hrx'} from './
 export {default as 'css/plain/style_rule/top_level_parent.hrx'} from './css/plain/style_rule/top_level_parent.hrx.js'
 export {default as 'css/propset.hrx'} from './css/propset.hrx.js'
 export {default as 'css/selector/attribute.hrx'} from './css/selector/attribute.hrx.js'
-export {default as 'css/selector/combinator/adjacent.hrx'} from './css/selector/combinator/adjacent.hrx.js'
 export {default as 'css/selector/combinator/error.hrx'} from './css/selector/combinator/error.hrx.js'
 export {default as 'css/selector/combinator/has.hrx'} from './css/selector/combinator/has.hrx.js'
 export {default as 'css/selector/combinator/leading.hrx'} from './css/selector/combinator/leading.hrx.js'

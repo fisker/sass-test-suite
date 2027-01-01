@@ -71,23 +71,7 @@ export default [
   },
   {
     name: 'type/lightness/error',
-    data: 'Error: $channels: Expected lightness channel to be a number, was "foo".\n  ,\n2 |   b: hsl(0 100% "foo");\n  |      ^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:6  root stylesheet\n\n',
-  },
-  {
-    name: 'units/saturation/unitless/input.scss',
-    data: 'a {b: hsl(0 50 50%)}\n',
-  },
-  {
-    name: 'units/saturation/unitless/error',
-    data: "Error: $saturation: Expected 50 to have unit %.\n  ,\n1 | a {b: hsl(0 50 50%)}\n  |       ^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
-  },
-  {
-    name: 'units/lightness/unitless/input.scss',
-    data: 'a {b: hsl(0 100% 50)}\n',
-  },
-  {
-    name: 'units/lightness/unitless/error',
-    data: "Error: $lightness: Expected 50 to have unit %.\n  ,\n1 | a {b: hsl(0 100% 50)}\n  |       ^^^^^^^^^^^^^^\n  '\n  input.scss 1:7  root stylesheet\n",
+    data: 'Error: $channels: Expected lightness channel to be a number, was "foo".\n  ,\n2 |   b: hsl(0 100% "foo");\n  |      ^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:6  root stylesheet\n',
   },
   {
     name: 'quoted_var_slash/input.scss',

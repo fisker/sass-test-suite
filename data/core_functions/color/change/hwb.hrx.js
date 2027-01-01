@@ -34,6 +34,14 @@ export default [
     data: 'a {\n  b: #cc3333;\n}\n',
   },
   {
+    name: 'whiteness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.change(#cc6666, $whiteness: 20)}\n',
+  },
+  {
+    name: 'whiteness/unitless/output.css',
+    data: 'a {\n  b: #cc3333;\n}\n',
+  },
+  {
     name: 'whiteness/none/input.scss',
     data: '@use "sass:color";\na {b: color.change(hwb(180deg 30% 50%), $whiteness: none)}\n',
   },
@@ -71,6 +79,14 @@ export default [
   },
   {
     name: 'blackness/low/output.css',
+    data: 'a {\n  b: #cc3333;\n}\n',
+  },
+  {
+    name: 'blackness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.change(#993333, $blackness: 20)}\n',
+  },
+  {
+    name: 'blackness/unitless/output.css',
     data: 'a {\n  b: #cc3333;\n}\n',
   },
   {
