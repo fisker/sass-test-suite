@@ -35,11 +35,11 @@ export default [
   },
   {
     name: 'simplified/multiplicative_and_additive/chain_head/input.scss',
-    data: 'a {b: calc(1 + 2 + 3 - 4 / 5)}\n',
+    data: 'a {b: calc(1 - 2 + 3 - 4 / 5)}\n',
   },
   {
     name: 'simplified/multiplicative_and_additive/chain_head/output.css',
-    data: 'a {\n  b: 5.2;\n}\n',
+    data: 'a {\n  b: 1.2;\n}\n',
   },
   {
     name: 'simplified/multiplicative_and_additive/tail/input.scss',
@@ -51,11 +51,11 @@ export default [
   },
   {
     name: 'simplified/multiplicative_and_additive/chain_tail/input.scss',
-    data: 'a {b: calc(1 / 2 + 3 + 4 - 5)}\n',
+    data: 'a {b: calc(1 / 2 - 3 + 4 - 5)}\n',
   },
   {
     name: 'simplified/multiplicative_and_additive/chain_tail/output.css',
-    data: 'a {\n  b: 2.5;\n}\n',
+    data: 'a {\n  b: -3.5;\n}\n',
   },
   {
     name: 'simplified/all/head/input.scss',

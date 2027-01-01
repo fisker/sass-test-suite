@@ -106,6 +106,14 @@ export default [
     data: 'a {\n  b: rgb(69.6470588235%, 79.7647058824%, 69.6470588235%);\n}\n',
   },
   {
+    name: 'saturation/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.change(plum, $saturation: 14)}\n',
+  },
+  {
+    name: 'saturation/unitless/output.css',
+    data: 'a {\n  b: rgb(78.2470588235%, 71.1647058824%, 78.2470588235%);\n}\n',
+  },
+  {
     name: 'saturation/none/input.scss',
     data: '@use "sass:color";\na {b: color.change(hsl(0deg 100% 50%), $saturation: none)}\n',
   },
@@ -168,6 +176,14 @@ export default [
   {
     name: 'lightness/below_range/output.css',
     data: 'a {\n  b: hsl(0, 100%, -20%);\n}\n',
+  },
+  {
+    name: 'lightness/unitless/input.scss',
+    data: '@use "sass:color";\na {b: color.change(red, $lightness: 63)}\n',
+  },
+  {
+    name: 'lightness/unitless/output.css',
+    data: 'a {\n  b: rgb(100%, 26%, 26%);\n}\n',
   },
   {
     name: 'lightness/none/input.scss',

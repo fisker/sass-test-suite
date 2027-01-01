@@ -10,28 +10,12 @@ export default [
     data: "Error: $hue: Expected 60in to have an angle unit (deg, grad, rad, turn).\n  ,\n2 | a {b: color.adjust(red, $hue: 60in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  '\n  input.scss 2:7  root stylesheet\n",
   },
   {
-    name: 'saturation/unitless/input.scss',
-    data: '@use "sass:color";\na {b: color.adjust(red, $saturation: -10)}\n',
-  },
-  {
-    name: 'saturation/unitless/error',
-    data: 'Error: $saturation: Expected -10 to have unit "%".\n  ,\n2 | a {b: color.adjust(red, $saturation: -10)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
-  },
-  {
     name: 'saturation/unknown/input.scss',
     data: '@use "sass:color";\na {b: color.adjust(red, $saturation: -10in)}\n',
   },
   {
     name: 'saturation/unknown/error',
-    data: 'Error: $saturation: Expected -10in to have unit "%".\n  ,\n2 | a {b: color.adjust(red, $saturation: -10in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
-  },
-  {
-    name: 'lightness/unitless/input.scss',
-    data: '@use "sass:color";\na {b: color.adjust(red, $lightness: 10)}\n',
-  },
-  {
-    name: 'lightness/unitless/error',
-    data: 'Error: $lightness: Expected 10 to have unit "%".\n  ,\n2 | a {b: color.adjust(red, $lightness: 10)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $saturation: Expected -10in to have unit "%" or no units.\n  ,\n2 | a {b: color.adjust(red, $saturation: -10in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'lightness/unknown/input.scss',
@@ -39,7 +23,7 @@ export default [
   },
   {
     name: 'lightness/unknown/error',
-    data: 'Error: $lightness: Expected 10in to have unit "%".\n  ,\n2 | a {b: color.adjust(red, $lightness: 10in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
+    data: 'Error: $lightness: Expected 10in to have unit "%" or no units.\n  ,\n2 | a {b: color.adjust(red, $lightness: 10in)}\n  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  \'\n  input.scss 2:7  root stylesheet\n',
   },
   {
     name: 'alpha/unknown/input.scss',

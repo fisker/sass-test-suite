@@ -26,6 +26,22 @@ export default [
     data: 'a {\n  b: hsl(60, 60%, 50%);\n}\n',
   },
   {
+    name: 'in_gamut/saturation/unitless/input.scss',
+    data: 'a {b: hsl(60 60 50%)}\n',
+  },
+  {
+    name: 'in_gamut/saturation/unitless/output.css',
+    data: 'a {\n  b: hsl(60, 60%, 50%);\n}\n',
+  },
+  {
+    name: 'in_gamut/lightness/unitless/input.scss',
+    data: 'a {b: hsl(60 60% 50)}\n',
+  },
+  {
+    name: 'in_gamut/lightness/unitless/output.css',
+    data: 'a {\n  b: hsl(60, 60%, 50%);\n}\n',
+  },
+  {
     name: 'out_of_gamut/saturation/above/input.scss',
     data: 'a {b: hsl(0 500% 50%)}\n',
   },
